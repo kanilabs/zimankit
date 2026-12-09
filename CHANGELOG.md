@@ -4,6 +4,8 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-09
+
 Checked against a corpus of Kurdish grammar PDFs (textbooks, reference grammars and spelling guides) converted to text with KurdPDF. The sources are listed in [chapter 21](docs/21-references.md#grammar-pdfs-checked-in-the-060-audit).
 
 ### Added
@@ -160,7 +162,8 @@ The first release.
 - **Releases**: wheel, sdist, a Debian package and source archives, built by `scripts/build_release.sh` and published by GitHub Actions when a version tag is pushed. Continuous integration runs the tests on Python 3.11 to 3.13.
 - **Website**: <https://kanilabs.github.io/zimankit/> has the guide, the story of the logo, the brand kit and a live playground that runs zimankit in the browser.
 
-[Unreleased]: https://github.com/kanilabs/zimankit/compare/v0.5.1...develop
+[Unreleased]: https://github.com/kanilabs/zimankit/compare/v0.6.0...develop
+[0.6.0]: https://github.com/kanilabs/zimankit/compare/v0.5.1...v0.6.0
 [0.5.1]: https://github.com/kanilabs/zimankit/compare/v0.5.0...v0.5.1
 [0.5.0]: https://github.com/kanilabs/zimankit/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/kanilabs/zimankit/compare/v0.3.1...v0.4.0
