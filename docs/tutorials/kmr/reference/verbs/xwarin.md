@@ -70,16 +70,42 @@
 
 *xwarin* (خوارن) “to eat” — present stem **xw**, past stem **xwar**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **xwarime**<br><sub>خوارمە</sub><br><sub>/xʷaːɾɪmɛ/</sub> | **xwaribûm**<br><sub>خواربووم</sub><br><sub>/xʷaːɾɪbuːm/</sub> |
-| 2sg | te | tu | **xwariyî**<br><sub>خواریی</sub><br><sub>/xʷaːɾɪjiː/</sub> | **xwaribûyî**<br><sub>خواربوویی</sub><br><sub>/xʷaːɾɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **xwariye**<br><sub>خواریە</sub><br><sub>/xʷaːɾɪjɛ/</sub> | **xwaribû**<br><sub>خواربوو</sub><br><sub>/xʷaːɾɪbuː/</sub> |
-| 1pl | me | em | **xwarine**<br><sub>خوارنە</sub><br><sub>/xʷaːɾɪnɛ/</sub> | **xwaribûn**<br><sub>خواربوون</sub><br><sub>/xʷaːɾɪbuːn/</sub> |
-| 2pl | we | hûn | **xwarine**<br><sub>خوارنە</sub><br><sub>/xʷaːɾɪnɛ/</sub> | **xwaribûn**<br><sub>خواربوون</sub><br><sub>/xʷaːɾɪbuːn/</sub> |
-| 3pl | wan | ew | **xwarine**<br><sub>خوارنە</sub><br><sub>/xʷaːɾɪnɛ/</sub> | **xwaribûn**<br><sub>خواربوون</sub><br><sub>/xʷaːɾɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **xwarime**<br><sub>خوارمە</sub><br><sub>/xʷaːɾɪmɛ/</sub> | **nexwarime**<br><sub>نەخوارمە</sub><br><sub>/nɛxʷaːɾɪmɛ/</sub> | **xwaribûm**<br><sub>خواربووم</sub><br><sub>/xʷaːɾɪbuːm/</sub> | **nexwaribûm**<br><sub>نەخواربووم</sub><br><sub>/nɛxʷaːɾɪbuːm/</sub> |
+| 2sg | te | tu | **xwariye**<br><sub>خواریە</sub><br><sub>/xʷaːɾɪjɛ/</sub> | **nexwariye**<br><sub>نەخواریە</sub><br><sub>/nɛxʷaːɾɪjɛ/</sub> | **xwaribûyî**<br><sub>خواربوویی</sub><br><sub>/xʷaːɾɪbuːjiː/</sub> | **nexwaribûyî**<br><sub>نەخواربوویی</sub><br><sub>/nɛxʷaːɾɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **xwariye**<br><sub>خواریە</sub><br><sub>/xʷaːɾɪjɛ/</sub> | **nexwariye**<br><sub>نەخواریە</sub><br><sub>/nɛxʷaːɾɪjɛ/</sub> | **xwaribû**<br><sub>خواربوو</sub><br><sub>/xʷaːɾɪbuː/</sub> | **nexwaribû**<br><sub>نەخواربوو</sub><br><sub>/nɛxʷaːɾɪbuː/</sub> |
+| 1pl | me | em | **xwarine**<br><sub>خوارنە</sub><br><sub>/xʷaːɾɪnɛ/</sub> | **nexwarine**<br><sub>نەخوارنە</sub><br><sub>/nɛxʷaːɾɪnɛ/</sub> | **xwaribûn**<br><sub>خواربوون</sub><br><sub>/xʷaːɾɪbuːn/</sub> | **nexwaribûn**<br><sub>نەخواربوون</sub><br><sub>/nɛxʷaːɾɪbuːn/</sub> |
+| 2pl | we | hûn | **xwarine**<br><sub>خوارنە</sub><br><sub>/xʷaːɾɪnɛ/</sub> | **nexwarine**<br><sub>نەخوارنە</sub><br><sub>/nɛxʷaːɾɪnɛ/</sub> | **xwaribûn**<br><sub>خواربوون</sub><br><sub>/xʷaːɾɪbuːn/</sub> | **nexwaribûn**<br><sub>نەخواربوون</sub><br><sub>/nɛxʷaːɾɪbuːn/</sub> |
+| 3pl | wan | ew | **xwarine**<br><sub>خوارنە</sub><br><sub>/xʷaːɾɪnɛ/</sub> | **nexwarine**<br><sub>نەخوارنە</sub><br><sub>/nɛxʷaːɾɪnɛ/</sub> | **xwaribûn**<br><sub>خواربوون</sub><br><sub>/xʷaːɾɪbuːn/</sub> | **nexwaribûn**<br><sub>نەخواربوون</sub><br><sub>/nɛxʷaːɾɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*xwarin* (خوارن) “to eat” — present stem **xw**, past stem **xwar**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bixwaribim**<br><sub>بخواربم</sub><br><sub>/bɪxʷaːɾɪbɯm/</sub> |
+| 2sg | tu | **bixwaribî**<br><sub>بخواربی</sub><br><sub>/bɪxʷaːɾɪbiː/</sub> |
+| 3sg | ew | **bixwaribe**<br><sub>بخواربە</sub><br><sub>/bɪxʷaːɾɪbɛ/</sub> |
+| 1pl | em | **bixwaribin**<br><sub>بخواربن</sub><br><sub>/bɪxʷaːɾɪbɯn/</sub> |
+| 2pl | hûn | **bixwaribin**<br><sub>بخواربن</sub><br><sub>/bɪxʷaːɾɪbɯn/</sub> |
+| 3pl | ew | **bixwaribin**<br><sub>بخواربن</sub><br><sub>/bɪxʷaːɾɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*xwarin* (خوارن) “to eat” — present stem **xw**, past stem **xwar**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nexwaribim**<br><sub>نەخواربم</sub><br><sub>/nɛxʷaːɾɪbɯm/</sub> |
+| 2sg | tu | **nexwaribî**<br><sub>نەخواربی</sub><br><sub>/nɛxʷaːɾɪbiː/</sub> |
+| 3sg | ew | **nexwaribe**<br><sub>نەخواربە</sub><br><sub>/nɛxʷaːɾɪbɛ/</sub> |
+| 1pl | em | **nexwaribin**<br><sub>نەخواربن</sub><br><sub>/nɛxʷaːɾɪbɯn/</sub> |
+| 2pl | hûn | **nexwaribin**<br><sub>نەخواربن</sub><br><sub>/nɛxʷaːɾɪbɯn/</sub> |
+| 3pl | ew | **nexwaribin**<br><sub>نەخواربن</sub><br><sub>/nɛxʷaːɾɪbɯn/</sub> |
 
 ## Imperative
 

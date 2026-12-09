@@ -70,16 +70,42 @@
 
 *çandin* (چاندن) “to plant, to sow” — present stem **çîn**, past stem **çand**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **çandime**<br><sub>چاندمە</sub><br><sub>/tʃaːndɪmɛ/</sub> | **çandibûm**<br><sub>چاندبووم</sub><br><sub>/tʃaːndɪbuːm/</sub> |
-| 2sg | te | tu | **çandiyî**<br><sub>چاندیی</sub><br><sub>/tʃaːndɪjiː/</sub> | **çandibûyî**<br><sub>چاندبوویی</sub><br><sub>/tʃaːndɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **çandiye**<br><sub>چاندیە</sub><br><sub>/tʃaːndɪjɛ/</sub> | **çandibû**<br><sub>چاندبوو</sub><br><sub>/tʃaːndɪbuː/</sub> |
-| 1pl | me | em | **çandine**<br><sub>چاندنە</sub><br><sub>/tʃaːndɪnɛ/</sub> | **çandibûn**<br><sub>چاندبوون</sub><br><sub>/tʃaːndɪbuːn/</sub> |
-| 2pl | we | hûn | **çandine**<br><sub>چاندنە</sub><br><sub>/tʃaːndɪnɛ/</sub> | **çandibûn**<br><sub>چاندبوون</sub><br><sub>/tʃaːndɪbuːn/</sub> |
-| 3pl | wan | ew | **çandine**<br><sub>چاندنە</sub><br><sub>/tʃaːndɪnɛ/</sub> | **çandibûn**<br><sub>چاندبوون</sub><br><sub>/tʃaːndɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **çandime**<br><sub>چاندمە</sub><br><sub>/tʃaːndɪmɛ/</sub> | **neçandime**<br><sub>نەچاندمە</sub><br><sub>/nɛtʃaːndɪmɛ/</sub> | **çandibûm**<br><sub>چاندبووم</sub><br><sub>/tʃaːndɪbuːm/</sub> | **neçandibûm**<br><sub>نەچاندبووم</sub><br><sub>/nɛtʃaːndɪbuːm/</sub> |
+| 2sg | te | tu | **çandiye**<br><sub>چاندیە</sub><br><sub>/tʃaːndɪjɛ/</sub> | **neçandiye**<br><sub>نەچاندیە</sub><br><sub>/nɛtʃaːndɪjɛ/</sub> | **çandibûyî**<br><sub>چاندبوویی</sub><br><sub>/tʃaːndɪbuːjiː/</sub> | **neçandibûyî**<br><sub>نەچاندبوویی</sub><br><sub>/nɛtʃaːndɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **çandiye**<br><sub>چاندیە</sub><br><sub>/tʃaːndɪjɛ/</sub> | **neçandiye**<br><sub>نەچاندیە</sub><br><sub>/nɛtʃaːndɪjɛ/</sub> | **çandibû**<br><sub>چاندبوو</sub><br><sub>/tʃaːndɪbuː/</sub> | **neçandibû**<br><sub>نەچاندبوو</sub><br><sub>/nɛtʃaːndɪbuː/</sub> |
+| 1pl | me | em | **çandine**<br><sub>چاندنە</sub><br><sub>/tʃaːndɪnɛ/</sub> | **neçandine**<br><sub>نەچاندنە</sub><br><sub>/nɛtʃaːndɪnɛ/</sub> | **çandibûn**<br><sub>چاندبوون</sub><br><sub>/tʃaːndɪbuːn/</sub> | **neçandibûn**<br><sub>نەچاندبوون</sub><br><sub>/nɛtʃaːndɪbuːn/</sub> |
+| 2pl | we | hûn | **çandine**<br><sub>چاندنە</sub><br><sub>/tʃaːndɪnɛ/</sub> | **neçandine**<br><sub>نەچاندنە</sub><br><sub>/nɛtʃaːndɪnɛ/</sub> | **çandibûn**<br><sub>چاندبوون</sub><br><sub>/tʃaːndɪbuːn/</sub> | **neçandibûn**<br><sub>نەچاندبوون</sub><br><sub>/nɛtʃaːndɪbuːn/</sub> |
+| 3pl | wan | ew | **çandine**<br><sub>چاندنە</sub><br><sub>/tʃaːndɪnɛ/</sub> | **neçandine**<br><sub>نەچاندنە</sub><br><sub>/nɛtʃaːndɪnɛ/</sub> | **çandibûn**<br><sub>چاندبوون</sub><br><sub>/tʃaːndɪbuːn/</sub> | **neçandibûn**<br><sub>نەچاندبوون</sub><br><sub>/nɛtʃaːndɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*çandin* (چاندن) “to plant, to sow” — present stem **çîn**, past stem **çand**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **biçandibim**<br><sub>بچاندبم</sub><br><sub>/bɪtʃaːndɪbɯm/</sub> |
+| 2sg | tu | **biçandibî**<br><sub>بچاندبی</sub><br><sub>/bɪtʃaːndɪbiː/</sub> |
+| 3sg | ew | **biçandibe**<br><sub>بچاندبە</sub><br><sub>/bɪtʃaːndɪbɛ/</sub> |
+| 1pl | em | **biçandibin**<br><sub>بچاندبن</sub><br><sub>/bɪtʃaːndɪbɯn/</sub> |
+| 2pl | hûn | **biçandibin**<br><sub>بچاندبن</sub><br><sub>/bɪtʃaːndɪbɯn/</sub> |
+| 3pl | ew | **biçandibin**<br><sub>بچاندبن</sub><br><sub>/bɪtʃaːndɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*çandin* (چاندن) “to plant, to sow” — present stem **çîn**, past stem **çand**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **neçandibim**<br><sub>نەچاندبم</sub><br><sub>/nɛtʃaːndɪbɯm/</sub> |
+| 2sg | tu | **neçandibî**<br><sub>نەچاندبی</sub><br><sub>/nɛtʃaːndɪbiː/</sub> |
+| 3sg | ew | **neçandibe**<br><sub>نەچاندبە</sub><br><sub>/nɛtʃaːndɪbɛ/</sub> |
+| 1pl | em | **neçandibin**<br><sub>نەچاندبن</sub><br><sub>/nɛtʃaːndɪbɯn/</sub> |
+| 2pl | hûn | **neçandibin**<br><sub>نەچاندبن</sub><br><sub>/nɛtʃaːndɪbɯn/</sub> |
+| 3pl | ew | **neçandibin**<br><sub>نەچاندبن</sub><br><sub>/nɛtʃaːndɪbɯn/</sub> |
 
 ## Imperative
 

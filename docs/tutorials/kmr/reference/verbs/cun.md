@@ -66,14 +66,40 @@
 
 *çûn* (چوون) “to go” — present stem **ç**, past stem **çû**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **çûme**<br><sub>چوومە</sub><br><sub>/tʃuːmɛ/</sub> | **çûbûm**<br><sub>چووبووم</sub><br><sub>/tʃuːbuːm/</sub> |
-| 2sg | tu | **çûyî**<br><sub>چوویی</sub><br><sub>/tʃuːjiː/</sub> | **çûbûyî**<br><sub>چووبوویی</sub><br><sub>/tʃuːbuːjiː/</sub> |
-| 3sg | ew | **çûye**<br><sub>چوویە</sub><br><sub>/tʃuːjɛ/</sub> | **çûbû**<br><sub>چووبوو</sub><br><sub>/tʃuːbuː/</sub> |
-| 1pl | em | **çûne**<br><sub>چوونە</sub><br><sub>/tʃuːnɛ/</sub> | **çûbûn**<br><sub>چووبوون</sub><br><sub>/tʃuːbuːn/</sub> |
-| 2pl | hûn | **çûne**<br><sub>چوونە</sub><br><sub>/tʃuːnɛ/</sub> | **çûbûn**<br><sub>چووبوون</sub><br><sub>/tʃuːbuːn/</sub> |
-| 3pl | ew | **çûne**<br><sub>چوونە</sub><br><sub>/tʃuːnɛ/</sub> | **çûbûn**<br><sub>چووبوون</sub><br><sub>/tʃuːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **çûme**<br><sub>چوومە</sub><br><sub>/tʃuːmɛ/</sub> | **neçûme**<br><sub>نەچوومە</sub><br><sub>/nɛtʃuːmɛ/</sub> | **çûbûm**<br><sub>چووبووم</sub><br><sub>/tʃuːbuːm/</sub> | **neçûbûm**<br><sub>نەچووبووم</sub><br><sub>/nɛtʃuːbuːm/</sub> |
+| 2sg | tu | **çûye**<br><sub>چوویە</sub><br><sub>/tʃuːjɛ/</sub> | **neçûye**<br><sub>نەچوویە</sub><br><sub>/nɛtʃuːjɛ/</sub> | **çûbûyî**<br><sub>چووبوویی</sub><br><sub>/tʃuːbuːjiː/</sub> | **neçûbûyî**<br><sub>نەچووبوویی</sub><br><sub>/nɛtʃuːbuːjiː/</sub> |
+| 3sg | ew | **çûye**<br><sub>چوویە</sub><br><sub>/tʃuːjɛ/</sub> | **neçûye**<br><sub>نەچوویە</sub><br><sub>/nɛtʃuːjɛ/</sub> | **çûbû**<br><sub>چووبوو</sub><br><sub>/tʃuːbuː/</sub> | **neçûbû**<br><sub>نەچووبوو</sub><br><sub>/nɛtʃuːbuː/</sub> |
+| 1pl | em | **çûne**<br><sub>چوونە</sub><br><sub>/tʃuːnɛ/</sub> | **neçûne**<br><sub>نەچوونە</sub><br><sub>/nɛtʃuːnɛ/</sub> | **çûbûn**<br><sub>چووبوون</sub><br><sub>/tʃuːbuːn/</sub> | **neçûbûn**<br><sub>نەچووبوون</sub><br><sub>/nɛtʃuːbuːn/</sub> |
+| 2pl | hûn | **çûne**<br><sub>چوونە</sub><br><sub>/tʃuːnɛ/</sub> | **neçûne**<br><sub>نەچوونە</sub><br><sub>/nɛtʃuːnɛ/</sub> | **çûbûn**<br><sub>چووبوون</sub><br><sub>/tʃuːbuːn/</sub> | **neçûbûn**<br><sub>نەچووبوون</sub><br><sub>/nɛtʃuːbuːn/</sub> |
+| 3pl | ew | **çûne**<br><sub>چوونە</sub><br><sub>/tʃuːnɛ/</sub> | **neçûne**<br><sub>نەچوونە</sub><br><sub>/nɛtʃuːnɛ/</sub> | **çûbûn**<br><sub>چووبوون</sub><br><sub>/tʃuːbuːn/</sub> | **neçûbûn**<br><sub>نەچووبوون</sub><br><sub>/nɛtʃuːbuːn/</sub> |
+
+## Past subjunctive
+
+*çûn* (چوون) “to go” — present stem **ç**, past stem **çû**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **biçûbim**<br><sub>بچووبم</sub><br><sub>/bɪtʃuːbɯm/</sub> |
+| 2sg | tu | **biçûbî**<br><sub>بچووبی</sub><br><sub>/bɪtʃuːbiː/</sub> |
+| 3sg | ew | **biçûbe**<br><sub>بچووبە</sub><br><sub>/bɪtʃuːbɛ/</sub> |
+| 1pl | em | **biçûbin**<br><sub>بچووبن</sub><br><sub>/bɪtʃuːbɯn/</sub> |
+| 2pl | hûn | **biçûbin**<br><sub>بچووبن</sub><br><sub>/bɪtʃuːbɯn/</sub> |
+| 3pl | ew | **biçûbin**<br><sub>بچووبن</sub><br><sub>/bɪtʃuːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*çûn* (چوون) “to go” — present stem **ç**, past stem **çû**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **neçûbim**<br><sub>نەچووبم</sub><br><sub>/nɛtʃuːbɯm/</sub> |
+| 2sg | tu | **neçûbî**<br><sub>نەچووبی</sub><br><sub>/nɛtʃuːbiː/</sub> |
+| 3sg | ew | **neçûbe**<br><sub>نەچووبە</sub><br><sub>/nɛtʃuːbɛ/</sub> |
+| 1pl | em | **neçûbin**<br><sub>نەچووبن</sub><br><sub>/nɛtʃuːbɯn/</sub> |
+| 2pl | hûn | **neçûbin**<br><sub>نەچووبن</sub><br><sub>/nɛtʃuːbɯn/</sub> |
+| 3pl | ew | **neçûbin**<br><sub>نەچووبن</sub><br><sub>/nɛtʃuːbɯn/</sub> |
 
 ## Imperative
 

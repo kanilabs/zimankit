@@ -71,16 +71,42 @@
 
 *derxistin* (دەرخستن) “to take out, to remove” — present stem **x**, past stem **xist**, transitive, preverb **der**
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **derxistime**<br><sub>دەرخستمە</sub><br><sub>/dɛɾxɪstɪmɛ/</sub> | **derxistibûm**<br><sub>دەرخستبووم</sub><br><sub>/dɛɾxɪstɪbuːm/</sub> |
-| 2sg | te | tu | **derxistiyî**<br><sub>دەرخستیی</sub><br><sub>/dɛɾxɪstɪjiː/</sub> | **derxistibûyî**<br><sub>دەرخستبوویی</sub><br><sub>/dɛɾxɪstɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **derxistiye**<br><sub>دەرخستیە</sub><br><sub>/dɛɾxɪstɪjɛ/</sub> | **derxistibû**<br><sub>دەرخستبوو</sub><br><sub>/dɛɾxɪstɪbuː/</sub> |
-| 1pl | me | em | **derxistine**<br><sub>دەرخستنە</sub><br><sub>/dɛɾxɪstɪnɛ/</sub> | **derxistibûn**<br><sub>دەرخستبوون</sub><br><sub>/dɛɾxɪstɪbuːn/</sub> |
-| 2pl | we | hûn | **derxistine**<br><sub>دەرخستنە</sub><br><sub>/dɛɾxɪstɪnɛ/</sub> | **derxistibûn**<br><sub>دەرخستبوون</sub><br><sub>/dɛɾxɪstɪbuːn/</sub> |
-| 3pl | wan | ew | **derxistine**<br><sub>دەرخستنە</sub><br><sub>/dɛɾxɪstɪnɛ/</sub> | **derxistibûn**<br><sub>دەرخستبوون</sub><br><sub>/dɛɾxɪstɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **derxistime**<br><sub>دەرخستمە</sub><br><sub>/dɛɾxɪstɪmɛ/</sub> | **dernexistime**<br><sub>دەرنەخستمە</sub><br><sub>/dɛɾnɛxɪstɪmɛ/</sub> | **derxistibûm**<br><sub>دەرخستبووم</sub><br><sub>/dɛɾxɪstɪbuːm/</sub> | **dernexistibûm**<br><sub>دەرنەخستبووم</sub><br><sub>/dɛɾnɛxɪstɪbuːm/</sub> |
+| 2sg | te | tu | **derxistiye**<br><sub>دەرخستیە</sub><br><sub>/dɛɾxɪstɪjɛ/</sub> | **dernexistiye**<br><sub>دەرنەخستیە</sub><br><sub>/dɛɾnɛxɪstɪjɛ/</sub> | **derxistibûyî**<br><sub>دەرخستبوویی</sub><br><sub>/dɛɾxɪstɪbuːjiː/</sub> | **dernexistibûyî**<br><sub>دەرنەخستبوویی</sub><br><sub>/dɛɾnɛxɪstɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **derxistiye**<br><sub>دەرخستیە</sub><br><sub>/dɛɾxɪstɪjɛ/</sub> | **dernexistiye**<br><sub>دەرنەخستیە</sub><br><sub>/dɛɾnɛxɪstɪjɛ/</sub> | **derxistibû**<br><sub>دەرخستبوو</sub><br><sub>/dɛɾxɪstɪbuː/</sub> | **dernexistibû**<br><sub>دەرنەخستبوو</sub><br><sub>/dɛɾnɛxɪstɪbuː/</sub> |
+| 1pl | me | em | **derxistine**<br><sub>دەرخستنە</sub><br><sub>/dɛɾxɪstɪnɛ/</sub> | **dernexistine**<br><sub>دەرنەخستنە</sub><br><sub>/dɛɾnɛxɪstɪnɛ/</sub> | **derxistibûn**<br><sub>دەرخستبوون</sub><br><sub>/dɛɾxɪstɪbuːn/</sub> | **dernexistibûn**<br><sub>دەرنەخستبوون</sub><br><sub>/dɛɾnɛxɪstɪbuːn/</sub> |
+| 2pl | we | hûn | **derxistine**<br><sub>دەرخستنە</sub><br><sub>/dɛɾxɪstɪnɛ/</sub> | **dernexistine**<br><sub>دەرنەخستنە</sub><br><sub>/dɛɾnɛxɪstɪnɛ/</sub> | **derxistibûn**<br><sub>دەرخستبوون</sub><br><sub>/dɛɾxɪstɪbuːn/</sub> | **dernexistibûn**<br><sub>دەرنەخستبوون</sub><br><sub>/dɛɾnɛxɪstɪbuːn/</sub> |
+| 3pl | wan | ew | **derxistine**<br><sub>دەرخستنە</sub><br><sub>/dɛɾxɪstɪnɛ/</sub> | **dernexistine**<br><sub>دەرنەخستنە</sub><br><sub>/dɛɾnɛxɪstɪnɛ/</sub> | **derxistibûn**<br><sub>دەرخستبوون</sub><br><sub>/dɛɾxɪstɪbuːn/</sub> | **dernexistibûn**<br><sub>دەرنەخستبوون</sub><br><sub>/dɛɾnɛxɪstɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*derxistin* (دەرخستن) “to take out, to remove” — present stem **x**, past stem **xist**, transitive, preverb **der**
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **derxistibim**<br><sub>دەرخستبم</sub><br><sub>/dɛɾxɪstɪbɯm/</sub> |
+| 2sg | tu | **derxistibî**<br><sub>دەرخستبی</sub><br><sub>/dɛɾxɪstɪbiː/</sub> |
+| 3sg | ew | **derxistibe**<br><sub>دەرخستبە</sub><br><sub>/dɛɾxɪstɪbɛ/</sub> |
+| 1pl | em | **derxistibin**<br><sub>دەرخستبن</sub><br><sub>/dɛɾxɪstɪbɯn/</sub> |
+| 2pl | hûn | **derxistibin**<br><sub>دەرخستبن</sub><br><sub>/dɛɾxɪstɪbɯn/</sub> |
+| 3pl | ew | **derxistibin**<br><sub>دەرخستبن</sub><br><sub>/dɛɾxɪstɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*derxistin* (دەرخستن) “to take out, to remove” — present stem **x**, past stem **xist**, transitive, preverb **der**
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **dernexistibim**<br><sub>دەرنەخستبم</sub><br><sub>/dɛɾnɛxɪstɪbɯm/</sub> |
+| 2sg | tu | **dernexistibî**<br><sub>دەرنەخستبی</sub><br><sub>/dɛɾnɛxɪstɪbiː/</sub> |
+| 3sg | ew | **dernexistibe**<br><sub>دەرنەخستبە</sub><br><sub>/dɛɾnɛxɪstɪbɛ/</sub> |
+| 1pl | em | **dernexistibin**<br><sub>دەرنەخستبن</sub><br><sub>/dɛɾnɛxɪstɪbɯn/</sub> |
+| 2pl | hûn | **dernexistibin**<br><sub>دەرنەخستبن</sub><br><sub>/dɛɾnɛxɪstɪbɯn/</sub> |
+| 3pl | ew | **dernexistibin**<br><sub>دەرنەخستبن</sub><br><sub>/dɛɾnɛxɪstɪbɯn/</sub> |
 
 ## Imperative
 

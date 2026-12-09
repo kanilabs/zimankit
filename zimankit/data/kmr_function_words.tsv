@@ -68,6 +68,7 @@ na	PART	polarity=neg
 dê	AUX	tense=fut
 ê	AUX	tense=fut
 ma	PART	prontype=int
+gelo	PART	prontype=int
 e	AUX	copula=yes|person=3sg
 ye	AUX	copula=yes|person=3sg
 im	AUX	copula=yes|person=1sg

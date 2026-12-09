@@ -66,14 +66,40 @@
 
 *nêrîn* (نێرین) “to look” — present stem **nêr**, past stem **nêrî**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **nêrîme**<br><sub>نێریمە</sub><br><sub>/neːɾiːmɛ/</sub> | **nêrîbûm**<br><sub>نێریبووم</sub><br><sub>/neːɾiːbuːm/</sub> |
-| 2sg | tu | **nêriyî**<br><sub>نێریی</sub><br><sub>/neːɾɪjiː/</sub> | **nêrîbûyî**<br><sub>نێریبوویی</sub><br><sub>/neːɾiːbuːjiː/</sub> |
-| 3sg | ew | **nêriye**<br><sub>نێریە</sub><br><sub>/neːɾɪjɛ/</sub> | **nêrîbû**<br><sub>نێریبوو</sub><br><sub>/neːɾiːbuː/</sub> |
-| 1pl | em | **nêrîne**<br><sub>نێرینە</sub><br><sub>/neːɾiːnɛ/</sub> | **nêrîbûn**<br><sub>نێریبوون</sub><br><sub>/neːɾiːbuːn/</sub> |
-| 2pl | hûn | **nêrîne**<br><sub>نێرینە</sub><br><sub>/neːɾiːnɛ/</sub> | **nêrîbûn**<br><sub>نێریبوون</sub><br><sub>/neːɾiːbuːn/</sub> |
-| 3pl | ew | **nêrîne**<br><sub>نێرینە</sub><br><sub>/neːɾiːnɛ/</sub> | **nêrîbûn**<br><sub>نێریبوون</sub><br><sub>/neːɾiːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **nêrîme**<br><sub>نێریمە</sub><br><sub>/neːɾiːmɛ/</sub> | **nenêrîme**<br><sub>نەنێریمە</sub><br><sub>/nɛneːɾiːmɛ/</sub> | **nêrîbûm**<br><sub>نێریبووم</sub><br><sub>/neːɾiːbuːm/</sub> | **nenêrîbûm**<br><sub>نەنێریبووم</sub><br><sub>/nɛneːɾiːbuːm/</sub> |
+| 2sg | tu | **nêriye**<br><sub>نێریە</sub><br><sub>/neːɾɪjɛ/</sub> | **nenêriye**<br><sub>نەنێریە</sub><br><sub>/nɛneːɾɪjɛ/</sub> | **nêrîbûyî**<br><sub>نێریبوویی</sub><br><sub>/neːɾiːbuːjiː/</sub> | **nenêrîbûyî**<br><sub>نەنێریبوویی</sub><br><sub>/nɛneːɾiːbuːjiː/</sub> |
+| 3sg | ew | **nêriye**<br><sub>نێریە</sub><br><sub>/neːɾɪjɛ/</sub> | **nenêriye**<br><sub>نەنێریە</sub><br><sub>/nɛneːɾɪjɛ/</sub> | **nêrîbû**<br><sub>نێریبوو</sub><br><sub>/neːɾiːbuː/</sub> | **nenêrîbû**<br><sub>نەنێریبوو</sub><br><sub>/nɛneːɾiːbuː/</sub> |
+| 1pl | em | **nêrîne**<br><sub>نێرینە</sub><br><sub>/neːɾiːnɛ/</sub> | **nenêrîne**<br><sub>نەنێرینە</sub><br><sub>/nɛneːɾiːnɛ/</sub> | **nêrîbûn**<br><sub>نێریبوون</sub><br><sub>/neːɾiːbuːn/</sub> | **nenêrîbûn**<br><sub>نەنێریبوون</sub><br><sub>/nɛneːɾiːbuːn/</sub> |
+| 2pl | hûn | **nêrîne**<br><sub>نێرینە</sub><br><sub>/neːɾiːnɛ/</sub> | **nenêrîne**<br><sub>نەنێرینە</sub><br><sub>/nɛneːɾiːnɛ/</sub> | **nêrîbûn**<br><sub>نێریبوون</sub><br><sub>/neːɾiːbuːn/</sub> | **nenêrîbûn**<br><sub>نەنێریبوون</sub><br><sub>/nɛneːɾiːbuːn/</sub> |
+| 3pl | ew | **nêrîne**<br><sub>نێرینە</sub><br><sub>/neːɾiːnɛ/</sub> | **nenêrîne**<br><sub>نەنێرینە</sub><br><sub>/nɛneːɾiːnɛ/</sub> | **nêrîbûn**<br><sub>نێریبوون</sub><br><sub>/neːɾiːbuːn/</sub> | **nenêrîbûn**<br><sub>نەنێریبوون</sub><br><sub>/nɛneːɾiːbuːn/</sub> |
+
+## Past subjunctive
+
+*nêrîn* (نێرین) “to look” — present stem **nêr**, past stem **nêrî**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **binêrîbim**<br><sub>بنێریبم</sub><br><sub>/bɪneːɾiːbɯm/</sub> |
+| 2sg | tu | **binêrîbî**<br><sub>بنێریبی</sub><br><sub>/bɪneːɾiːbiː/</sub> |
+| 3sg | ew | **binêrîbe**<br><sub>بنێریبە</sub><br><sub>/bɪneːɾiːbɛ/</sub> |
+| 1pl | em | **binêrîbin**<br><sub>بنێریبن</sub><br><sub>/bɪneːɾiːbɯn/</sub> |
+| 2pl | hûn | **binêrîbin**<br><sub>بنێریبن</sub><br><sub>/bɪneːɾiːbɯn/</sub> |
+| 3pl | ew | **binêrîbin**<br><sub>بنێریبن</sub><br><sub>/bɪneːɾiːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*nêrîn* (نێرین) “to look” — present stem **nêr**, past stem **nêrî**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nenêrîbim**<br><sub>نەنێریبم</sub><br><sub>/nɛneːɾiːbɯm/</sub> |
+| 2sg | tu | **nenêrîbî**<br><sub>نەنێریبی</sub><br><sub>/nɛneːɾiːbiː/</sub> |
+| 3sg | ew | **nenêrîbe**<br><sub>نەنێریبە</sub><br><sub>/nɛneːɾiːbɛ/</sub> |
+| 1pl | em | **nenêrîbin**<br><sub>نەنێریبن</sub><br><sub>/nɛneːɾiːbɯn/</sub> |
+| 2pl | hûn | **nenêrîbin**<br><sub>نەنێریبن</sub><br><sub>/nɛneːɾiːbɯn/</sub> |
+| 3pl | ew | **nenêrîbin**<br><sub>نەنێریبن</sub><br><sub>/nɛneːɾiːbɯn/</sub> |
 
 ## Imperative
 

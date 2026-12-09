@@ -44,6 +44,8 @@ Also recognised:
 
 **Vowel- vs consonant-final is phonological**, not orthographic: `پیاو` ends in the consonant /w/ (→ `پیاوەکە`), `کوردی` in the vowel /iː/ (→ `کوردییەکە`). `_ends_with_vowel` treats final `و`/`ی` after a vowel letter as glides.
 
+After a stem in a vowel, `یەکە` and `یەکان` are preferred to an ezafe stem in `ی` + `ەکە`. This holds even when the ezafe form is listed from the corpora: `نامەیەکە` is `نامە` + `یەکە`, not `نامەی` + `ەکە`.
+
 Prepositions are written apart in the standard (`لە ماڵەکانمانیشدا`). The analyzer also accepts them attached (`لەماڵ…`), which is common on the web.
 
 ## Scoring

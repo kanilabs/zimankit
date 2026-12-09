@@ -53,6 +53,10 @@ Even without a lexicon tag, the suffix itself is evidence: `-ekê` and `-a` occu
 
 When the stem ends in `t`, the comparative `-tir` is written with one `t`: `pêwist` → `pêwistir`, `rast` → `rastir`. The analyser tries both `pêwis` + `tir` and `pêwist` + `tir`, and the lexicon decides. This comes from the KLPT test data (Ahmadi 2020), where `pêwistir` has the lemma `pêwist`.
 
+## Listed derived words
+
+A derived word that is in the lexicon stays whole: `pirtûkxane` + `ya`, not `pirtûk` + `xane` + `ya`. An unlisted one is still split (`derman` + `xane` + `yê`). The place, adverb and comparison suffixes set the part of speech: `-stan -geh -xane` make nouns, `-ane` adverbs and `-tir -tirîn` adjectives (`rihetir`).
+
 <!-- nav:bottom -->
 ---
 [← Northern Kurdish: phonology and IPA](12-kmr-phonology-ipa.md) · [⌂ Contents](00-index.md) · [Northern Kurdish: verbs and split ergativity →](14-kmr-verbs-ergativity.md)

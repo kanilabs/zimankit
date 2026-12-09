@@ -71,16 +71,42 @@
 
 *vexwarin* (ڤەخوارن) “to drink” — present stem **xw**, past stem **xwar**, transitive, preverb **ve**
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **vexwarime**<br><sub>ڤەخوارمە</sub><br><sub>/vɛxʷaːɾɪmɛ/</sub> | **vexwaribûm**<br><sub>ڤەخواربووم</sub><br><sub>/vɛxʷaːɾɪbuːm/</sub> |
-| 2sg | te | tu | **vexwariyî**<br><sub>ڤەخواریی</sub><br><sub>/vɛxʷaːɾɪjiː/</sub> | **vexwaribûyî**<br><sub>ڤەخواربوویی</sub><br><sub>/vɛxʷaːɾɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **vexwariye**<br><sub>ڤەخواریە</sub><br><sub>/vɛxʷaːɾɪjɛ/</sub> | **vexwaribû**<br><sub>ڤەخواربوو</sub><br><sub>/vɛxʷaːɾɪbuː/</sub> |
-| 1pl | me | em | **vexwarine**<br><sub>ڤەخوارنە</sub><br><sub>/vɛxʷaːɾɪnɛ/</sub> | **vexwaribûn**<br><sub>ڤەخواربوون</sub><br><sub>/vɛxʷaːɾɪbuːn/</sub> |
-| 2pl | we | hûn | **vexwarine**<br><sub>ڤەخوارنە</sub><br><sub>/vɛxʷaːɾɪnɛ/</sub> | **vexwaribûn**<br><sub>ڤەخواربوون</sub><br><sub>/vɛxʷaːɾɪbuːn/</sub> |
-| 3pl | wan | ew | **vexwarine**<br><sub>ڤەخوارنە</sub><br><sub>/vɛxʷaːɾɪnɛ/</sub> | **vexwaribûn**<br><sub>ڤەخواربوون</sub><br><sub>/vɛxʷaːɾɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **vexwarime**<br><sub>ڤەخوارمە</sub><br><sub>/vɛxʷaːɾɪmɛ/</sub> | **venexwarime**<br><sub>ڤەنەخوارمە</sub><br><sub>/vɛnɛxʷaːɾɪmɛ/</sub> | **vexwaribûm**<br><sub>ڤەخواربووم</sub><br><sub>/vɛxʷaːɾɪbuːm/</sub> | **venexwaribûm**<br><sub>ڤەنەخواربووم</sub><br><sub>/vɛnɛxʷaːɾɪbuːm/</sub> |
+| 2sg | te | tu | **vexwariye**<br><sub>ڤەخواریە</sub><br><sub>/vɛxʷaːɾɪjɛ/</sub> | **venexwariye**<br><sub>ڤەنەخواریە</sub><br><sub>/vɛnɛxʷaːɾɪjɛ/</sub> | **vexwaribûyî**<br><sub>ڤەخواربوویی</sub><br><sub>/vɛxʷaːɾɪbuːjiː/</sub> | **venexwaribûyî**<br><sub>ڤەنەخواربوویی</sub><br><sub>/vɛnɛxʷaːɾɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **vexwariye**<br><sub>ڤەخواریە</sub><br><sub>/vɛxʷaːɾɪjɛ/</sub> | **venexwariye**<br><sub>ڤەنەخواریە</sub><br><sub>/vɛnɛxʷaːɾɪjɛ/</sub> | **vexwaribû**<br><sub>ڤەخواربوو</sub><br><sub>/vɛxʷaːɾɪbuː/</sub> | **venexwaribû**<br><sub>ڤەنەخواربوو</sub><br><sub>/vɛnɛxʷaːɾɪbuː/</sub> |
+| 1pl | me | em | **vexwarine**<br><sub>ڤەخوارنە</sub><br><sub>/vɛxʷaːɾɪnɛ/</sub> | **venexwarine**<br><sub>ڤەنەخوارنە</sub><br><sub>/vɛnɛxʷaːɾɪnɛ/</sub> | **vexwaribûn**<br><sub>ڤەخواربوون</sub><br><sub>/vɛxʷaːɾɪbuːn/</sub> | **venexwaribûn**<br><sub>ڤەنەخواربوون</sub><br><sub>/vɛnɛxʷaːɾɪbuːn/</sub> |
+| 2pl | we | hûn | **vexwarine**<br><sub>ڤەخوارنە</sub><br><sub>/vɛxʷaːɾɪnɛ/</sub> | **venexwarine**<br><sub>ڤەنەخوارنە</sub><br><sub>/vɛnɛxʷaːɾɪnɛ/</sub> | **vexwaribûn**<br><sub>ڤەخواربوون</sub><br><sub>/vɛxʷaːɾɪbuːn/</sub> | **venexwaribûn**<br><sub>ڤەنەخواربوون</sub><br><sub>/vɛnɛxʷaːɾɪbuːn/</sub> |
+| 3pl | wan | ew | **vexwarine**<br><sub>ڤەخوارنە</sub><br><sub>/vɛxʷaːɾɪnɛ/</sub> | **venexwarine**<br><sub>ڤەنەخوارنە</sub><br><sub>/vɛnɛxʷaːɾɪnɛ/</sub> | **vexwaribûn**<br><sub>ڤەخواربوون</sub><br><sub>/vɛxʷaːɾɪbuːn/</sub> | **venexwaribûn**<br><sub>ڤەنەخواربوون</sub><br><sub>/vɛnɛxʷaːɾɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*vexwarin* (ڤەخوارن) “to drink” — present stem **xw**, past stem **xwar**, transitive, preverb **ve**
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **vexwaribim**<br><sub>ڤەخواربم</sub><br><sub>/vɛxʷaːɾɪbɯm/</sub> |
+| 2sg | tu | **vexwaribî**<br><sub>ڤەخواربی</sub><br><sub>/vɛxʷaːɾɪbiː/</sub> |
+| 3sg | ew | **vexwaribe**<br><sub>ڤەخواربە</sub><br><sub>/vɛxʷaːɾɪbɛ/</sub> |
+| 1pl | em | **vexwaribin**<br><sub>ڤەخواربن</sub><br><sub>/vɛxʷaːɾɪbɯn/</sub> |
+| 2pl | hûn | **vexwaribin**<br><sub>ڤەخواربن</sub><br><sub>/vɛxʷaːɾɪbɯn/</sub> |
+| 3pl | ew | **vexwaribin**<br><sub>ڤەخواربن</sub><br><sub>/vɛxʷaːɾɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*vexwarin* (ڤەخوارن) “to drink” — present stem **xw**, past stem **xwar**, transitive, preverb **ve**
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **venexwaribim**<br><sub>ڤەنەخواربم</sub><br><sub>/vɛnɛxʷaːɾɪbɯm/</sub> |
+| 2sg | tu | **venexwaribî**<br><sub>ڤەنەخواربی</sub><br><sub>/vɛnɛxʷaːɾɪbiː/</sub> |
+| 3sg | ew | **venexwaribe**<br><sub>ڤەنەخواربە</sub><br><sub>/vɛnɛxʷaːɾɪbɛ/</sub> |
+| 1pl | em | **venexwaribin**<br><sub>ڤەنەخواربن</sub><br><sub>/vɛnɛxʷaːɾɪbɯn/</sub> |
+| 2pl | hûn | **venexwaribin**<br><sub>ڤەنەخواربن</sub><br><sub>/vɛnɛxʷaːɾɪbɯn/</sub> |
+| 3pl | ew | **venexwaribin**<br><sub>ڤەنەخواربن</sub><br><sub>/vɛnɛxʷaːɾɪbɯn/</sub> |
 
 ## Imperative
 

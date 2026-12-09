@@ -92,7 +92,7 @@ Negated with **ni-** instead of *na-*: **nizanim** *I don't know*, **nikarim** *
 | person | pronoun | Present | Subjunctive | Simple past | Present perfect |
 |---|---|---|---|---|---|
 | 1sg | ez | **dibim**<br><sub>دبم</sub> | **bibim**<br><sub>ببم</sub> | **bûm**<br><sub>بووم</sub> | **bûme**<br><sub>بوومە</sub> |
-| 2sg | tu | **dibî**<br><sub>دبی</sub> | **bibî**<br><sub>ببی</sub> | **bûyî**<br><sub>بوویی</sub> | **bûyî**<br><sub>بوویی</sub> |
+| 2sg | tu | **dibî**<br><sub>دبی</sub> | **bibî**<br><sub>ببی</sub> | **bûyî**<br><sub>بوویی</sub> | **bûye**<br><sub>بوویە</sub> |
 | 3sg | ew | **dibe**<br><sub>دبە</sub> | **bibe**<br><sub>ببە</sub> | **bû**<br><sub>بوو</sub> | **bûye**<br><sub>بوویە</sub> |
 | 1pl | em | **dibin**<br><sub>دبن</sub> | **bibin**<br><sub>ببن</sub> | **bûn**<br><sub>بوون</sub> | **bûne**<br><sub>بوونە</sub> |
 | 2pl | hûn | **dibin**<br><sub>دبن</sub> | **bibin**<br><sub>ببن</sub> | **bûn**<br><sub>بوون</sub> | **bûne**<br><sub>بوونە</sub> |

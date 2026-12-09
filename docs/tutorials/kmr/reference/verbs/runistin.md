@@ -66,14 +66,40 @@
 
 *rûniştin* (ڕوونشتن) “to sit” — present stem **rûdin**, past stem **rûnişt**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **rûniştime**<br><sub>ڕوونشتمە</sub><br><sub>/ruːnɪʃtɪmɛ/</sub> | **rûniştibûm**<br><sub>ڕوونشتبووم</sub><br><sub>/ruːnɪʃtɪbuːm/</sub> |
-| 2sg | tu | **rûniştiyî**<br><sub>ڕوونشتیی</sub><br><sub>/ruːnɪʃtɪjiː/</sub> | **rûniştibûyî**<br><sub>ڕوونشتبوویی</sub><br><sub>/ruːnɪʃtɪbuːjiː/</sub> |
-| 3sg | ew | **rûniştiye**<br><sub>ڕوونشتیە</sub><br><sub>/ruːnɪʃtɪjɛ/</sub> | **rûniştibû**<br><sub>ڕوونشتبوو</sub><br><sub>/ruːnɪʃtɪbuː/</sub> |
-| 1pl | em | **rûniştine**<br><sub>ڕوونشتنە</sub><br><sub>/ruːnɪʃtɪnɛ/</sub> | **rûniştibûn**<br><sub>ڕوونشتبوون</sub><br><sub>/ruːnɪʃtɪbuːn/</sub> |
-| 2pl | hûn | **rûniştine**<br><sub>ڕوونشتنە</sub><br><sub>/ruːnɪʃtɪnɛ/</sub> | **rûniştibûn**<br><sub>ڕوونشتبوون</sub><br><sub>/ruːnɪʃtɪbuːn/</sub> |
-| 3pl | ew | **rûniştine**<br><sub>ڕوونشتنە</sub><br><sub>/ruːnɪʃtɪnɛ/</sub> | **rûniştibûn**<br><sub>ڕوونشتبوون</sub><br><sub>/ruːnɪʃtɪbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **rûniştime**<br><sub>ڕوونشتمە</sub><br><sub>/ruːnɪʃtɪmɛ/</sub> | **nerûniştime**<br><sub>نەروونشتمە</sub><br><sub>/nɛɾuːnɪʃtɪmɛ/</sub> | **rûniştibûm**<br><sub>ڕوونشتبووم</sub><br><sub>/ruːnɪʃtɪbuːm/</sub> | **nerûniştibûm**<br><sub>نەروونشتبووم</sub><br><sub>/nɛɾuːnɪʃtɪbuːm/</sub> |
+| 2sg | tu | **rûniştiye**<br><sub>ڕوونشتیە</sub><br><sub>/ruːnɪʃtɪjɛ/</sub> | **nerûniştiye**<br><sub>نەروونشتیە</sub><br><sub>/nɛɾuːnɪʃtɪjɛ/</sub> | **rûniştibûyî**<br><sub>ڕوونشتبوویی</sub><br><sub>/ruːnɪʃtɪbuːjiː/</sub> | **nerûniştibûyî**<br><sub>نەروونشتبوویی</sub><br><sub>/nɛɾuːnɪʃtɪbuːjiː/</sub> |
+| 3sg | ew | **rûniştiye**<br><sub>ڕوونشتیە</sub><br><sub>/ruːnɪʃtɪjɛ/</sub> | **nerûniştiye**<br><sub>نەروونشتیە</sub><br><sub>/nɛɾuːnɪʃtɪjɛ/</sub> | **rûniştibû**<br><sub>ڕوونشتبوو</sub><br><sub>/ruːnɪʃtɪbuː/</sub> | **nerûniştibû**<br><sub>نەروونشتبوو</sub><br><sub>/nɛɾuːnɪʃtɪbuː/</sub> |
+| 1pl | em | **rûniştine**<br><sub>ڕوونشتنە</sub><br><sub>/ruːnɪʃtɪnɛ/</sub> | **nerûniştine**<br><sub>نەروونشتنە</sub><br><sub>/nɛɾuːnɪʃtɪnɛ/</sub> | **rûniştibûn**<br><sub>ڕوونشتبوون</sub><br><sub>/ruːnɪʃtɪbuːn/</sub> | **nerûniştibûn**<br><sub>نەروونشتبوون</sub><br><sub>/nɛɾuːnɪʃtɪbuːn/</sub> |
+| 2pl | hûn | **rûniştine**<br><sub>ڕوونشتنە</sub><br><sub>/ruːnɪʃtɪnɛ/</sub> | **nerûniştine**<br><sub>نەروونشتنە</sub><br><sub>/nɛɾuːnɪʃtɪnɛ/</sub> | **rûniştibûn**<br><sub>ڕوونشتبوون</sub><br><sub>/ruːnɪʃtɪbuːn/</sub> | **nerûniştibûn**<br><sub>نەروونشتبوون</sub><br><sub>/nɛɾuːnɪʃtɪbuːn/</sub> |
+| 3pl | ew | **rûniştine**<br><sub>ڕوونشتنە</sub><br><sub>/ruːnɪʃtɪnɛ/</sub> | **nerûniştine**<br><sub>نەروونشتنە</sub><br><sub>/nɛɾuːnɪʃtɪnɛ/</sub> | **rûniştibûn**<br><sub>ڕوونشتبوون</sub><br><sub>/ruːnɪʃtɪbuːn/</sub> | **nerûniştibûn**<br><sub>نەروونشتبوون</sub><br><sub>/nɛɾuːnɪʃtɪbuːn/</sub> |
+
+## Past subjunctive
+
+*rûniştin* (ڕوونشتن) “to sit” — present stem **rûdin**, past stem **rûnişt**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **birûniştibim**<br><sub>بروونشتبم</sub><br><sub>/bɪɾuːnɪʃtɪbɯm/</sub> |
+| 2sg | tu | **birûniştibî**<br><sub>بروونشتبی</sub><br><sub>/bɪɾuːnɪʃtɪbiː/</sub> |
+| 3sg | ew | **birûniştibe**<br><sub>بروونشتبە</sub><br><sub>/bɪɾuːnɪʃtɪbɛ/</sub> |
+| 1pl | em | **birûniştibin**<br><sub>بروونشتبن</sub><br><sub>/bɪɾuːnɪʃtɪbɯn/</sub> |
+| 2pl | hûn | **birûniştibin**<br><sub>بروونشتبن</sub><br><sub>/bɪɾuːnɪʃtɪbɯn/</sub> |
+| 3pl | ew | **birûniştibin**<br><sub>بروونشتبن</sub><br><sub>/bɪɾuːnɪʃtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*rûniştin* (ڕوونشتن) “to sit” — present stem **rûdin**, past stem **rûnişt**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nerûniştibim**<br><sub>نەروونشتبم</sub><br><sub>/nɛɾuːnɪʃtɪbɯm/</sub> |
+| 2sg | tu | **nerûniştibî**<br><sub>نەروونشتبی</sub><br><sub>/nɛɾuːnɪʃtɪbiː/</sub> |
+| 3sg | ew | **nerûniştibe**<br><sub>نەروونشتبە</sub><br><sub>/nɛɾuːnɪʃtɪbɛ/</sub> |
+| 1pl | em | **nerûniştibin**<br><sub>نەروونشتبن</sub><br><sub>/nɛɾuːnɪʃtɪbɯn/</sub> |
+| 2pl | hûn | **nerûniştibin**<br><sub>نەروونشتبن</sub><br><sub>/nɛɾuːnɪʃtɪbɯn/</sub> |
+| 3pl | ew | **nerûniştibin**<br><sub>نەروونشتبن</sub><br><sub>/nɛɾuːnɪʃtɪbɯn/</sub> |
 
 ## Imperative
 

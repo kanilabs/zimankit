@@ -70,16 +70,42 @@
 
 *anîn* (ئانین) “to bring” — present stem **în**, past stem **anî**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **anîme**<br><sub>ئانیمە</sub><br><sub>/aːniːmɛ/</sub> | **anîbûm**<br><sub>ئانیبووم</sub><br><sub>/aːniːbuːm/</sub> |
-| 2sg | te | tu | **aniyî**<br><sub>ئانیی</sub><br><sub>/aːnɪjiː/</sub> | **anîbûyî**<br><sub>ئانیبوویی</sub><br><sub>/aːniːbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **aniye**<br><sub>ئانیە</sub><br><sub>/aːnɪjɛ/</sub> | **anîbû**<br><sub>ئانیبوو</sub><br><sub>/aːniːbuː/</sub> |
-| 1pl | me | em | **anîne**<br><sub>ئانینە</sub><br><sub>/aːniːnɛ/</sub> | **anîbûn**<br><sub>ئانیبوون</sub><br><sub>/aːniːbuːn/</sub> |
-| 2pl | we | hûn | **anîne**<br><sub>ئانینە</sub><br><sub>/aːniːnɛ/</sub> | **anîbûn**<br><sub>ئانیبوون</sub><br><sub>/aːniːbuːn/</sub> |
-| 3pl | wan | ew | **anîne**<br><sub>ئانینە</sub><br><sub>/aːniːnɛ/</sub> | **anîbûn**<br><sub>ئانیبوون</sub><br><sub>/aːniːbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **anîme**<br><sub>ئانیمە</sub><br><sub>/aːniːmɛ/</sub> | **neanîme**<br><sub>نەئانیمە</sub><br><sub>/nɛaːniːmɛ/</sub> | **anîbûm**<br><sub>ئانیبووم</sub><br><sub>/aːniːbuːm/</sub> | **neanîbûm**<br><sub>نەئانیبووم</sub><br><sub>/nɛaːniːbuːm/</sub> |
+| 2sg | te | tu | **aniye**<br><sub>ئانیە</sub><br><sub>/aːnɪjɛ/</sub> | **neaniye**<br><sub>نەئانیە</sub><br><sub>/nɛaːnɪjɛ/</sub> | **anîbûyî**<br><sub>ئانیبوویی</sub><br><sub>/aːniːbuːjiː/</sub> | **neanîbûyî**<br><sub>نەئانیبوویی</sub><br><sub>/nɛaːniːbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **aniye**<br><sub>ئانیە</sub><br><sub>/aːnɪjɛ/</sub> | **neaniye**<br><sub>نەئانیە</sub><br><sub>/nɛaːnɪjɛ/</sub> | **anîbû**<br><sub>ئانیبوو</sub><br><sub>/aːniːbuː/</sub> | **neanîbû**<br><sub>نەئانیبوو</sub><br><sub>/nɛaːniːbuː/</sub> |
+| 1pl | me | em | **anîne**<br><sub>ئانینە</sub><br><sub>/aːniːnɛ/</sub> | **neanîne**<br><sub>نەئانینە</sub><br><sub>/nɛaːniːnɛ/</sub> | **anîbûn**<br><sub>ئانیبوون</sub><br><sub>/aːniːbuːn/</sub> | **neanîbûn**<br><sub>نەئانیبوون</sub><br><sub>/nɛaːniːbuːn/</sub> |
+| 2pl | we | hûn | **anîne**<br><sub>ئانینە</sub><br><sub>/aːniːnɛ/</sub> | **neanîne**<br><sub>نەئانینە</sub><br><sub>/nɛaːniːnɛ/</sub> | **anîbûn**<br><sub>ئانیبوون</sub><br><sub>/aːniːbuːn/</sub> | **neanîbûn**<br><sub>نەئانیبوون</sub><br><sub>/nɛaːniːbuːn/</sub> |
+| 3pl | wan | ew | **anîne**<br><sub>ئانینە</sub><br><sub>/aːniːnɛ/</sub> | **neanîne**<br><sub>نەئانینە</sub><br><sub>/nɛaːniːnɛ/</sub> | **anîbûn**<br><sub>ئانیبوون</sub><br><sub>/aːniːbuːn/</sub> | **neanîbûn**<br><sub>نەئانیبوون</sub><br><sub>/nɛaːniːbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*anîn* (ئانین) “to bring” — present stem **în**, past stem **anî**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bianîbim**<br><sub>بئانیبم</sub><br><sub>/bɪaːniːbɯm/</sub> |
+| 2sg | tu | **bianîbî**<br><sub>بئانیبی</sub><br><sub>/bɪaːniːbiː/</sub> |
+| 3sg | ew | **bianîbe**<br><sub>بئانیبە</sub><br><sub>/bɪaːniːbɛ/</sub> |
+| 1pl | em | **bianîbin**<br><sub>بئانیبن</sub><br><sub>/bɪaːniːbɯn/</sub> |
+| 2pl | hûn | **bianîbin**<br><sub>بئانیبن</sub><br><sub>/bɪaːniːbɯn/</sub> |
+| 3pl | ew | **bianîbin**<br><sub>بئانیبن</sub><br><sub>/bɪaːniːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*anîn* (ئانین) “to bring” — present stem **în**, past stem **anî**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **neanîbim**<br><sub>نەئانیبم</sub><br><sub>/nɛaːniːbɯm/</sub> |
+| 2sg | tu | **neanîbî**<br><sub>نەئانیبی</sub><br><sub>/nɛaːniːbiː/</sub> |
+| 3sg | ew | **neanîbe**<br><sub>نەئانیبە</sub><br><sub>/nɛaːniːbɛ/</sub> |
+| 1pl | em | **neanîbin**<br><sub>نەئانیبن</sub><br><sub>/nɛaːniːbɯn/</sub> |
+| 2pl | hûn | **neanîbin**<br><sub>نەئانیبن</sub><br><sub>/nɛaːniːbɯn/</sub> |
+| 3pl | ew | **neanîbin**<br><sub>نەئانیبن</sub><br><sub>/nɛaːniːbɯn/</sub> |
 
 ## Imperative
 

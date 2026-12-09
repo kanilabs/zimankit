@@ -66,14 +66,40 @@
 
 *ketin* (کەتن) “to fall, to enter” — present stem **kev**, past stem **ket**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **ketime**<br><sub>کەتمە</sub><br><sub>/kɛtɪmɛ/</sub> | **ketibûm**<br><sub>کەتبووم</sub><br><sub>/kɛtɪbuːm/</sub> |
-| 2sg | tu | **ketiyî**<br><sub>کەتیی</sub><br><sub>/kɛtɪjiː/</sub> | **ketibûyî**<br><sub>کەتبوویی</sub><br><sub>/kɛtɪbuːjiː/</sub> |
-| 3sg | ew | **ketiye**<br><sub>کەتیە</sub><br><sub>/kɛtɪjɛ/</sub> | **ketibû**<br><sub>کەتبوو</sub><br><sub>/kɛtɪbuː/</sub> |
-| 1pl | em | **ketine**<br><sub>کەتنە</sub><br><sub>/kɛtɪnɛ/</sub> | **ketibûn**<br><sub>کەتبوون</sub><br><sub>/kɛtɪbuːn/</sub> |
-| 2pl | hûn | **ketine**<br><sub>کەتنە</sub><br><sub>/kɛtɪnɛ/</sub> | **ketibûn**<br><sub>کەتبوون</sub><br><sub>/kɛtɪbuːn/</sub> |
-| 3pl | ew | **ketine**<br><sub>کەتنە</sub><br><sub>/kɛtɪnɛ/</sub> | **ketibûn**<br><sub>کەتبوون</sub><br><sub>/kɛtɪbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **ketime**<br><sub>کەتمە</sub><br><sub>/kɛtɪmɛ/</sub> | **neketime**<br><sub>نەکەتمە</sub><br><sub>/nɛkɛtɪmɛ/</sub> | **ketibûm**<br><sub>کەتبووم</sub><br><sub>/kɛtɪbuːm/</sub> | **neketibûm**<br><sub>نەکەتبووم</sub><br><sub>/nɛkɛtɪbuːm/</sub> |
+| 2sg | tu | **ketiye**<br><sub>کەتیە</sub><br><sub>/kɛtɪjɛ/</sub> | **neketiye**<br><sub>نەکەتیە</sub><br><sub>/nɛkɛtɪjɛ/</sub> | **ketibûyî**<br><sub>کەتبوویی</sub><br><sub>/kɛtɪbuːjiː/</sub> | **neketibûyî**<br><sub>نەکەتبوویی</sub><br><sub>/nɛkɛtɪbuːjiː/</sub> |
+| 3sg | ew | **ketiye**<br><sub>کەتیە</sub><br><sub>/kɛtɪjɛ/</sub> | **neketiye**<br><sub>نەکەتیە</sub><br><sub>/nɛkɛtɪjɛ/</sub> | **ketibû**<br><sub>کەتبوو</sub><br><sub>/kɛtɪbuː/</sub> | **neketibû**<br><sub>نەکەتبوو</sub><br><sub>/nɛkɛtɪbuː/</sub> |
+| 1pl | em | **ketine**<br><sub>کەتنە</sub><br><sub>/kɛtɪnɛ/</sub> | **neketine**<br><sub>نەکەتنە</sub><br><sub>/nɛkɛtɪnɛ/</sub> | **ketibûn**<br><sub>کەتبوون</sub><br><sub>/kɛtɪbuːn/</sub> | **neketibûn**<br><sub>نەکەتبوون</sub><br><sub>/nɛkɛtɪbuːn/</sub> |
+| 2pl | hûn | **ketine**<br><sub>کەتنە</sub><br><sub>/kɛtɪnɛ/</sub> | **neketine**<br><sub>نەکەتنە</sub><br><sub>/nɛkɛtɪnɛ/</sub> | **ketibûn**<br><sub>کەتبوون</sub><br><sub>/kɛtɪbuːn/</sub> | **neketibûn**<br><sub>نەکەتبوون</sub><br><sub>/nɛkɛtɪbuːn/</sub> |
+| 3pl | ew | **ketine**<br><sub>کەتنە</sub><br><sub>/kɛtɪnɛ/</sub> | **neketine**<br><sub>نەکەتنە</sub><br><sub>/nɛkɛtɪnɛ/</sub> | **ketibûn**<br><sub>کەتبوون</sub><br><sub>/kɛtɪbuːn/</sub> | **neketibûn**<br><sub>نەکەتبوون</sub><br><sub>/nɛkɛtɪbuːn/</sub> |
+
+## Past subjunctive
+
+*ketin* (کەتن) “to fall, to enter” — present stem **kev**, past stem **ket**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **biketibim**<br><sub>بکەتبم</sub><br><sub>/bɪkɛtɪbɯm/</sub> |
+| 2sg | tu | **biketibî**<br><sub>بکەتبی</sub><br><sub>/bɪkɛtɪbiː/</sub> |
+| 3sg | ew | **biketibe**<br><sub>بکەتبە</sub><br><sub>/bɪkɛtɪbɛ/</sub> |
+| 1pl | em | **biketibin**<br><sub>بکەتبن</sub><br><sub>/bɪkɛtɪbɯn/</sub> |
+| 2pl | hûn | **biketibin**<br><sub>بکەتبن</sub><br><sub>/bɪkɛtɪbɯn/</sub> |
+| 3pl | ew | **biketibin**<br><sub>بکەتبن</sub><br><sub>/bɪkɛtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*ketin* (کەتن) “to fall, to enter” — present stem **kev**, past stem **ket**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **neketibim**<br><sub>نەکەتبم</sub><br><sub>/nɛkɛtɪbɯm/</sub> |
+| 2sg | tu | **neketibî**<br><sub>نەکەتبی</sub><br><sub>/nɛkɛtɪbiː/</sub> |
+| 3sg | ew | **neketibe**<br><sub>نەکەتبە</sub><br><sub>/nɛkɛtɪbɛ/</sub> |
+| 1pl | em | **neketibin**<br><sub>نەکەتبن</sub><br><sub>/nɛkɛtɪbɯn/</sub> |
+| 2pl | hûn | **neketibin**<br><sub>نەکەتبن</sub><br><sub>/nɛkɛtɪbɯn/</sub> |
+| 3pl | ew | **neketibin**<br><sub>نەکەتبن</sub><br><sub>/nɛkɛtɪbɯn/</sub> |
 
 ## Imperative
 

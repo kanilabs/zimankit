@@ -70,16 +70,42 @@
 
 *kişandin* (کشاندن) “to pull, to draw” — present stem **kişîn**, past stem **kişand**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **kişandime**<br><sub>کشاندمە</sub><br><sub>/kɪʃaːndɪmɛ/</sub> | **kişandibûm**<br><sub>کشاندبووم</sub><br><sub>/kɪʃaːndɪbuːm/</sub> |
-| 2sg | te | tu | **kişandiyî**<br><sub>کشاندیی</sub><br><sub>/kɪʃaːndɪjiː/</sub> | **kişandibûyî**<br><sub>کشاندبوویی</sub><br><sub>/kɪʃaːndɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **kişandiye**<br><sub>کشاندیە</sub><br><sub>/kɪʃaːndɪjɛ/</sub> | **kişandibû**<br><sub>کشاندبوو</sub><br><sub>/kɪʃaːndɪbuː/</sub> |
-| 1pl | me | em | **kişandine**<br><sub>کشاندنە</sub><br><sub>/kɪʃaːndɪnɛ/</sub> | **kişandibûn**<br><sub>کشاندبوون</sub><br><sub>/kɪʃaːndɪbuːn/</sub> |
-| 2pl | we | hûn | **kişandine**<br><sub>کشاندنە</sub><br><sub>/kɪʃaːndɪnɛ/</sub> | **kişandibûn**<br><sub>کشاندبوون</sub><br><sub>/kɪʃaːndɪbuːn/</sub> |
-| 3pl | wan | ew | **kişandine**<br><sub>کشاندنە</sub><br><sub>/kɪʃaːndɪnɛ/</sub> | **kişandibûn**<br><sub>کشاندبوون</sub><br><sub>/kɪʃaːndɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **kişandime**<br><sub>کشاندمە</sub><br><sub>/kɪʃaːndɪmɛ/</sub> | **nekişandime**<br><sub>نەکشاندمە</sub><br><sub>/nɛkɪʃaːndɪmɛ/</sub> | **kişandibûm**<br><sub>کشاندبووم</sub><br><sub>/kɪʃaːndɪbuːm/</sub> | **nekişandibûm**<br><sub>نەکشاندبووم</sub><br><sub>/nɛkɪʃaːndɪbuːm/</sub> |
+| 2sg | te | tu | **kişandiye**<br><sub>کشاندیە</sub><br><sub>/kɪʃaːndɪjɛ/</sub> | **nekişandiye**<br><sub>نەکشاندیە</sub><br><sub>/nɛkɪʃaːndɪjɛ/</sub> | **kişandibûyî**<br><sub>کشاندبوویی</sub><br><sub>/kɪʃaːndɪbuːjiː/</sub> | **nekişandibûyî**<br><sub>نەکشاندبوویی</sub><br><sub>/nɛkɪʃaːndɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **kişandiye**<br><sub>کشاندیە</sub><br><sub>/kɪʃaːndɪjɛ/</sub> | **nekişandiye**<br><sub>نەکشاندیە</sub><br><sub>/nɛkɪʃaːndɪjɛ/</sub> | **kişandibû**<br><sub>کشاندبوو</sub><br><sub>/kɪʃaːndɪbuː/</sub> | **nekişandibû**<br><sub>نەکشاندبوو</sub><br><sub>/nɛkɪʃaːndɪbuː/</sub> |
+| 1pl | me | em | **kişandine**<br><sub>کشاندنە</sub><br><sub>/kɪʃaːndɪnɛ/</sub> | **nekişandine**<br><sub>نەکشاندنە</sub><br><sub>/nɛkɪʃaːndɪnɛ/</sub> | **kişandibûn**<br><sub>کشاندبوون</sub><br><sub>/kɪʃaːndɪbuːn/</sub> | **nekişandibûn**<br><sub>نەکشاندبوون</sub><br><sub>/nɛkɪʃaːndɪbuːn/</sub> |
+| 2pl | we | hûn | **kişandine**<br><sub>کشاندنە</sub><br><sub>/kɪʃaːndɪnɛ/</sub> | **nekişandine**<br><sub>نەکشاندنە</sub><br><sub>/nɛkɪʃaːndɪnɛ/</sub> | **kişandibûn**<br><sub>کشاندبوون</sub><br><sub>/kɪʃaːndɪbuːn/</sub> | **nekişandibûn**<br><sub>نەکشاندبوون</sub><br><sub>/nɛkɪʃaːndɪbuːn/</sub> |
+| 3pl | wan | ew | **kişandine**<br><sub>کشاندنە</sub><br><sub>/kɪʃaːndɪnɛ/</sub> | **nekişandine**<br><sub>نەکشاندنە</sub><br><sub>/nɛkɪʃaːndɪnɛ/</sub> | **kişandibûn**<br><sub>کشاندبوون</sub><br><sub>/kɪʃaːndɪbuːn/</sub> | **nekişandibûn**<br><sub>نەکشاندبوون</sub><br><sub>/nɛkɪʃaːndɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*kişandin* (کشاندن) “to pull, to draw” — present stem **kişîn**, past stem **kişand**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bikişandibim**<br><sub>بکشاندبم</sub><br><sub>/bɪkɪʃaːndɪbɯm/</sub> |
+| 2sg | tu | **bikişandibî**<br><sub>بکشاندبی</sub><br><sub>/bɪkɪʃaːndɪbiː/</sub> |
+| 3sg | ew | **bikişandibe**<br><sub>بکشاندبە</sub><br><sub>/bɪkɪʃaːndɪbɛ/</sub> |
+| 1pl | em | **bikişandibin**<br><sub>بکشاندبن</sub><br><sub>/bɪkɪʃaːndɪbɯn/</sub> |
+| 2pl | hûn | **bikişandibin**<br><sub>بکشاندبن</sub><br><sub>/bɪkɪʃaːndɪbɯn/</sub> |
+| 3pl | ew | **bikişandibin**<br><sub>بکشاندبن</sub><br><sub>/bɪkɪʃaːndɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*kişandin* (کشاندن) “to pull, to draw” — present stem **kişîn**, past stem **kişand**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nekişandibim**<br><sub>نەکشاندبم</sub><br><sub>/nɛkɪʃaːndɪbɯm/</sub> |
+| 2sg | tu | **nekişandibî**<br><sub>نەکشاندبی</sub><br><sub>/nɛkɪʃaːndɪbiː/</sub> |
+| 3sg | ew | **nekişandibe**<br><sub>نەکشاندبە</sub><br><sub>/nɛkɪʃaːndɪbɛ/</sub> |
+| 1pl | em | **nekişandibin**<br><sub>نەکشاندبن</sub><br><sub>/nɛkɪʃaːndɪbɯn/</sub> |
+| 2pl | hûn | **nekişandibin**<br><sub>نەکشاندبن</sub><br><sub>/nɛkɪʃaːndɪbɯn/</sub> |
+| 3pl | ew | **nekişandibin**<br><sub>نەکشاندبن</sub><br><sub>/nɛkɪʃaːndɪbɯn/</sub> |
 
 ## Imperative
 

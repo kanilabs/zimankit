@@ -70,16 +70,42 @@
 
 *parastin* (پاراستن) “to protect” — present stem **parêz**, past stem **parast**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **parastime**<br><sub>پاراستمە</sub><br><sub>/paːɾaːstɪmɛ/</sub> | **parastibûm**<br><sub>پاراستبووم</sub><br><sub>/paːɾaːstɪbuːm/</sub> |
-| 2sg | te | tu | **parastiyî**<br><sub>پاراستیی</sub><br><sub>/paːɾaːstɪjiː/</sub> | **parastibûyî**<br><sub>پاراستبوویی</sub><br><sub>/paːɾaːstɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **parastiye**<br><sub>پاراستیە</sub><br><sub>/paːɾaːstɪjɛ/</sub> | **parastibû**<br><sub>پاراستبوو</sub><br><sub>/paːɾaːstɪbuː/</sub> |
-| 1pl | me | em | **parastine**<br><sub>پاراستنە</sub><br><sub>/paːɾaːstɪnɛ/</sub> | **parastibûn**<br><sub>پاراستبوون</sub><br><sub>/paːɾaːstɪbuːn/</sub> |
-| 2pl | we | hûn | **parastine**<br><sub>پاراستنە</sub><br><sub>/paːɾaːstɪnɛ/</sub> | **parastibûn**<br><sub>پاراستبوون</sub><br><sub>/paːɾaːstɪbuːn/</sub> |
-| 3pl | wan | ew | **parastine**<br><sub>پاراستنە</sub><br><sub>/paːɾaːstɪnɛ/</sub> | **parastibûn**<br><sub>پاراستبوون</sub><br><sub>/paːɾaːstɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **parastime**<br><sub>پاراستمە</sub><br><sub>/paːɾaːstɪmɛ/</sub> | **neparastime**<br><sub>نەپاراستمە</sub><br><sub>/nɛpaːɾaːstɪmɛ/</sub> | **parastibûm**<br><sub>پاراستبووم</sub><br><sub>/paːɾaːstɪbuːm/</sub> | **neparastibûm**<br><sub>نەپاراستبووم</sub><br><sub>/nɛpaːɾaːstɪbuːm/</sub> |
+| 2sg | te | tu | **parastiye**<br><sub>پاراستیە</sub><br><sub>/paːɾaːstɪjɛ/</sub> | **neparastiye**<br><sub>نەپاراستیە</sub><br><sub>/nɛpaːɾaːstɪjɛ/</sub> | **parastibûyî**<br><sub>پاراستبوویی</sub><br><sub>/paːɾaːstɪbuːjiː/</sub> | **neparastibûyî**<br><sub>نەپاراستبوویی</sub><br><sub>/nɛpaːɾaːstɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **parastiye**<br><sub>پاراستیە</sub><br><sub>/paːɾaːstɪjɛ/</sub> | **neparastiye**<br><sub>نەپاراستیە</sub><br><sub>/nɛpaːɾaːstɪjɛ/</sub> | **parastibû**<br><sub>پاراستبوو</sub><br><sub>/paːɾaːstɪbuː/</sub> | **neparastibû**<br><sub>نەپاراستبوو</sub><br><sub>/nɛpaːɾaːstɪbuː/</sub> |
+| 1pl | me | em | **parastine**<br><sub>پاراستنە</sub><br><sub>/paːɾaːstɪnɛ/</sub> | **neparastine**<br><sub>نەپاراستنە</sub><br><sub>/nɛpaːɾaːstɪnɛ/</sub> | **parastibûn**<br><sub>پاراستبوون</sub><br><sub>/paːɾaːstɪbuːn/</sub> | **neparastibûn**<br><sub>نەپاراستبوون</sub><br><sub>/nɛpaːɾaːstɪbuːn/</sub> |
+| 2pl | we | hûn | **parastine**<br><sub>پاراستنە</sub><br><sub>/paːɾaːstɪnɛ/</sub> | **neparastine**<br><sub>نەپاراستنە</sub><br><sub>/nɛpaːɾaːstɪnɛ/</sub> | **parastibûn**<br><sub>پاراستبوون</sub><br><sub>/paːɾaːstɪbuːn/</sub> | **neparastibûn**<br><sub>نەپاراستبوون</sub><br><sub>/nɛpaːɾaːstɪbuːn/</sub> |
+| 3pl | wan | ew | **parastine**<br><sub>پاراستنە</sub><br><sub>/paːɾaːstɪnɛ/</sub> | **neparastine**<br><sub>نەپاراستنە</sub><br><sub>/nɛpaːɾaːstɪnɛ/</sub> | **parastibûn**<br><sub>پاراستبوون</sub><br><sub>/paːɾaːstɪbuːn/</sub> | **neparastibûn**<br><sub>نەپاراستبوون</sub><br><sub>/nɛpaːɾaːstɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*parastin* (پاراستن) “to protect” — present stem **parêz**, past stem **parast**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **biparastibim**<br><sub>بپاراستبم</sub><br><sub>/bɪpaːɾaːstɪbɯm/</sub> |
+| 2sg | tu | **biparastibî**<br><sub>بپاراستبی</sub><br><sub>/bɪpaːɾaːstɪbiː/</sub> |
+| 3sg | ew | **biparastibe**<br><sub>بپاراستبە</sub><br><sub>/bɪpaːɾaːstɪbɛ/</sub> |
+| 1pl | em | **biparastibin**<br><sub>بپاراستبن</sub><br><sub>/bɪpaːɾaːstɪbɯn/</sub> |
+| 2pl | hûn | **biparastibin**<br><sub>بپاراستبن</sub><br><sub>/bɪpaːɾaːstɪbɯn/</sub> |
+| 3pl | ew | **biparastibin**<br><sub>بپاراستبن</sub><br><sub>/bɪpaːɾaːstɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*parastin* (پاراستن) “to protect” — present stem **parêz**, past stem **parast**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **neparastibim**<br><sub>نەپاراستبم</sub><br><sub>/nɛpaːɾaːstɪbɯm/</sub> |
+| 2sg | tu | **neparastibî**<br><sub>نەپاراستبی</sub><br><sub>/nɛpaːɾaːstɪbiː/</sub> |
+| 3sg | ew | **neparastibe**<br><sub>نەپاراستبە</sub><br><sub>/nɛpaːɾaːstɪbɛ/</sub> |
+| 1pl | em | **neparastibin**<br><sub>نەپاراستبن</sub><br><sub>/nɛpaːɾaːstɪbɯn/</sub> |
+| 2pl | hûn | **neparastibin**<br><sub>نەپاراستبن</sub><br><sub>/nɛpaːɾaːstɪbɯn/</sub> |
+| 3pl | ew | **neparastibin**<br><sub>نەپاراستبن</sub><br><sub>/nɛpaːɾaːstɪbɯn/</sub> |
 
 ## Imperative
 

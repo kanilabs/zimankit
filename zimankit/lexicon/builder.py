@@ -281,7 +281,7 @@ def build(cfg: Config, lang: str) -> dict:
             e.sources |= dtags
 
     # verb index: core verbs + every verb lemma we know
-    known = {v.infinitive: v for v in core if not v.preverb}
+    known = {v.infinitive: v for v in core}  # preverb rows too: هەڵسانەوە is built on هەڵسان
     verbs = list(core)
     for w, e in lemmas.items():
         if "VERB" in e.pos and w not in known:

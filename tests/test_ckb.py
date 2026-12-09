@@ -123,6 +123,15 @@ def test_decline_round_trip(stem):
     ("ویستن", "دەمەوێت", ("person", "1sg")),
     ("گوتن", "گوترا", ("voice", "passive")),
     ("ناردن", "نێردرا", ("voice", "passive")),
+    # Wirya Omer Amin, Rêzmanî kar: p.41 (لێسترا / دەلێسترێ), p.15 (present stems)
+    ("لێستن", "لێسترا", ("voice", "passive")),
+    ("لێستن", "دەلێسترێ", ("voice", "passive")),
+    ("هەڵستان", "هەڵدەستێ", ("person", "3sg")),   # also Masoud Muhammad, Zarawesazî
+    ("هەڵسان", "هەڵدەسێ", ("person", "3sg")),     # (هەڵ)ستان, present ست / س
+    ("پشکووتن", "دەپشکوێ", ("person", "3sg")),
+    ("چێشتن", "دەچێژێ", ("person", "3sg")),
+    ("کرۆشتن", "دەکرۆژێ", ("person", "3sg")),
+    ("هەڵکردن", "هەڵمکرد", ("agent", "1sg")),      # Rênûsî kurdî p.14 lists هەڵکردن
 ])
 def test_verb_fixes(inf, form, feature):
     idx = verbs.default_index()
@@ -525,3 +534,48 @@ def test_ordinal_ending_needs_a_numeral():
 def test_regional_particle(word, lemma, variant):
     a = CkbAnalyzer().best(word)
     assert (a.lemma, a.pos, a.features.get("particle_variant")) == (lemma, "VERB", variant)
+
+
+def test_declared_preverb_survives_when_base_is_unlisted():
+    # ستان is not a verb of its own; the هەڵ row must keep its preverb (not دەهەڵستم)
+    idx = verbs.default_index()
+    v = idx.verbs["هەڵستان"]
+    assert v.preverb == "هەڵ"
+    assert not idx.lookup("دەهەڵستم") and not idx.lookup("دەهەڵسم")
+    assert verbs.default_index().verbs["پشکووتن"].transitive is False
+
+
+@pytest.mark.parametrize("word, stem, seg", [
+    # Rêzman sample (ckb-rezman-sample), the -کە / -یەکە section: مامۆستایەکە، مەلایەکە، کانییەکە
+    ("مامۆستایەکە", "مامۆستا", "مامۆستا+یەکە"),
+    ("مەلایەکە", "مەلا", "مەلا+یەکە"),
+    ("ماسییەکە", "ماسی", "ماسی+یەکە"),
+    # Kim, basic guide PDF p.34 (باوکمە) and Rêzman sample PDF p.8 (کتێبێک): possessive clitic, indefinite
+    ("باوکم", "باوک", "باوک+م"),
+    ("کتێبێک", "کتێب", "کتێب+ێک"),
+])
+def test_definite_allomorph_and_short_suffixes(word, stem, seg):
+    lex = SimpleLexicon()
+    lex.add(stem, "NOUN")
+    assert CkbAnalyzer(lex).best(word).segmentation == seg
+
+
+def test_glide_definite_without_lexicon():
+    assert CkbAnalyzer().best("مامۆستایەکە").segmentation == "مامۆستا+یەکە"
+
+
+def test_glide_definite_beats_listed_ezafe_form():
+    # corpora list the ezafe form نامەی (often commoner than نامە); نامەیەکە is still نامە+یەکە
+    lex = SimpleLexicon(freqs={"نامە": 2401, "نامەی": 3590})
+    lex.add("نامە", "NOUN")
+    lex.add("نامەی", "ADJ")
+    a = CkbAnalyzer(lex)
+    assert a.best("نامەیەکە").segmentation == "نامە+یەکە"
+    assert a.best("نامەیەکان").segmentation == "نامە+یەکان"
+
+
+def test_ewe_verb_keeps_preverb_of_its_base():
+    # the lexicon builder derives هەڵسانەوە from the core row هەڵسان (preverb هەڵ, intransitive)
+    known = {v.infinitive: v for v in verbs.load_core_verbs()}
+    v = verbs.make_verb("هەڵسانەوە", None, None, "lexicon", known)
+    assert (v.preverb, v.past, v.present, v.suffix, v.transitive) == ("هەڵ", "سا", "س", "ەوە", False)

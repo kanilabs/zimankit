@@ -66,14 +66,40 @@
 
 *gerîn* (گەرین) “to wander, to walk around” — present stem **ger**, past stem **gerî**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **gerîme**<br><sub>گەریمە</sub><br><sub>/ɡɛɾiːmɛ/</sub> | **gerîbûm**<br><sub>گەریبووم</sub><br><sub>/ɡɛɾiːbuːm/</sub> |
-| 2sg | tu | **geriyî**<br><sub>گەریی</sub><br><sub>/ɡɛɾɪjiː/</sub> | **gerîbûyî**<br><sub>گەریبوویی</sub><br><sub>/ɡɛɾiːbuːjiː/</sub> |
-| 3sg | ew | **geriye**<br><sub>گەریە</sub><br><sub>/ɡɛɾɪjɛ/</sub> | **gerîbû**<br><sub>گەریبوو</sub><br><sub>/ɡɛɾiːbuː/</sub> |
-| 1pl | em | **gerîne**<br><sub>گەرینە</sub><br><sub>/ɡɛɾiːnɛ/</sub> | **gerîbûn**<br><sub>گەریبوون</sub><br><sub>/ɡɛɾiːbuːn/</sub> |
-| 2pl | hûn | **gerîne**<br><sub>گەرینە</sub><br><sub>/ɡɛɾiːnɛ/</sub> | **gerîbûn**<br><sub>گەریبوون</sub><br><sub>/ɡɛɾiːbuːn/</sub> |
-| 3pl | ew | **gerîne**<br><sub>گەرینە</sub><br><sub>/ɡɛɾiːnɛ/</sub> | **gerîbûn**<br><sub>گەریبوون</sub><br><sub>/ɡɛɾiːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **gerîme**<br><sub>گەریمە</sub><br><sub>/ɡɛɾiːmɛ/</sub> | **negerîme**<br><sub>نەگەریمە</sub><br><sub>/nɛɡɛɾiːmɛ/</sub> | **gerîbûm**<br><sub>گەریبووم</sub><br><sub>/ɡɛɾiːbuːm/</sub> | **negerîbûm**<br><sub>نەگەریبووم</sub><br><sub>/nɛɡɛɾiːbuːm/</sub> |
+| 2sg | tu | **geriye**<br><sub>گەریە</sub><br><sub>/ɡɛɾɪjɛ/</sub> | **negeriye**<br><sub>نەگەریە</sub><br><sub>/nɛɡɛɾɪjɛ/</sub> | **gerîbûyî**<br><sub>گەریبوویی</sub><br><sub>/ɡɛɾiːbuːjiː/</sub> | **negerîbûyî**<br><sub>نەگەریبوویی</sub><br><sub>/nɛɡɛɾiːbuːjiː/</sub> |
+| 3sg | ew | **geriye**<br><sub>گەریە</sub><br><sub>/ɡɛɾɪjɛ/</sub> | **negeriye**<br><sub>نەگەریە</sub><br><sub>/nɛɡɛɾɪjɛ/</sub> | **gerîbû**<br><sub>گەریبوو</sub><br><sub>/ɡɛɾiːbuː/</sub> | **negerîbû**<br><sub>نەگەریبوو</sub><br><sub>/nɛɡɛɾiːbuː/</sub> |
+| 1pl | em | **gerîne**<br><sub>گەرینە</sub><br><sub>/ɡɛɾiːnɛ/</sub> | **negerîne**<br><sub>نەگەرینە</sub><br><sub>/nɛɡɛɾiːnɛ/</sub> | **gerîbûn**<br><sub>گەریبوون</sub><br><sub>/ɡɛɾiːbuːn/</sub> | **negerîbûn**<br><sub>نەگەریبوون</sub><br><sub>/nɛɡɛɾiːbuːn/</sub> |
+| 2pl | hûn | **gerîne**<br><sub>گەرینە</sub><br><sub>/ɡɛɾiːnɛ/</sub> | **negerîne**<br><sub>نەگەرینە</sub><br><sub>/nɛɡɛɾiːnɛ/</sub> | **gerîbûn**<br><sub>گەریبوون</sub><br><sub>/ɡɛɾiːbuːn/</sub> | **negerîbûn**<br><sub>نەگەریبوون</sub><br><sub>/nɛɡɛɾiːbuːn/</sub> |
+| 3pl | ew | **gerîne**<br><sub>گەرینە</sub><br><sub>/ɡɛɾiːnɛ/</sub> | **negerîne**<br><sub>نەگەرینە</sub><br><sub>/nɛɡɛɾiːnɛ/</sub> | **gerîbûn**<br><sub>گەریبوون</sub><br><sub>/ɡɛɾiːbuːn/</sub> | **negerîbûn**<br><sub>نەگەریبوون</sub><br><sub>/nɛɡɛɾiːbuːn/</sub> |
+
+## Past subjunctive
+
+*gerîn* (گەرین) “to wander, to walk around” — present stem **ger**, past stem **gerî**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bigerîbim**<br><sub>بگەریبم</sub><br><sub>/bɪɡɛɾiːbɯm/</sub> |
+| 2sg | tu | **bigerîbî**<br><sub>بگەریبی</sub><br><sub>/bɪɡɛɾiːbiː/</sub> |
+| 3sg | ew | **bigerîbe**<br><sub>بگەریبە</sub><br><sub>/bɪɡɛɾiːbɛ/</sub> |
+| 1pl | em | **bigerîbin**<br><sub>بگەریبن</sub><br><sub>/bɪɡɛɾiːbɯn/</sub> |
+| 2pl | hûn | **bigerîbin**<br><sub>بگەریبن</sub><br><sub>/bɪɡɛɾiːbɯn/</sub> |
+| 3pl | ew | **bigerîbin**<br><sub>بگەریبن</sub><br><sub>/bɪɡɛɾiːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*gerîn* (گەرین) “to wander, to walk around” — present stem **ger**, past stem **gerî**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **negerîbim**<br><sub>نەگەریبم</sub><br><sub>/nɛɡɛɾiːbɯm/</sub> |
+| 2sg | tu | **negerîbî**<br><sub>نەگەریبی</sub><br><sub>/nɛɡɛɾiːbiː/</sub> |
+| 3sg | ew | **negerîbe**<br><sub>نەگەریبە</sub><br><sub>/nɛɡɛɾiːbɛ/</sub> |
+| 1pl | em | **negerîbin**<br><sub>نەگەریبن</sub><br><sub>/nɛɡɛɾiːbɯn/</sub> |
+| 2pl | hûn | **negerîbin**<br><sub>نەگەریبن</sub><br><sub>/nɛɡɛɾiːbɯn/</sub> |
+| 3pl | ew | **negerîbin**<br><sub>نەگەریبن</sub><br><sub>/nɛɡɛɾiːbɯn/</sub> |
 
 ## Imperative
 

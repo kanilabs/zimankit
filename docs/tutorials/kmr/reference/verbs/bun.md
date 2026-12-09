@@ -66,14 +66,40 @@
 
 *bûn* (بوون) “to be, to become” — present stem **b**, past stem **bû**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **bûme**<br><sub>بوومە</sub><br><sub>/buːmɛ/</sub> | **bûbûm**<br><sub>بووبووم</sub><br><sub>/buːbuːm/</sub> |
-| 2sg | tu | **bûyî**<br><sub>بوویی</sub><br><sub>/buːjiː/</sub> | **bûbûyî**<br><sub>بووبوویی</sub><br><sub>/buːbuːjiː/</sub> |
-| 3sg | ew | **bûye**<br><sub>بوویە</sub><br><sub>/buːjɛ/</sub> | **bûbû**<br><sub>بووبوو</sub><br><sub>/buːbuː/</sub> |
-| 1pl | em | **bûne**<br><sub>بوونە</sub><br><sub>/buːnɛ/</sub> | **bûbûn**<br><sub>بووبوون</sub><br><sub>/buːbuːn/</sub> |
-| 2pl | hûn | **bûne**<br><sub>بوونە</sub><br><sub>/buːnɛ/</sub> | **bûbûn**<br><sub>بووبوون</sub><br><sub>/buːbuːn/</sub> |
-| 3pl | ew | **bûne**<br><sub>بوونە</sub><br><sub>/buːnɛ/</sub> | **bûbûn**<br><sub>بووبوون</sub><br><sub>/buːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **bûme**<br><sub>بوومە</sub><br><sub>/buːmɛ/</sub> | **nebûme**<br><sub>نەبوومە</sub><br><sub>/nɛbuːmɛ/</sub> | **bûbûm**<br><sub>بووبووم</sub><br><sub>/buːbuːm/</sub> | **nebûbûm**<br><sub>نەبووبووم</sub><br><sub>/nɛbuːbuːm/</sub> |
+| 2sg | tu | **bûye**<br><sub>بوویە</sub><br><sub>/buːjɛ/</sub> | **nebûye**<br><sub>نەبوویە</sub><br><sub>/nɛbuːjɛ/</sub> | **bûbûyî**<br><sub>بووبوویی</sub><br><sub>/buːbuːjiː/</sub> | **nebûbûyî**<br><sub>نەبووبوویی</sub><br><sub>/nɛbuːbuːjiː/</sub> |
+| 3sg | ew | **bûye**<br><sub>بوویە</sub><br><sub>/buːjɛ/</sub> | **nebûye**<br><sub>نەبوویە</sub><br><sub>/nɛbuːjɛ/</sub> | **bûbû**<br><sub>بووبوو</sub><br><sub>/buːbuː/</sub> | **nebûbû**<br><sub>نەبووبوو</sub><br><sub>/nɛbuːbuː/</sub> |
+| 1pl | em | **bûne**<br><sub>بوونە</sub><br><sub>/buːnɛ/</sub> | **nebûne**<br><sub>نەبوونە</sub><br><sub>/nɛbuːnɛ/</sub> | **bûbûn**<br><sub>بووبوون</sub><br><sub>/buːbuːn/</sub> | **nebûbûn**<br><sub>نەبووبوون</sub><br><sub>/nɛbuːbuːn/</sub> |
+| 2pl | hûn | **bûne**<br><sub>بوونە</sub><br><sub>/buːnɛ/</sub> | **nebûne**<br><sub>نەبوونە</sub><br><sub>/nɛbuːnɛ/</sub> | **bûbûn**<br><sub>بووبوون</sub><br><sub>/buːbuːn/</sub> | **nebûbûn**<br><sub>نەبووبوون</sub><br><sub>/nɛbuːbuːn/</sub> |
+| 3pl | ew | **bûne**<br><sub>بوونە</sub><br><sub>/buːnɛ/</sub> | **nebûne**<br><sub>نەبوونە</sub><br><sub>/nɛbuːnɛ/</sub> | **bûbûn**<br><sub>بووبوون</sub><br><sub>/buːbuːn/</sub> | **nebûbûn**<br><sub>نەبووبوون</sub><br><sub>/nɛbuːbuːn/</sub> |
+
+## Past subjunctive
+
+*bûn* (بوون) “to be, to become” — present stem **b**, past stem **bû**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bibûbim**<br><sub>ببووبم</sub><br><sub>/bɪbuːbɯm/</sub> |
+| 2sg | tu | **bibûbî**<br><sub>ببووبی</sub><br><sub>/bɪbuːbiː/</sub> |
+| 3sg | ew | **bibûbe**<br><sub>ببووبە</sub><br><sub>/bɪbuːbɛ/</sub> |
+| 1pl | em | **bibûbin**<br><sub>ببووبن</sub><br><sub>/bɪbuːbɯn/</sub> |
+| 2pl | hûn | **bibûbin**<br><sub>ببووبن</sub><br><sub>/bɪbuːbɯn/</sub> |
+| 3pl | ew | **bibûbin**<br><sub>ببووبن</sub><br><sub>/bɪbuːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*bûn* (بوون) “to be, to become” — present stem **b**, past stem **bû**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nebûbim**<br><sub>نەبووبم</sub><br><sub>/nɛbuːbɯm/</sub> |
+| 2sg | tu | **nebûbî**<br><sub>نەبووبی</sub><br><sub>/nɛbuːbiː/</sub> |
+| 3sg | ew | **nebûbe**<br><sub>نەبووبە</sub><br><sub>/nɛbuːbɛ/</sub> |
+| 1pl | em | **nebûbin**<br><sub>نەبووبن</sub><br><sub>/nɛbuːbɯn/</sub> |
+| 2pl | hûn | **nebûbin**<br><sub>نەبووبن</sub><br><sub>/nɛbuːbɯn/</sub> |
+| 3pl | ew | **nebûbin**<br><sub>نەبووبن</sub><br><sub>/nɛbuːbɯn/</sub> |
 
 ## Imperative
 

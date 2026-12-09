@@ -68,9 +68,12 @@ INFLECTIONS: tuple[tuple[str, str, dict[str, str], str | None], ...] = (
 DERIVATIONS: tuple[tuple[str, str, str], ...] = (
     ("ahî", "ABST", "NOUN"), ("tî", "ABST", "NOUN"), ("anî", "ABST", "NOUN"), ("î", "ABST|ADJZ", "NOUN"),
     ("dar", "POSSR", "ADJ"), ("van", "AGENT", "NOUN"), ("kar", "AGENT", "NOUN"), ("ger", "AGENT", "NOUN"),
-    ("istan", "PLACE", "NOUN"), ("stan", "PLACE", "NOUN"),  # kurd+istan, bulgar+istan ("geh", "PLACE", "NOUN"), ("xane", "PLACE", "NOUN"), ("ane", "ADVZ", "ADV"),
+    ("istan", "PLACE", "NOUN"), ("stan", "PLACE", "NOUN"),  # kurd+istan, bulgar+istan
+    ("geh", "PLACE", "NOUN"), ("xane", "PLACE", "NOUN"), ("ane", "ADVZ", "ADV"),
     ("tir", "CMPR", "ADJ"), ("tirîn", "SUPL", "ADJ"), ("ok", "DIM", "NOUN"), ("ik", "DIM", "NOUN"),
 )
+_CLASS_TAGS = frozenset({"PLACE", "ADVZ", "CMPR", "SUPL"})  # suffixes that fix the word class: mêr+ane is ADV
+_DERIV_TAGS = frozenset(tag for _, tag, _ in DERIVATIONS)
 POS_PRIORITY = ("VERB", "NOUN", "PROPN", "ADJ", "ADV", "PRON", "NUM", "ADP", "CCONJ", "SCONJ", "DET", "AUX", "PART", "INTJ")
 
 
@@ -209,7 +212,12 @@ class KmrAnalyzer:
                 score -= 2.0  # e.g. -a (feminine ezafe) on a masculine noun
             if pos_hint == "NOUN" and known and "NOUN" not in known and "PROPN" not in known and "ADJ" not in known:
                 score -= 1.0
-            pos = pos_hint if pos_hint and (not known or pos_hint in known) else next((p for p in POS_PRIORITY if p in known), pos_hint or "NOUN")
+            if segs and segs[0][1] in _DERIV_TAGS and stem + segs[0][0] in self.lexicon:
+                score -= 3.0  # a listed word stays whole: pirtûkxane+ya, not pirtûk+xane+ya
+            if any(t in _CLASS_TAGS for _, t in segs):
+                pos = pos_hint  # a class-changing suffix sets the word class (mêr+ane -> ADV)
+            else:
+                pos = pos_hint if pos_hint and (not known or pos_hint in known) else next((p for p in POS_PRIORITY if p in known), pos_hint or "NOUN")
             if not segs and stem in self.fw:
                 pos, extra = self.fw[stem]
                 feats = {**feats, **extra}

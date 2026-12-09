@@ -66,14 +66,40 @@
 
 *hatin* (هاتن) “to come” — present stem **ê**, past stem **hat**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **hatime**<br><sub>هاتمە</sub><br><sub>/haːtɪmɛ/</sub> | **hatibûm**<br><sub>هاتبووم</sub><br><sub>/haːtɪbuːm/</sub> |
-| 2sg | tu | **hatiyî**<br><sub>هاتیی</sub><br><sub>/haːtɪjiː/</sub> | **hatibûyî**<br><sub>هاتبوویی</sub><br><sub>/haːtɪbuːjiː/</sub> |
-| 3sg | ew | **hatiye**<br><sub>هاتیە</sub><br><sub>/haːtɪjɛ/</sub> | **hatibû**<br><sub>هاتبوو</sub><br><sub>/haːtɪbuː/</sub> |
-| 1pl | em | **hatine**<br><sub>هاتنە</sub><br><sub>/haːtɪnɛ/</sub> | **hatibûn**<br><sub>هاتبوون</sub><br><sub>/haːtɪbuːn/</sub> |
-| 2pl | hûn | **hatine**<br><sub>هاتنە</sub><br><sub>/haːtɪnɛ/</sub> | **hatibûn**<br><sub>هاتبوون</sub><br><sub>/haːtɪbuːn/</sub> |
-| 3pl | ew | **hatine**<br><sub>هاتنە</sub><br><sub>/haːtɪnɛ/</sub> | **hatibûn**<br><sub>هاتبوون</sub><br><sub>/haːtɪbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **hatime**<br><sub>هاتمە</sub><br><sub>/haːtɪmɛ/</sub> | **nehatime**<br><sub>نەهاتمە</sub><br><sub>/nɛhaːtɪmɛ/</sub> | **hatibûm**<br><sub>هاتبووم</sub><br><sub>/haːtɪbuːm/</sub> | **nehatibûm**<br><sub>نەهاتبووم</sub><br><sub>/nɛhaːtɪbuːm/</sub> |
+| 2sg | tu | **hatiye**<br><sub>هاتیە</sub><br><sub>/haːtɪjɛ/</sub> | **nehatiye**<br><sub>نەهاتیە</sub><br><sub>/nɛhaːtɪjɛ/</sub> | **hatibûyî**<br><sub>هاتبوویی</sub><br><sub>/haːtɪbuːjiː/</sub> | **nehatibûyî**<br><sub>نەهاتبوویی</sub><br><sub>/nɛhaːtɪbuːjiː/</sub> |
+| 3sg | ew | **hatiye**<br><sub>هاتیە</sub><br><sub>/haːtɪjɛ/</sub> | **nehatiye**<br><sub>نەهاتیە</sub><br><sub>/nɛhaːtɪjɛ/</sub> | **hatibû**<br><sub>هاتبوو</sub><br><sub>/haːtɪbuː/</sub> | **nehatibû**<br><sub>نەهاتبوو</sub><br><sub>/nɛhaːtɪbuː/</sub> |
+| 1pl | em | **hatine**<br><sub>هاتنە</sub><br><sub>/haːtɪnɛ/</sub> | **nehatine**<br><sub>نەهاتنە</sub><br><sub>/nɛhaːtɪnɛ/</sub> | **hatibûn**<br><sub>هاتبوون</sub><br><sub>/haːtɪbuːn/</sub> | **nehatibûn**<br><sub>نەهاتبوون</sub><br><sub>/nɛhaːtɪbuːn/</sub> |
+| 2pl | hûn | **hatine**<br><sub>هاتنە</sub><br><sub>/haːtɪnɛ/</sub> | **nehatine**<br><sub>نەهاتنە</sub><br><sub>/nɛhaːtɪnɛ/</sub> | **hatibûn**<br><sub>هاتبوون</sub><br><sub>/haːtɪbuːn/</sub> | **nehatibûn**<br><sub>نەهاتبوون</sub><br><sub>/nɛhaːtɪbuːn/</sub> |
+| 3pl | ew | **hatine**<br><sub>هاتنە</sub><br><sub>/haːtɪnɛ/</sub> | **nehatine**<br><sub>نەهاتنە</sub><br><sub>/nɛhaːtɪnɛ/</sub> | **hatibûn**<br><sub>هاتبوون</sub><br><sub>/haːtɪbuːn/</sub> | **nehatibûn**<br><sub>نەهاتبوون</sub><br><sub>/nɛhaːtɪbuːn/</sub> |
+
+## Past subjunctive
+
+*hatin* (هاتن) “to come” — present stem **ê**, past stem **hat**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bihatibim**<br><sub>بهاتبم</sub><br><sub>/bɪhaːtɪbɯm/</sub> |
+| 2sg | tu | **bihatibî**<br><sub>بهاتبی</sub><br><sub>/bɪhaːtɪbiː/</sub> |
+| 3sg | ew | **bihatibe**<br><sub>بهاتبە</sub><br><sub>/bɪhaːtɪbɛ/</sub> |
+| 1pl | em | **bihatibin**<br><sub>بهاتبن</sub><br><sub>/bɪhaːtɪbɯn/</sub> |
+| 2pl | hûn | **bihatibin**<br><sub>بهاتبن</sub><br><sub>/bɪhaːtɪbɯn/</sub> |
+| 3pl | ew | **bihatibin**<br><sub>بهاتبن</sub><br><sub>/bɪhaːtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*hatin* (هاتن) “to come” — present stem **ê**, past stem **hat**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nehatibim**<br><sub>نەهاتبم</sub><br><sub>/nɛhaːtɪbɯm/</sub> |
+| 2sg | tu | **nehatibî**<br><sub>نەهاتبی</sub><br><sub>/nɛhaːtɪbiː/</sub> |
+| 3sg | ew | **nehatibe**<br><sub>نەهاتبە</sub><br><sub>/nɛhaːtɪbɛ/</sub> |
+| 1pl | em | **nehatibin**<br><sub>نەهاتبن</sub><br><sub>/nɛhaːtɪbɯn/</sub> |
+| 2pl | hûn | **nehatibin**<br><sub>نەهاتبن</sub><br><sub>/nɛhaːtɪbɯn/</sub> |
+| 3pl | ew | **nehatibin**<br><sub>نەهاتبن</sub><br><sub>/nɛhaːtɪbɯn/</sub> |
 
 ## Imperative
 

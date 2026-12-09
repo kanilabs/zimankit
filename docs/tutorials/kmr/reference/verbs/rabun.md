@@ -67,14 +67,40 @@
 
 *rabûn* (ڕابوون) “to get up, to stand up” — present stem **b**, past stem **bû**, intransitive, preverb **ra**
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **rabûme**<br><sub>ڕابوومە</sub><br><sub>/raːbuːmɛ/</sub> | **rabûbûm**<br><sub>ڕابووبووم</sub><br><sub>/raːbuːbuːm/</sub> |
-| 2sg | tu | **rabûyî**<br><sub>ڕابوویی</sub><br><sub>/raːbuːjiː/</sub> | **rabûbûyî**<br><sub>ڕابووبوویی</sub><br><sub>/raːbuːbuːjiː/</sub> |
-| 3sg | ew | **rabûye**<br><sub>ڕابوویە</sub><br><sub>/raːbuːjɛ/</sub> | **rabûbû**<br><sub>ڕابووبوو</sub><br><sub>/raːbuːbuː/</sub> |
-| 1pl | em | **rabûne**<br><sub>ڕابوونە</sub><br><sub>/raːbuːnɛ/</sub> | **rabûbûn**<br><sub>ڕابووبوون</sub><br><sub>/raːbuːbuːn/</sub> |
-| 2pl | hûn | **rabûne**<br><sub>ڕابوونە</sub><br><sub>/raːbuːnɛ/</sub> | **rabûbûn**<br><sub>ڕابووبوون</sub><br><sub>/raːbuːbuːn/</sub> |
-| 3pl | ew | **rabûne**<br><sub>ڕابوونە</sub><br><sub>/raːbuːnɛ/</sub> | **rabûbûn**<br><sub>ڕابووبوون</sub><br><sub>/raːbuːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **rabûme**<br><sub>ڕابوومە</sub><br><sub>/raːbuːmɛ/</sub> | **ranebûme**<br><sub>ڕانەبوومە</sub><br><sub>/raːnɛbuːmɛ/</sub> | **rabûbûm**<br><sub>ڕابووبووم</sub><br><sub>/raːbuːbuːm/</sub> | **ranebûbûm**<br><sub>ڕانەبووبووم</sub><br><sub>/raːnɛbuːbuːm/</sub> |
+| 2sg | tu | **rabûye**<br><sub>ڕابوویە</sub><br><sub>/raːbuːjɛ/</sub> | **ranebûye**<br><sub>ڕانەبوویە</sub><br><sub>/raːnɛbuːjɛ/</sub> | **rabûbûyî**<br><sub>ڕابووبوویی</sub><br><sub>/raːbuːbuːjiː/</sub> | **ranebûbûyî**<br><sub>ڕانەبووبوویی</sub><br><sub>/raːnɛbuːbuːjiː/</sub> |
+| 3sg | ew | **rabûye**<br><sub>ڕابوویە</sub><br><sub>/raːbuːjɛ/</sub> | **ranebûye**<br><sub>ڕانەبوویە</sub><br><sub>/raːnɛbuːjɛ/</sub> | **rabûbû**<br><sub>ڕابووبوو</sub><br><sub>/raːbuːbuː/</sub> | **ranebûbû**<br><sub>ڕانەبووبوو</sub><br><sub>/raːnɛbuːbuː/</sub> |
+| 1pl | em | **rabûne**<br><sub>ڕابوونە</sub><br><sub>/raːbuːnɛ/</sub> | **ranebûne**<br><sub>ڕانەبوونە</sub><br><sub>/raːnɛbuːnɛ/</sub> | **rabûbûn**<br><sub>ڕابووبوون</sub><br><sub>/raːbuːbuːn/</sub> | **ranebûbûn**<br><sub>ڕانەبووبوون</sub><br><sub>/raːnɛbuːbuːn/</sub> |
+| 2pl | hûn | **rabûne**<br><sub>ڕابوونە</sub><br><sub>/raːbuːnɛ/</sub> | **ranebûne**<br><sub>ڕانەبوونە</sub><br><sub>/raːnɛbuːnɛ/</sub> | **rabûbûn**<br><sub>ڕابووبوون</sub><br><sub>/raːbuːbuːn/</sub> | **ranebûbûn**<br><sub>ڕانەبووبوون</sub><br><sub>/raːnɛbuːbuːn/</sub> |
+| 3pl | ew | **rabûne**<br><sub>ڕابوونە</sub><br><sub>/raːbuːnɛ/</sub> | **ranebûne**<br><sub>ڕانەبوونە</sub><br><sub>/raːnɛbuːnɛ/</sub> | **rabûbûn**<br><sub>ڕابووبوون</sub><br><sub>/raːbuːbuːn/</sub> | **ranebûbûn**<br><sub>ڕانەبووبوون</sub><br><sub>/raːnɛbuːbuːn/</sub> |
+
+## Past subjunctive
+
+*rabûn* (ڕابوون) “to get up, to stand up” — present stem **b**, past stem **bû**, intransitive, preverb **ra**
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **rabûbim**<br><sub>ڕابووبم</sub><br><sub>/raːbuːbɯm/</sub> |
+| 2sg | tu | **rabûbî**<br><sub>ڕابووبی</sub><br><sub>/raːbuːbiː/</sub> |
+| 3sg | ew | **rabûbe**<br><sub>ڕابووبە</sub><br><sub>/raːbuːbɛ/</sub> |
+| 1pl | em | **rabûbin**<br><sub>ڕابووبن</sub><br><sub>/raːbuːbɯn/</sub> |
+| 2pl | hûn | **rabûbin**<br><sub>ڕابووبن</sub><br><sub>/raːbuːbɯn/</sub> |
+| 3pl | ew | **rabûbin**<br><sub>ڕابووبن</sub><br><sub>/raːbuːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*rabûn* (ڕابوون) “to get up, to stand up” — present stem **b**, past stem **bû**, intransitive, preverb **ra**
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **ranebûbim**<br><sub>ڕانەبووبم</sub><br><sub>/raːnɛbuːbɯm/</sub> |
+| 2sg | tu | **ranebûbî**<br><sub>ڕانەبووبی</sub><br><sub>/raːnɛbuːbiː/</sub> |
+| 3sg | ew | **ranebûbe**<br><sub>ڕانەبووبە</sub><br><sub>/raːnɛbuːbɛ/</sub> |
+| 1pl | em | **ranebûbin**<br><sub>ڕانەبووبن</sub><br><sub>/raːnɛbuːbɯn/</sub> |
+| 2pl | hûn | **ranebûbin**<br><sub>ڕانەبووبن</sub><br><sub>/raːnɛbuːbɯn/</sub> |
+| 3pl | ew | **ranebûbin**<br><sub>ڕانەبووبن</sub><br><sub>/raːnɛbuːbɯn/</sub> |
 
 ## Imperative
 

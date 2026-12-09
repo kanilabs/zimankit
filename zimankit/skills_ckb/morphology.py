@@ -349,6 +349,13 @@ class CkbAnalyzer:
                     score -= 6.0  # a typo for لەگەڵ, not لە+گەل
                 if af.tag == "E" and (word in self.lexicon or word in self.fw):
                     score -= 3.0  # a listed word stays whole
+                if af.tag == "E" and segs.index((form, tag, af)) > 0 and segs[segs.index((form, tag, af)) - 1][0] == "یەک":
+                    score -= 0.5  # مامۆستایەکە reads first as the definite allomorph یەکە (Rêzman sample, the -کە / -یەکە section)
+                if af.form in ("ەکە", "ەکان") and len(stem) > 2 and stem[-1] == "ی" and stem[-2] in "اۆێوە":
+                    if stem not in self.lexicon:
+                        score -= 0.2  # unlisted مامۆستای+ەکە: the glide reading مامۆستا+یەکە comes first
+                    elif stem[:-1] in self.lexicon:
+                        score -= 0.5  # نامەی (an ezafe form listed from corpora) loses to نامە+یەکە
                 if af.tag.startswith("VOC"):
                     # only on a listed word, alone: کچ+ینە, but not شیرینە (listed); ێ stays behind the indefinite
                     if stem not in self.lexicon or len(segs) > 1:

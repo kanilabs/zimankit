@@ -70,16 +70,42 @@
 
 *xwestin* (خوەستن) “to want” — present stem **xwaz**, past stem **xwest**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **xwestime**<br><sub>خوەستمە</sub><br><sub>/xʷɛstɪmɛ/</sub> | **xwestibûm**<br><sub>خوەستبووم</sub><br><sub>/xʷɛstɪbuːm/</sub> |
-| 2sg | te | tu | **xwestiyî**<br><sub>خوەستیی</sub><br><sub>/xʷɛstɪjiː/</sub> | **xwestibûyî**<br><sub>خوەستبوویی</sub><br><sub>/xʷɛstɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **xwestiye**<br><sub>خوەستیە</sub><br><sub>/xʷɛstɪjɛ/</sub> | **xwestibû**<br><sub>خوەستبوو</sub><br><sub>/xʷɛstɪbuː/</sub> |
-| 1pl | me | em | **xwestine**<br><sub>خوەستنە</sub><br><sub>/xʷɛstɪnɛ/</sub> | **xwestibûn**<br><sub>خوەستبوون</sub><br><sub>/xʷɛstɪbuːn/</sub> |
-| 2pl | we | hûn | **xwestine**<br><sub>خوەستنە</sub><br><sub>/xʷɛstɪnɛ/</sub> | **xwestibûn**<br><sub>خوەستبوون</sub><br><sub>/xʷɛstɪbuːn/</sub> |
-| 3pl | wan | ew | **xwestine**<br><sub>خوەستنە</sub><br><sub>/xʷɛstɪnɛ/</sub> | **xwestibûn**<br><sub>خوەستبوون</sub><br><sub>/xʷɛstɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **xwestime**<br><sub>خوەستمە</sub><br><sub>/xʷɛstɪmɛ/</sub> | **nexwestime**<br><sub>نەخوەستمە</sub><br><sub>/nɛxʷɛstɪmɛ/</sub> | **xwestibûm**<br><sub>خوەستبووم</sub><br><sub>/xʷɛstɪbuːm/</sub> | **nexwestibûm**<br><sub>نەخوەستبووم</sub><br><sub>/nɛxʷɛstɪbuːm/</sub> |
+| 2sg | te | tu | **xwestiye**<br><sub>خوەستیە</sub><br><sub>/xʷɛstɪjɛ/</sub> | **nexwestiye**<br><sub>نەخوەستیە</sub><br><sub>/nɛxʷɛstɪjɛ/</sub> | **xwestibûyî**<br><sub>خوەستبوویی</sub><br><sub>/xʷɛstɪbuːjiː/</sub> | **nexwestibûyî**<br><sub>نەخوەستبوویی</sub><br><sub>/nɛxʷɛstɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **xwestiye**<br><sub>خوەستیە</sub><br><sub>/xʷɛstɪjɛ/</sub> | **nexwestiye**<br><sub>نەخوەستیە</sub><br><sub>/nɛxʷɛstɪjɛ/</sub> | **xwestibû**<br><sub>خوەستبوو</sub><br><sub>/xʷɛstɪbuː/</sub> | **nexwestibû**<br><sub>نەخوەستبوو</sub><br><sub>/nɛxʷɛstɪbuː/</sub> |
+| 1pl | me | em | **xwestine**<br><sub>خوەستنە</sub><br><sub>/xʷɛstɪnɛ/</sub> | **nexwestine**<br><sub>نەخوەستنە</sub><br><sub>/nɛxʷɛstɪnɛ/</sub> | **xwestibûn**<br><sub>خوەستبوون</sub><br><sub>/xʷɛstɪbuːn/</sub> | **nexwestibûn**<br><sub>نەخوەستبوون</sub><br><sub>/nɛxʷɛstɪbuːn/</sub> |
+| 2pl | we | hûn | **xwestine**<br><sub>خوەستنە</sub><br><sub>/xʷɛstɪnɛ/</sub> | **nexwestine**<br><sub>نەخوەستنە</sub><br><sub>/nɛxʷɛstɪnɛ/</sub> | **xwestibûn**<br><sub>خوەستبوون</sub><br><sub>/xʷɛstɪbuːn/</sub> | **nexwestibûn**<br><sub>نەخوەستبوون</sub><br><sub>/nɛxʷɛstɪbuːn/</sub> |
+| 3pl | wan | ew | **xwestine**<br><sub>خوەستنە</sub><br><sub>/xʷɛstɪnɛ/</sub> | **nexwestine**<br><sub>نەخوەستنە</sub><br><sub>/nɛxʷɛstɪnɛ/</sub> | **xwestibûn**<br><sub>خوەستبوون</sub><br><sub>/xʷɛstɪbuːn/</sub> | **nexwestibûn**<br><sub>نەخوەستبوون</sub><br><sub>/nɛxʷɛstɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*xwestin* (خوەستن) “to want” — present stem **xwaz**, past stem **xwest**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bixwestibim**<br><sub>بخوەستبم</sub><br><sub>/bɪxʷɛstɪbɯm/</sub> |
+| 2sg | tu | **bixwestibî**<br><sub>بخوەستبی</sub><br><sub>/bɪxʷɛstɪbiː/</sub> |
+| 3sg | ew | **bixwestibe**<br><sub>بخوەستبە</sub><br><sub>/bɪxʷɛstɪbɛ/</sub> |
+| 1pl | em | **bixwestibin**<br><sub>بخوەستبن</sub><br><sub>/bɪxʷɛstɪbɯn/</sub> |
+| 2pl | hûn | **bixwestibin**<br><sub>بخوەستبن</sub><br><sub>/bɪxʷɛstɪbɯn/</sub> |
+| 3pl | ew | **bixwestibin**<br><sub>بخوەستبن</sub><br><sub>/bɪxʷɛstɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*xwestin* (خوەستن) “to want” — present stem **xwaz**, past stem **xwest**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nexwestibim**<br><sub>نەخوەستبم</sub><br><sub>/nɛxʷɛstɪbɯm/</sub> |
+| 2sg | tu | **nexwestibî**<br><sub>نەخوەستبی</sub><br><sub>/nɛxʷɛstɪbiː/</sub> |
+| 3sg | ew | **nexwestibe**<br><sub>نەخوەستبە</sub><br><sub>/nɛxʷɛstɪbɛ/</sub> |
+| 1pl | em | **nexwestibin**<br><sub>نەخوەستبن</sub><br><sub>/nɛxʷɛstɪbɯn/</sub> |
+| 2pl | hûn | **nexwestibin**<br><sub>نەخوەستبن</sub><br><sub>/nɛxʷɛstɪbɯn/</sub> |
+| 3pl | ew | **nexwestibin**<br><sub>نەخوەستبن</sub><br><sub>/nɛxʷɛstɪbɯn/</sub> |
 
 ## Imperative
 

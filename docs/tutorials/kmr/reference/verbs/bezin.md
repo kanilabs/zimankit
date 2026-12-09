@@ -66,14 +66,40 @@
 
 *bezîn* (بەزین) “to run” — present stem **bez**, past stem **bezî**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **bezîme**<br><sub>بەزیمە</sub><br><sub>/bɛziːmɛ/</sub> | **bezîbûm**<br><sub>بەزیبووم</sub><br><sub>/bɛziːbuːm/</sub> |
-| 2sg | tu | **beziyî**<br><sub>بەزیی</sub><br><sub>/bɛzɪjiː/</sub> | **bezîbûyî**<br><sub>بەزیبوویی</sub><br><sub>/bɛziːbuːjiː/</sub> |
-| 3sg | ew | **beziye**<br><sub>بەزیە</sub><br><sub>/bɛzɪjɛ/</sub> | **bezîbû**<br><sub>بەزیبوو</sub><br><sub>/bɛziːbuː/</sub> |
-| 1pl | em | **bezîne**<br><sub>بەزینە</sub><br><sub>/bɛziːnɛ/</sub> | **bezîbûn**<br><sub>بەزیبوون</sub><br><sub>/bɛziːbuːn/</sub> |
-| 2pl | hûn | **bezîne**<br><sub>بەزینە</sub><br><sub>/bɛziːnɛ/</sub> | **bezîbûn**<br><sub>بەزیبوون</sub><br><sub>/bɛziːbuːn/</sub> |
-| 3pl | ew | **bezîne**<br><sub>بەزینە</sub><br><sub>/bɛziːnɛ/</sub> | **bezîbûn**<br><sub>بەزیبوون</sub><br><sub>/bɛziːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **bezîme**<br><sub>بەزیمە</sub><br><sub>/bɛziːmɛ/</sub> | **nebezîme**<br><sub>نەبەزیمە</sub><br><sub>/nɛbɛziːmɛ/</sub> | **bezîbûm**<br><sub>بەزیبووم</sub><br><sub>/bɛziːbuːm/</sub> | **nebezîbûm**<br><sub>نەبەزیبووم</sub><br><sub>/nɛbɛziːbuːm/</sub> |
+| 2sg | tu | **beziye**<br><sub>بەزیە</sub><br><sub>/bɛzɪjɛ/</sub> | **nebeziye**<br><sub>نەبەزیە</sub><br><sub>/nɛbɛzɪjɛ/</sub> | **bezîbûyî**<br><sub>بەزیبوویی</sub><br><sub>/bɛziːbuːjiː/</sub> | **nebezîbûyî**<br><sub>نەبەزیبوویی</sub><br><sub>/nɛbɛziːbuːjiː/</sub> |
+| 3sg | ew | **beziye**<br><sub>بەزیە</sub><br><sub>/bɛzɪjɛ/</sub> | **nebeziye**<br><sub>نەبەزیە</sub><br><sub>/nɛbɛzɪjɛ/</sub> | **bezîbû**<br><sub>بەزیبوو</sub><br><sub>/bɛziːbuː/</sub> | **nebezîbû**<br><sub>نەبەزیبوو</sub><br><sub>/nɛbɛziːbuː/</sub> |
+| 1pl | em | **bezîne**<br><sub>بەزینە</sub><br><sub>/bɛziːnɛ/</sub> | **nebezîne**<br><sub>نەبەزینە</sub><br><sub>/nɛbɛziːnɛ/</sub> | **bezîbûn**<br><sub>بەزیبوون</sub><br><sub>/bɛziːbuːn/</sub> | **nebezîbûn**<br><sub>نەبەزیبوون</sub><br><sub>/nɛbɛziːbuːn/</sub> |
+| 2pl | hûn | **bezîne**<br><sub>بەزینە</sub><br><sub>/bɛziːnɛ/</sub> | **nebezîne**<br><sub>نەبەزینە</sub><br><sub>/nɛbɛziːnɛ/</sub> | **bezîbûn**<br><sub>بەزیبوون</sub><br><sub>/bɛziːbuːn/</sub> | **nebezîbûn**<br><sub>نەبەزیبوون</sub><br><sub>/nɛbɛziːbuːn/</sub> |
+| 3pl | ew | **bezîne**<br><sub>بەزینە</sub><br><sub>/bɛziːnɛ/</sub> | **nebezîne**<br><sub>نەبەزینە</sub><br><sub>/nɛbɛziːnɛ/</sub> | **bezîbûn**<br><sub>بەزیبوون</sub><br><sub>/bɛziːbuːn/</sub> | **nebezîbûn**<br><sub>نەبەزیبوون</sub><br><sub>/nɛbɛziːbuːn/</sub> |
+
+## Past subjunctive
+
+*bezîn* (بەزین) “to run” — present stem **bez**, past stem **bezî**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bibezîbim**<br><sub>ببەزیبم</sub><br><sub>/bɪbɛziːbɯm/</sub> |
+| 2sg | tu | **bibezîbî**<br><sub>ببەزیبی</sub><br><sub>/bɪbɛziːbiː/</sub> |
+| 3sg | ew | **bibezîbe**<br><sub>ببەزیبە</sub><br><sub>/bɪbɛziːbɛ/</sub> |
+| 1pl | em | **bibezîbin**<br><sub>ببەزیبن</sub><br><sub>/bɪbɛziːbɯn/</sub> |
+| 2pl | hûn | **bibezîbin**<br><sub>ببەزیبن</sub><br><sub>/bɪbɛziːbɯn/</sub> |
+| 3pl | ew | **bibezîbin**<br><sub>ببەزیبن</sub><br><sub>/bɪbɛziːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*bezîn* (بەزین) “to run” — present stem **bez**, past stem **bezî**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nebezîbim**<br><sub>نەبەزیبم</sub><br><sub>/nɛbɛziːbɯm/</sub> |
+| 2sg | tu | **nebezîbî**<br><sub>نەبەزیبی</sub><br><sub>/nɛbɛziːbiː/</sub> |
+| 3sg | ew | **nebezîbe**<br><sub>نەبەزیبە</sub><br><sub>/nɛbɛziːbɛ/</sub> |
+| 1pl | em | **nebezîbin**<br><sub>نەبەزیبن</sub><br><sub>/nɛbɛziːbɯn/</sub> |
+| 2pl | hûn | **nebezîbin**<br><sub>نەبەزیبن</sub><br><sub>/nɛbɛziːbɯn/</sub> |
+| 3pl | ew | **nebezîbin**<br><sub>نەبەزیبن</sub><br><sub>/nɛbɛziːbɯn/</sub> |
 
 ## Imperative
 

@@ -71,16 +71,42 @@
 
 *lêxistin* (لێخستن) “to hit, to strike” — present stem **x**, past stem **xist**, transitive, preverb **lê**
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **lêxistime**<br><sub>لێخستمە</sub><br><sub>/leːxɪstɪmɛ/</sub> | **lêxistibûm**<br><sub>لێخستبووم</sub><br><sub>/leːxɪstɪbuːm/</sub> |
-| 2sg | te | tu | **lêxistiyî**<br><sub>لێخستیی</sub><br><sub>/leːxɪstɪjiː/</sub> | **lêxistibûyî**<br><sub>لێخستبوویی</sub><br><sub>/leːxɪstɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **lêxistiye**<br><sub>لێخستیە</sub><br><sub>/leːxɪstɪjɛ/</sub> | **lêxistibû**<br><sub>لێخستبوو</sub><br><sub>/leːxɪstɪbuː/</sub> |
-| 1pl | me | em | **lêxistine**<br><sub>لێخستنە</sub><br><sub>/leːxɪstɪnɛ/</sub> | **lêxistibûn**<br><sub>لێخستبوون</sub><br><sub>/leːxɪstɪbuːn/</sub> |
-| 2pl | we | hûn | **lêxistine**<br><sub>لێخستنە</sub><br><sub>/leːxɪstɪnɛ/</sub> | **lêxistibûn**<br><sub>لێخستبوون</sub><br><sub>/leːxɪstɪbuːn/</sub> |
-| 3pl | wan | ew | **lêxistine**<br><sub>لێخستنە</sub><br><sub>/leːxɪstɪnɛ/</sub> | **lêxistibûn**<br><sub>لێخستبوون</sub><br><sub>/leːxɪstɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **lêxistime**<br><sub>لێخستمە</sub><br><sub>/leːxɪstɪmɛ/</sub> | **lênexistime**<br><sub>لێنەخستمە</sub><br><sub>/leːnɛxɪstɪmɛ/</sub> | **lêxistibûm**<br><sub>لێخستبووم</sub><br><sub>/leːxɪstɪbuːm/</sub> | **lênexistibûm**<br><sub>لێنەخستبووم</sub><br><sub>/leːnɛxɪstɪbuːm/</sub> |
+| 2sg | te | tu | **lêxistiye**<br><sub>لێخستیە</sub><br><sub>/leːxɪstɪjɛ/</sub> | **lênexistiye**<br><sub>لێنەخستیە</sub><br><sub>/leːnɛxɪstɪjɛ/</sub> | **lêxistibûyî**<br><sub>لێخستبوویی</sub><br><sub>/leːxɪstɪbuːjiː/</sub> | **lênexistibûyî**<br><sub>لێنەخستبوویی</sub><br><sub>/leːnɛxɪstɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **lêxistiye**<br><sub>لێخستیە</sub><br><sub>/leːxɪstɪjɛ/</sub> | **lênexistiye**<br><sub>لێنەخستیە</sub><br><sub>/leːnɛxɪstɪjɛ/</sub> | **lêxistibû**<br><sub>لێخستبوو</sub><br><sub>/leːxɪstɪbuː/</sub> | **lênexistibû**<br><sub>لێنەخستبوو</sub><br><sub>/leːnɛxɪstɪbuː/</sub> |
+| 1pl | me | em | **lêxistine**<br><sub>لێخستنە</sub><br><sub>/leːxɪstɪnɛ/</sub> | **lênexistine**<br><sub>لێنەخستنە</sub><br><sub>/leːnɛxɪstɪnɛ/</sub> | **lêxistibûn**<br><sub>لێخستبوون</sub><br><sub>/leːxɪstɪbuːn/</sub> | **lênexistibûn**<br><sub>لێنەخستبوون</sub><br><sub>/leːnɛxɪstɪbuːn/</sub> |
+| 2pl | we | hûn | **lêxistine**<br><sub>لێخستنە</sub><br><sub>/leːxɪstɪnɛ/</sub> | **lênexistine**<br><sub>لێنەخستنە</sub><br><sub>/leːnɛxɪstɪnɛ/</sub> | **lêxistibûn**<br><sub>لێخستبوون</sub><br><sub>/leːxɪstɪbuːn/</sub> | **lênexistibûn**<br><sub>لێنەخستبوون</sub><br><sub>/leːnɛxɪstɪbuːn/</sub> |
+| 3pl | wan | ew | **lêxistine**<br><sub>لێخستنە</sub><br><sub>/leːxɪstɪnɛ/</sub> | **lênexistine**<br><sub>لێنەخستنە</sub><br><sub>/leːnɛxɪstɪnɛ/</sub> | **lêxistibûn**<br><sub>لێخستبوون</sub><br><sub>/leːxɪstɪbuːn/</sub> | **lênexistibûn**<br><sub>لێنەخستبوون</sub><br><sub>/leːnɛxɪstɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*lêxistin* (لێخستن) “to hit, to strike” — present stem **x**, past stem **xist**, transitive, preverb **lê**
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **lêxistibim**<br><sub>لێخستبم</sub><br><sub>/leːxɪstɪbɯm/</sub> |
+| 2sg | tu | **lêxistibî**<br><sub>لێخستبی</sub><br><sub>/leːxɪstɪbiː/</sub> |
+| 3sg | ew | **lêxistibe**<br><sub>لێخستبە</sub><br><sub>/leːxɪstɪbɛ/</sub> |
+| 1pl | em | **lêxistibin**<br><sub>لێخستبن</sub><br><sub>/leːxɪstɪbɯn/</sub> |
+| 2pl | hûn | **lêxistibin**<br><sub>لێخستبن</sub><br><sub>/leːxɪstɪbɯn/</sub> |
+| 3pl | ew | **lêxistibin**<br><sub>لێخستبن</sub><br><sub>/leːxɪstɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*lêxistin* (لێخستن) “to hit, to strike” — present stem **x**, past stem **xist**, transitive, preverb **lê**
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **lênexistibim**<br><sub>لێنەخستبم</sub><br><sub>/leːnɛxɪstɪbɯm/</sub> |
+| 2sg | tu | **lênexistibî**<br><sub>لێنەخستبی</sub><br><sub>/leːnɛxɪstɪbiː/</sub> |
+| 3sg | ew | **lênexistibe**<br><sub>لێنەخستبە</sub><br><sub>/leːnɛxɪstɪbɛ/</sub> |
+| 1pl | em | **lênexistibin**<br><sub>لێنەخستبن</sub><br><sub>/leːnɛxɪstɪbɯn/</sub> |
+| 2pl | hûn | **lênexistibin**<br><sub>لێنەخستبن</sub><br><sub>/leːnɛxɪstɪbɯn/</sub> |
+| 3pl | ew | **lênexistibin**<br><sub>لێنەخستبن</sub><br><sub>/leːnɛxɪstɪbɯn/</sub> |
 
 ## Imperative
 

@@ -70,16 +70,42 @@
 
 *gotin* (گۆتن) “to say” — present stem **bêj**, past stem **got**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **gotime**<br><sub>گۆتمە</sub><br><sub>/ɡoːtɪmɛ/</sub> | **gotibûm**<br><sub>گۆتبووم</sub><br><sub>/ɡoːtɪbuːm/</sub> |
-| 2sg | te | tu | **gotiyî**<br><sub>گۆتیی</sub><br><sub>/ɡoːtɪjiː/</sub> | **gotibûyî**<br><sub>گۆتبوویی</sub><br><sub>/ɡoːtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **gotiye**<br><sub>گۆتیە</sub><br><sub>/ɡoːtɪjɛ/</sub> | **gotibû**<br><sub>گۆتبوو</sub><br><sub>/ɡoːtɪbuː/</sub> |
-| 1pl | me | em | **gotine**<br><sub>گۆتنە</sub><br><sub>/ɡoːtɪnɛ/</sub> | **gotibûn**<br><sub>گۆتبوون</sub><br><sub>/ɡoːtɪbuːn/</sub> |
-| 2pl | we | hûn | **gotine**<br><sub>گۆتنە</sub><br><sub>/ɡoːtɪnɛ/</sub> | **gotibûn**<br><sub>گۆتبوون</sub><br><sub>/ɡoːtɪbuːn/</sub> |
-| 3pl | wan | ew | **gotine**<br><sub>گۆتنە</sub><br><sub>/ɡoːtɪnɛ/</sub> | **gotibûn**<br><sub>گۆتبوون</sub><br><sub>/ɡoːtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **gotime**<br><sub>گۆتمە</sub><br><sub>/ɡoːtɪmɛ/</sub> | **negotime**<br><sub>نەگۆتمە</sub><br><sub>/nɛɡoːtɪmɛ/</sub> | **gotibûm**<br><sub>گۆتبووم</sub><br><sub>/ɡoːtɪbuːm/</sub> | **negotibûm**<br><sub>نەگۆتبووم</sub><br><sub>/nɛɡoːtɪbuːm/</sub> |
+| 2sg | te | tu | **gotiye**<br><sub>گۆتیە</sub><br><sub>/ɡoːtɪjɛ/</sub> | **negotiye**<br><sub>نەگۆتیە</sub><br><sub>/nɛɡoːtɪjɛ/</sub> | **gotibûyî**<br><sub>گۆتبوویی</sub><br><sub>/ɡoːtɪbuːjiː/</sub> | **negotibûyî**<br><sub>نەگۆتبوویی</sub><br><sub>/nɛɡoːtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **gotiye**<br><sub>گۆتیە</sub><br><sub>/ɡoːtɪjɛ/</sub> | **negotiye**<br><sub>نەگۆتیە</sub><br><sub>/nɛɡoːtɪjɛ/</sub> | **gotibû**<br><sub>گۆتبوو</sub><br><sub>/ɡoːtɪbuː/</sub> | **negotibû**<br><sub>نەگۆتبوو</sub><br><sub>/nɛɡoːtɪbuː/</sub> |
+| 1pl | me | em | **gotine**<br><sub>گۆتنە</sub><br><sub>/ɡoːtɪnɛ/</sub> | **negotine**<br><sub>نەگۆتنە</sub><br><sub>/nɛɡoːtɪnɛ/</sub> | **gotibûn**<br><sub>گۆتبوون</sub><br><sub>/ɡoːtɪbuːn/</sub> | **negotibûn**<br><sub>نەگۆتبوون</sub><br><sub>/nɛɡoːtɪbuːn/</sub> |
+| 2pl | we | hûn | **gotine**<br><sub>گۆتنە</sub><br><sub>/ɡoːtɪnɛ/</sub> | **negotine**<br><sub>نەگۆتنە</sub><br><sub>/nɛɡoːtɪnɛ/</sub> | **gotibûn**<br><sub>گۆتبوون</sub><br><sub>/ɡoːtɪbuːn/</sub> | **negotibûn**<br><sub>نەگۆتبوون</sub><br><sub>/nɛɡoːtɪbuːn/</sub> |
+| 3pl | wan | ew | **gotine**<br><sub>گۆتنە</sub><br><sub>/ɡoːtɪnɛ/</sub> | **negotine**<br><sub>نەگۆتنە</sub><br><sub>/nɛɡoːtɪnɛ/</sub> | **gotibûn**<br><sub>گۆتبوون</sub><br><sub>/ɡoːtɪbuːn/</sub> | **negotibûn**<br><sub>نەگۆتبوون</sub><br><sub>/nɛɡoːtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*gotin* (گۆتن) “to say” — present stem **bêj**, past stem **got**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bigotibim**<br><sub>بگۆتبم</sub><br><sub>/bɪɡoːtɪbɯm/</sub> |
+| 2sg | tu | **bigotibî**<br><sub>بگۆتبی</sub><br><sub>/bɪɡoːtɪbiː/</sub> |
+| 3sg | ew | **bigotibe**<br><sub>بگۆتبە</sub><br><sub>/bɪɡoːtɪbɛ/</sub> |
+| 1pl | em | **bigotibin**<br><sub>بگۆتبن</sub><br><sub>/bɪɡoːtɪbɯn/</sub> |
+| 2pl | hûn | **bigotibin**<br><sub>بگۆتبن</sub><br><sub>/bɪɡoːtɪbɯn/</sub> |
+| 3pl | ew | **bigotibin**<br><sub>بگۆتبن</sub><br><sub>/bɪɡoːtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*gotin* (گۆتن) “to say” — present stem **bêj**, past stem **got**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **negotibim**<br><sub>نەگۆتبم</sub><br><sub>/nɛɡoːtɪbɯm/</sub> |
+| 2sg | tu | **negotibî**<br><sub>نەگۆتبی</sub><br><sub>/nɛɡoːtɪbiː/</sub> |
+| 3sg | ew | **negotibe**<br><sub>نەگۆتبە</sub><br><sub>/nɛɡoːtɪbɛ/</sub> |
+| 1pl | em | **negotibin**<br><sub>نەگۆتبن</sub><br><sub>/nɛɡoːtɪbɯn/</sub> |
+| 2pl | hûn | **negotibin**<br><sub>نەگۆتبن</sub><br><sub>/nɛɡoːtɪbɯn/</sub> |
+| 3pl | ew | **negotibin**<br><sub>نەگۆتبن</sub><br><sub>/nɛɡoːtɪbɯn/</sub> |
 
 ## Imperative
 

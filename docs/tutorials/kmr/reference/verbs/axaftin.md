@@ -66,14 +66,40 @@
 
 *axaftin* (ئاخافتن) “to speak” — present stem **axiv**, past stem **axaft**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **axaftime**<br><sub>ئاخافتمە</sub><br><sub>/aːxaːftɪmɛ/</sub> | **axaftibûm**<br><sub>ئاخافتبووم</sub><br><sub>/aːxaːftɪbuːm/</sub> |
-| 2sg | tu | **axaftiyî**<br><sub>ئاخافتیی</sub><br><sub>/aːxaːftɪjiː/</sub> | **axaftibûyî**<br><sub>ئاخافتبوویی</sub><br><sub>/aːxaːftɪbuːjiː/</sub> |
-| 3sg | ew | **axaftiye**<br><sub>ئاخافتیە</sub><br><sub>/aːxaːftɪjɛ/</sub> | **axaftibû**<br><sub>ئاخافتبوو</sub><br><sub>/aːxaːftɪbuː/</sub> |
-| 1pl | em | **axaftine**<br><sub>ئاخافتنە</sub><br><sub>/aːxaːftɪnɛ/</sub> | **axaftibûn**<br><sub>ئاخافتبوون</sub><br><sub>/aːxaːftɪbuːn/</sub> |
-| 2pl | hûn | **axaftine**<br><sub>ئاخافتنە</sub><br><sub>/aːxaːftɪnɛ/</sub> | **axaftibûn**<br><sub>ئاخافتبوون</sub><br><sub>/aːxaːftɪbuːn/</sub> |
-| 3pl | ew | **axaftine**<br><sub>ئاخافتنە</sub><br><sub>/aːxaːftɪnɛ/</sub> | **axaftibûn**<br><sub>ئاخافتبوون</sub><br><sub>/aːxaːftɪbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **axaftime**<br><sub>ئاخافتمە</sub><br><sub>/aːxaːftɪmɛ/</sub> | **neaxaftime**<br><sub>نەئاخافتمە</sub><br><sub>/nɛaːxaːftɪmɛ/</sub> | **axaftibûm**<br><sub>ئاخافتبووم</sub><br><sub>/aːxaːftɪbuːm/</sub> | **neaxaftibûm**<br><sub>نەئاخافتبووم</sub><br><sub>/nɛaːxaːftɪbuːm/</sub> |
+| 2sg | tu | **axaftiye**<br><sub>ئاخافتیە</sub><br><sub>/aːxaːftɪjɛ/</sub> | **neaxaftiye**<br><sub>نەئاخافتیە</sub><br><sub>/nɛaːxaːftɪjɛ/</sub> | **axaftibûyî**<br><sub>ئاخافتبوویی</sub><br><sub>/aːxaːftɪbuːjiː/</sub> | **neaxaftibûyî**<br><sub>نەئاخافتبوویی</sub><br><sub>/nɛaːxaːftɪbuːjiː/</sub> |
+| 3sg | ew | **axaftiye**<br><sub>ئاخافتیە</sub><br><sub>/aːxaːftɪjɛ/</sub> | **neaxaftiye**<br><sub>نەئاخافتیە</sub><br><sub>/nɛaːxaːftɪjɛ/</sub> | **axaftibû**<br><sub>ئاخافتبوو</sub><br><sub>/aːxaːftɪbuː/</sub> | **neaxaftibû**<br><sub>نەئاخافتبوو</sub><br><sub>/nɛaːxaːftɪbuː/</sub> |
+| 1pl | em | **axaftine**<br><sub>ئاخافتنە</sub><br><sub>/aːxaːftɪnɛ/</sub> | **neaxaftine**<br><sub>نەئاخافتنە</sub><br><sub>/nɛaːxaːftɪnɛ/</sub> | **axaftibûn**<br><sub>ئاخافتبوون</sub><br><sub>/aːxaːftɪbuːn/</sub> | **neaxaftibûn**<br><sub>نەئاخافتبوون</sub><br><sub>/nɛaːxaːftɪbuːn/</sub> |
+| 2pl | hûn | **axaftine**<br><sub>ئاخافتنە</sub><br><sub>/aːxaːftɪnɛ/</sub> | **neaxaftine**<br><sub>نەئاخافتنە</sub><br><sub>/nɛaːxaːftɪnɛ/</sub> | **axaftibûn**<br><sub>ئاخافتبوون</sub><br><sub>/aːxaːftɪbuːn/</sub> | **neaxaftibûn**<br><sub>نەئاخافتبوون</sub><br><sub>/nɛaːxaːftɪbuːn/</sub> |
+| 3pl | ew | **axaftine**<br><sub>ئاخافتنە</sub><br><sub>/aːxaːftɪnɛ/</sub> | **neaxaftine**<br><sub>نەئاخافتنە</sub><br><sub>/nɛaːxaːftɪnɛ/</sub> | **axaftibûn**<br><sub>ئاخافتبوون</sub><br><sub>/aːxaːftɪbuːn/</sub> | **neaxaftibûn**<br><sub>نەئاخافتبوون</sub><br><sub>/nɛaːxaːftɪbuːn/</sub> |
+
+## Past subjunctive
+
+*axaftin* (ئاخافتن) “to speak” — present stem **axiv**, past stem **axaft**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **biaxaftibim**<br><sub>بئاخافتبم</sub><br><sub>/bɪaːxaːftɪbɯm/</sub> |
+| 2sg | tu | **biaxaftibî**<br><sub>بئاخافتبی</sub><br><sub>/bɪaːxaːftɪbiː/</sub> |
+| 3sg | ew | **biaxaftibe**<br><sub>بئاخافتبە</sub><br><sub>/bɪaːxaːftɪbɛ/</sub> |
+| 1pl | em | **biaxaftibin**<br><sub>بئاخافتبن</sub><br><sub>/bɪaːxaːftɪbɯn/</sub> |
+| 2pl | hûn | **biaxaftibin**<br><sub>بئاخافتبن</sub><br><sub>/bɪaːxaːftɪbɯn/</sub> |
+| 3pl | ew | **biaxaftibin**<br><sub>بئاخافتبن</sub><br><sub>/bɪaːxaːftɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*axaftin* (ئاخافتن) “to speak” — present stem **axiv**, past stem **axaft**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **neaxaftibim**<br><sub>نەئاخافتبم</sub><br><sub>/nɛaːxaːftɪbɯm/</sub> |
+| 2sg | tu | **neaxaftibî**<br><sub>نەئاخافتبی</sub><br><sub>/nɛaːxaːftɪbiː/</sub> |
+| 3sg | ew | **neaxaftibe**<br><sub>نەئاخافتبە</sub><br><sub>/nɛaːxaːftɪbɛ/</sub> |
+| 1pl | em | **neaxaftibin**<br><sub>نەئاخافتبن</sub><br><sub>/nɛaːxaːftɪbɯn/</sub> |
+| 2pl | hûn | **neaxaftibin**<br><sub>نەئاخافتبن</sub><br><sub>/nɛaːxaːftɪbɯn/</sub> |
+| 3pl | ew | **neaxaftibin**<br><sub>نەئاخافتبن</sub><br><sub>/nɛaːxaːftɪbɯn/</sub> |
 
 ## Imperative
 

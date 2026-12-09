@@ -4,6 +4,31 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+Checked against a corpus of Kurdish grammar PDFs (textbooks, reference grammars and spelling guides) converted to text with KurdPDF. The sources are listed in [chapter 21](docs/21-references.md#grammar-pdfs-checked-in-the-060-audit).
+
+### Added
+
+- **Kurmanji past subjunctive** (`tense="perfect_subj"`): `bihatibim`, `biçûbim`, `hatibim`, `nehatibim`. Verbs with a preverb drop bi- ([chapter 14](docs/14-kmr-verbs-ergativity.md)).
+- **Kurmanji negative perfects**: `nehatiye`, `nehatibû`.
+- **Central Kurdish verbs** from Wirya Omer Amin's tables: هەڵستان, پشکووتن, چێشتن, کرۆشتن, لێستن, هەڵکردن, هەڵکشان.
+- **Kurmanji function word**: `gelo` (question particle).
+
+### Fixed
+
+- **Kurmanji 2sg present perfect** is `tu hatiye`, the same as 3sg, not `hatiyî` (Thackston; *Hînker 2* p. 54). After a stem in û, `çûyiye` is also given.
+- **Kurmanji derivations** `-geh`, `-xane` and `-ane` are analysed: `mêrane` is an adverb, `xwendingeh` a place noun. A listed derived word stays whole (`pirtûkxane+ya`, not `pirtûk+xane+ya`), and `-tir`/`-tirîn` make adjectives.
+- **Kurmanji alignment**:
+  - With a ku clause, the verb is now looked for in the main clause first.
+  - A past transitive verb followed by ku that agrees with the agent is accepted, with a note (Thackston §18.5).
+  - A second oblique pronoun where a direct one is expected (`min te dît` → `tu`) gets a note.
+  - Person agreement accepts every reading of an ambiguous verb form.
+- **Central Kurdish**:
+  - هەڵسان has the stems سا/س with the preverb هەڵ.
+  - A verb row keeps its declared preverb when the base verb is not listed.
+  - `مامۆستایەکە` is read with the definite یەکە rather than یەک + ە, also when corpora list the ezafe form (`نامەی`) as a word: `نامەیەکە` is `نامە+یەکە`.
+  - Verbs built on a core verb with a preverb keep it: `هەڵسانەوە` is intransitive, like `هەڵسان`, and `لێوەرگرتن` is `لێوەر` + `گرتن`.
+- **Lexicon build**: perfect forms of Kurmanji verbs are tagged 3sg (the 2sg reading is still given by the analyser), and negative perfects (`nekiriye`, `negirtibûn`) now have their verb as the lemma.
+
 ## [0.5.1] - 2026-11-21
 
 No changes to the library. This release is published from GitHub Actions through PyPI Trusted Publishing on the kanilabs/zimankit repository, so its files carry provenance attestations again (0.5.0 was uploaded without them).

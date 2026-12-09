@@ -28,8 +28,11 @@ Prefixes: `di-` indicative (`t-` before a vowel-initial stem: `têm`, `tînim`),
 | subjunctive | bibînim | bibînî | bibîne | bibînin |
 | simple past | dîtim | dîtî | dît | dîtin |
 | past progressive | didîtim | didîtî | didît | didîtin |
-| present perfect | dîtime | dîtiyî | dîtiye | dîtine |
+| present perfect | dîtime | dîtiye | dîtiye | dîtine |
 | past perfect | dîtibûm | dîtibûyî | dîtibû | dîtibûn |
+| past subjunctive | bidîtibim | bidîtibî | bidîtibe | bidîtibin |
+
+The perfect tenses and the past subjunctive are made negative with `ne-` (`nedîtiye`, `nedîtibû`, `nedîtibe`). The present perfect 2sg is the same as the 3sg (`tu hatiye`, `tu çûye`; Thackston §20, Hînker 2 p. 54); after a stem in û, the longer `çûyiye` is also recognised. The past subjunctive's `bi-` may be dropped (`dîtibe`; Thackston §22). Tagged `tense=perfect_subj`, as in Sorani.
 
 Irregulars: `hatin` (`têm`, `nayêm`, `bêm`, imperative `were`), `çûn` (imperative `here`).
 

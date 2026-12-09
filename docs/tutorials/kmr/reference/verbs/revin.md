@@ -66,14 +66,40 @@
 
 *revîn* (ڕەڤین) “to run away, to flee” — present stem **rev**, past stem **revî**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **revîme**<br><sub>ڕەڤیمە</sub><br><sub>/rɛviːmɛ/</sub> | **revîbûm**<br><sub>ڕەڤیبووم</sub><br><sub>/rɛviːbuːm/</sub> |
-| 2sg | tu | **reviyî**<br><sub>ڕەڤیی</sub><br><sub>/rɛvɪjiː/</sub> | **revîbûyî**<br><sub>ڕەڤیبوویی</sub><br><sub>/rɛviːbuːjiː/</sub> |
-| 3sg | ew | **reviye**<br><sub>ڕەڤیە</sub><br><sub>/rɛvɪjɛ/</sub> | **revîbû**<br><sub>ڕەڤیبوو</sub><br><sub>/rɛviːbuː/</sub> |
-| 1pl | em | **revîne**<br><sub>ڕەڤینە</sub><br><sub>/rɛviːnɛ/</sub> | **revîbûn**<br><sub>ڕەڤیبوون</sub><br><sub>/rɛviːbuːn/</sub> |
-| 2pl | hûn | **revîne**<br><sub>ڕەڤینە</sub><br><sub>/rɛviːnɛ/</sub> | **revîbûn**<br><sub>ڕەڤیبوون</sub><br><sub>/rɛviːbuːn/</sub> |
-| 3pl | ew | **revîne**<br><sub>ڕەڤینە</sub><br><sub>/rɛviːnɛ/</sub> | **revîbûn**<br><sub>ڕەڤیبوون</sub><br><sub>/rɛviːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **revîme**<br><sub>ڕەڤیمە</sub><br><sub>/rɛviːmɛ/</sub> | **nerevîme**<br><sub>نەرەڤیمە</sub><br><sub>/nɛɾɛviːmɛ/</sub> | **revîbûm**<br><sub>ڕەڤیبووم</sub><br><sub>/rɛviːbuːm/</sub> | **nerevîbûm**<br><sub>نەرەڤیبووم</sub><br><sub>/nɛɾɛviːbuːm/</sub> |
+| 2sg | tu | **reviye**<br><sub>ڕەڤیە</sub><br><sub>/rɛvɪjɛ/</sub> | **nereviye**<br><sub>نەرەڤیە</sub><br><sub>/nɛɾɛvɪjɛ/</sub> | **revîbûyî**<br><sub>ڕەڤیبوویی</sub><br><sub>/rɛviːbuːjiː/</sub> | **nerevîbûyî**<br><sub>نەرەڤیبوویی</sub><br><sub>/nɛɾɛviːbuːjiː/</sub> |
+| 3sg | ew | **reviye**<br><sub>ڕەڤیە</sub><br><sub>/rɛvɪjɛ/</sub> | **nereviye**<br><sub>نەرەڤیە</sub><br><sub>/nɛɾɛvɪjɛ/</sub> | **revîbû**<br><sub>ڕەڤیبوو</sub><br><sub>/rɛviːbuː/</sub> | **nerevîbû**<br><sub>نەرەڤیبوو</sub><br><sub>/nɛɾɛviːbuː/</sub> |
+| 1pl | em | **revîne**<br><sub>ڕەڤینە</sub><br><sub>/rɛviːnɛ/</sub> | **nerevîne**<br><sub>نەرەڤینە</sub><br><sub>/nɛɾɛviːnɛ/</sub> | **revîbûn**<br><sub>ڕەڤیبوون</sub><br><sub>/rɛviːbuːn/</sub> | **nerevîbûn**<br><sub>نەرەڤیبوون</sub><br><sub>/nɛɾɛviːbuːn/</sub> |
+| 2pl | hûn | **revîne**<br><sub>ڕەڤینە</sub><br><sub>/rɛviːnɛ/</sub> | **nerevîne**<br><sub>نەرەڤینە</sub><br><sub>/nɛɾɛviːnɛ/</sub> | **revîbûn**<br><sub>ڕەڤیبوون</sub><br><sub>/rɛviːbuːn/</sub> | **nerevîbûn**<br><sub>نەرەڤیبوون</sub><br><sub>/nɛɾɛviːbuːn/</sub> |
+| 3pl | ew | **revîne**<br><sub>ڕەڤینە</sub><br><sub>/rɛviːnɛ/</sub> | **nerevîne**<br><sub>نەرەڤینە</sub><br><sub>/nɛɾɛviːnɛ/</sub> | **revîbûn**<br><sub>ڕەڤیبوون</sub><br><sub>/rɛviːbuːn/</sub> | **nerevîbûn**<br><sub>نەرەڤیبوون</sub><br><sub>/nɛɾɛviːbuːn/</sub> |
+
+## Past subjunctive
+
+*revîn* (ڕەڤین) “to run away, to flee” — present stem **rev**, past stem **revî**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **birevîbim**<br><sub>برەڤیبم</sub><br><sub>/bɪɾɛviːbɯm/</sub> |
+| 2sg | tu | **birevîbî**<br><sub>برەڤیبی</sub><br><sub>/bɪɾɛviːbiː/</sub> |
+| 3sg | ew | **birevîbe**<br><sub>برەڤیبە</sub><br><sub>/bɪɾɛviːbɛ/</sub> |
+| 1pl | em | **birevîbin**<br><sub>برەڤیبن</sub><br><sub>/bɪɾɛviːbɯn/</sub> |
+| 2pl | hûn | **birevîbin**<br><sub>برەڤیبن</sub><br><sub>/bɪɾɛviːbɯn/</sub> |
+| 3pl | ew | **birevîbin**<br><sub>برەڤیبن</sub><br><sub>/bɪɾɛviːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*revîn* (ڕەڤین) “to run away, to flee” — present stem **rev**, past stem **revî**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nerevîbim**<br><sub>نەرەڤیبم</sub><br><sub>/nɛɾɛviːbɯm/</sub> |
+| 2sg | tu | **nerevîbî**<br><sub>نەرەڤیبی</sub><br><sub>/nɛɾɛviːbiː/</sub> |
+| 3sg | ew | **nerevîbe**<br><sub>نەرەڤیبە</sub><br><sub>/nɛɾɛviːbɛ/</sub> |
+| 1pl | em | **nerevîbin**<br><sub>نەرەڤیبن</sub><br><sub>/nɛɾɛviːbɯn/</sub> |
+| 2pl | hûn | **nerevîbin**<br><sub>نەرەڤیبن</sub><br><sub>/nɛɾɛviːbɯn/</sub> |
+| 3pl | ew | **nerevîbin**<br><sub>نەرەڤیبن</sub><br><sub>/nɛɾɛviːbɯn/</sub> |
 
 ## Imperative
 

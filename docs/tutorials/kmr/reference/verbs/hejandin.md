@@ -70,16 +70,42 @@
 
 *hejandin* (هەژاندن) “to shake (something)” — present stem **hejîn**, past stem **hejand**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **hejandime**<br><sub>هەژاندمە</sub><br><sub>/hɛʒaːndɪmɛ/</sub> | **hejandibûm**<br><sub>هەژاندبووم</sub><br><sub>/hɛʒaːndɪbuːm/</sub> |
-| 2sg | te | tu | **hejandiyî**<br><sub>هەژاندیی</sub><br><sub>/hɛʒaːndɪjiː/</sub> | **hejandibûyî**<br><sub>هەژاندبوویی</sub><br><sub>/hɛʒaːndɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **hejandiye**<br><sub>هەژاندیە</sub><br><sub>/hɛʒaːndɪjɛ/</sub> | **hejandibû**<br><sub>هەژاندبوو</sub><br><sub>/hɛʒaːndɪbuː/</sub> |
-| 1pl | me | em | **hejandine**<br><sub>هەژاندنە</sub><br><sub>/hɛʒaːndɪnɛ/</sub> | **hejandibûn**<br><sub>هەژاندبوون</sub><br><sub>/hɛʒaːndɪbuːn/</sub> |
-| 2pl | we | hûn | **hejandine**<br><sub>هەژاندنە</sub><br><sub>/hɛʒaːndɪnɛ/</sub> | **hejandibûn**<br><sub>هەژاندبوون</sub><br><sub>/hɛʒaːndɪbuːn/</sub> |
-| 3pl | wan | ew | **hejandine**<br><sub>هەژاندنە</sub><br><sub>/hɛʒaːndɪnɛ/</sub> | **hejandibûn**<br><sub>هەژاندبوون</sub><br><sub>/hɛʒaːndɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **hejandime**<br><sub>هەژاندمە</sub><br><sub>/hɛʒaːndɪmɛ/</sub> | **nehejandime**<br><sub>نەهەژاندمە</sub><br><sub>/nɛhɛʒaːndɪmɛ/</sub> | **hejandibûm**<br><sub>هەژاندبووم</sub><br><sub>/hɛʒaːndɪbuːm/</sub> | **nehejandibûm**<br><sub>نەهەژاندبووم</sub><br><sub>/nɛhɛʒaːndɪbuːm/</sub> |
+| 2sg | te | tu | **hejandiye**<br><sub>هەژاندیە</sub><br><sub>/hɛʒaːndɪjɛ/</sub> | **nehejandiye**<br><sub>نەهەژاندیە</sub><br><sub>/nɛhɛʒaːndɪjɛ/</sub> | **hejandibûyî**<br><sub>هەژاندبوویی</sub><br><sub>/hɛʒaːndɪbuːjiː/</sub> | **nehejandibûyî**<br><sub>نەهەژاندبوویی</sub><br><sub>/nɛhɛʒaːndɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **hejandiye**<br><sub>هەژاندیە</sub><br><sub>/hɛʒaːndɪjɛ/</sub> | **nehejandiye**<br><sub>نەهەژاندیە</sub><br><sub>/nɛhɛʒaːndɪjɛ/</sub> | **hejandibû**<br><sub>هەژاندبوو</sub><br><sub>/hɛʒaːndɪbuː/</sub> | **nehejandibû**<br><sub>نەهەژاندبوو</sub><br><sub>/nɛhɛʒaːndɪbuː/</sub> |
+| 1pl | me | em | **hejandine**<br><sub>هەژاندنە</sub><br><sub>/hɛʒaːndɪnɛ/</sub> | **nehejandine**<br><sub>نەهەژاندنە</sub><br><sub>/nɛhɛʒaːndɪnɛ/</sub> | **hejandibûn**<br><sub>هەژاندبوون</sub><br><sub>/hɛʒaːndɪbuːn/</sub> | **nehejandibûn**<br><sub>نەهەژاندبوون</sub><br><sub>/nɛhɛʒaːndɪbuːn/</sub> |
+| 2pl | we | hûn | **hejandine**<br><sub>هەژاندنە</sub><br><sub>/hɛʒaːndɪnɛ/</sub> | **nehejandine**<br><sub>نەهەژاندنە</sub><br><sub>/nɛhɛʒaːndɪnɛ/</sub> | **hejandibûn**<br><sub>هەژاندبوون</sub><br><sub>/hɛʒaːndɪbuːn/</sub> | **nehejandibûn**<br><sub>نەهەژاندبوون</sub><br><sub>/nɛhɛʒaːndɪbuːn/</sub> |
+| 3pl | wan | ew | **hejandine**<br><sub>هەژاندنە</sub><br><sub>/hɛʒaːndɪnɛ/</sub> | **nehejandine**<br><sub>نەهەژاندنە</sub><br><sub>/nɛhɛʒaːndɪnɛ/</sub> | **hejandibûn**<br><sub>هەژاندبوون</sub><br><sub>/hɛʒaːndɪbuːn/</sub> | **nehejandibûn**<br><sub>نەهەژاندبوون</sub><br><sub>/nɛhɛʒaːndɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*hejandin* (هەژاندن) “to shake (something)” — present stem **hejîn**, past stem **hejand**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bihejandibim**<br><sub>بهەژاندبم</sub><br><sub>/bɪhɛʒaːndɪbɯm/</sub> |
+| 2sg | tu | **bihejandibî**<br><sub>بهەژاندبی</sub><br><sub>/bɪhɛʒaːndɪbiː/</sub> |
+| 3sg | ew | **bihejandibe**<br><sub>بهەژاندبە</sub><br><sub>/bɪhɛʒaːndɪbɛ/</sub> |
+| 1pl | em | **bihejandibin**<br><sub>بهەژاندبن</sub><br><sub>/bɪhɛʒaːndɪbɯn/</sub> |
+| 2pl | hûn | **bihejandibin**<br><sub>بهەژاندبن</sub><br><sub>/bɪhɛʒaːndɪbɯn/</sub> |
+| 3pl | ew | **bihejandibin**<br><sub>بهەژاندبن</sub><br><sub>/bɪhɛʒaːndɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*hejandin* (هەژاندن) “to shake (something)” — present stem **hejîn**, past stem **hejand**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nehejandibim**<br><sub>نەهەژاندبم</sub><br><sub>/nɛhɛʒaːndɪbɯm/</sub> |
+| 2sg | tu | **nehejandibî**<br><sub>نەهەژاندبی</sub><br><sub>/nɛhɛʒaːndɪbiː/</sub> |
+| 3sg | ew | **nehejandibe**<br><sub>نەهەژاندبە</sub><br><sub>/nɛhɛʒaːndɪbɛ/</sub> |
+| 1pl | em | **nehejandibin**<br><sub>نەهەژاندبن</sub><br><sub>/nɛhɛʒaːndɪbɯn/</sub> |
+| 2pl | hûn | **nehejandibin**<br><sub>نەهەژاندبن</sub><br><sub>/nɛhɛʒaːndɪbɯn/</sub> |
+| 3pl | ew | **nehejandibin**<br><sub>نەهەژاندبن</sub><br><sub>/nɛhɛʒaːndɪbɯn/</sub> |
 
 ## Imperative
 

@@ -70,16 +70,42 @@
 
 *şewitandin* (شەوتاندن) “to burn (something)” — present stem **şewitîn**, past stem **şewitand**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **şewitandime**<br><sub>شەوتاندمە</sub><br><sub>/ʃɛwɪtaːndɪmɛ/</sub> | **şewitandibûm**<br><sub>شەوتاندبووم</sub><br><sub>/ʃɛwɪtaːndɪbuːm/</sub> |
-| 2sg | te | tu | **şewitandiyî**<br><sub>شەوتاندیی</sub><br><sub>/ʃɛwɪtaːndɪjiː/</sub> | **şewitandibûyî**<br><sub>شەوتاندبوویی</sub><br><sub>/ʃɛwɪtaːndɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **şewitandiye**<br><sub>شەوتاندیە</sub><br><sub>/ʃɛwɪtaːndɪjɛ/</sub> | **şewitandibû**<br><sub>شەوتاندبوو</sub><br><sub>/ʃɛwɪtaːndɪbuː/</sub> |
-| 1pl | me | em | **şewitandine**<br><sub>شەوتاندنە</sub><br><sub>/ʃɛwɪtaːndɪnɛ/</sub> | **şewitandibûn**<br><sub>شەوتاندبوون</sub><br><sub>/ʃɛwɪtaːndɪbuːn/</sub> |
-| 2pl | we | hûn | **şewitandine**<br><sub>شەوتاندنە</sub><br><sub>/ʃɛwɪtaːndɪnɛ/</sub> | **şewitandibûn**<br><sub>شەوتاندبوون</sub><br><sub>/ʃɛwɪtaːndɪbuːn/</sub> |
-| 3pl | wan | ew | **şewitandine**<br><sub>شەوتاندنە</sub><br><sub>/ʃɛwɪtaːndɪnɛ/</sub> | **şewitandibûn**<br><sub>شەوتاندبوون</sub><br><sub>/ʃɛwɪtaːndɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **şewitandime**<br><sub>شەوتاندمە</sub><br><sub>/ʃɛwɪtaːndɪmɛ/</sub> | **neşewitandime**<br><sub>نەشەوتاندمە</sub><br><sub>/nɛʃɛwɪtaːndɪmɛ/</sub> | **şewitandibûm**<br><sub>شەوتاندبووم</sub><br><sub>/ʃɛwɪtaːndɪbuːm/</sub> | **neşewitandibûm**<br><sub>نەشەوتاندبووم</sub><br><sub>/nɛʃɛwɪtaːndɪbuːm/</sub> |
+| 2sg | te | tu | **şewitandiye**<br><sub>شەوتاندیە</sub><br><sub>/ʃɛwɪtaːndɪjɛ/</sub> | **neşewitandiye**<br><sub>نەشەوتاندیە</sub><br><sub>/nɛʃɛwɪtaːndɪjɛ/</sub> | **şewitandibûyî**<br><sub>شەوتاندبوویی</sub><br><sub>/ʃɛwɪtaːndɪbuːjiː/</sub> | **neşewitandibûyî**<br><sub>نەشەوتاندبوویی</sub><br><sub>/nɛʃɛwɪtaːndɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **şewitandiye**<br><sub>شەوتاندیە</sub><br><sub>/ʃɛwɪtaːndɪjɛ/</sub> | **neşewitandiye**<br><sub>نەشەوتاندیە</sub><br><sub>/nɛʃɛwɪtaːndɪjɛ/</sub> | **şewitandibû**<br><sub>شەوتاندبوو</sub><br><sub>/ʃɛwɪtaːndɪbuː/</sub> | **neşewitandibû**<br><sub>نەشەوتاندبوو</sub><br><sub>/nɛʃɛwɪtaːndɪbuː/</sub> |
+| 1pl | me | em | **şewitandine**<br><sub>شەوتاندنە</sub><br><sub>/ʃɛwɪtaːndɪnɛ/</sub> | **neşewitandine**<br><sub>نەشەوتاندنە</sub><br><sub>/nɛʃɛwɪtaːndɪnɛ/</sub> | **şewitandibûn**<br><sub>شەوتاندبوون</sub><br><sub>/ʃɛwɪtaːndɪbuːn/</sub> | **neşewitandibûn**<br><sub>نەشەوتاندبوون</sub><br><sub>/nɛʃɛwɪtaːndɪbuːn/</sub> |
+| 2pl | we | hûn | **şewitandine**<br><sub>شەوتاندنە</sub><br><sub>/ʃɛwɪtaːndɪnɛ/</sub> | **neşewitandine**<br><sub>نەشەوتاندنە</sub><br><sub>/nɛʃɛwɪtaːndɪnɛ/</sub> | **şewitandibûn**<br><sub>شەوتاندبوون</sub><br><sub>/ʃɛwɪtaːndɪbuːn/</sub> | **neşewitandibûn**<br><sub>نەشەوتاندبوون</sub><br><sub>/nɛʃɛwɪtaːndɪbuːn/</sub> |
+| 3pl | wan | ew | **şewitandine**<br><sub>شەوتاندنە</sub><br><sub>/ʃɛwɪtaːndɪnɛ/</sub> | **neşewitandine**<br><sub>نەشەوتاندنە</sub><br><sub>/nɛʃɛwɪtaːndɪnɛ/</sub> | **şewitandibûn**<br><sub>شەوتاندبوون</sub><br><sub>/ʃɛwɪtaːndɪbuːn/</sub> | **neşewitandibûn**<br><sub>نەشەوتاندبوون</sub><br><sub>/nɛʃɛwɪtaːndɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*şewitandin* (شەوتاندن) “to burn (something)” — present stem **şewitîn**, past stem **şewitand**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bişewitandibim**<br><sub>بشەوتاندبم</sub><br><sub>/bɪʃɛwɪtaːndɪbɯm/</sub> |
+| 2sg | tu | **bişewitandibî**<br><sub>بشەوتاندبی</sub><br><sub>/bɪʃɛwɪtaːndɪbiː/</sub> |
+| 3sg | ew | **bişewitandibe**<br><sub>بشەوتاندبە</sub><br><sub>/bɪʃɛwɪtaːndɪbɛ/</sub> |
+| 1pl | em | **bişewitandibin**<br><sub>بشەوتاندبن</sub><br><sub>/bɪʃɛwɪtaːndɪbɯn/</sub> |
+| 2pl | hûn | **bişewitandibin**<br><sub>بشەوتاندبن</sub><br><sub>/bɪʃɛwɪtaːndɪbɯn/</sub> |
+| 3pl | ew | **bişewitandibin**<br><sub>بشەوتاندبن</sub><br><sub>/bɪʃɛwɪtaːndɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*şewitandin* (شەوتاندن) “to burn (something)” — present stem **şewitîn**, past stem **şewitand**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **neşewitandibim**<br><sub>نەشەوتاندبم</sub><br><sub>/nɛʃɛwɪtaːndɪbɯm/</sub> |
+| 2sg | tu | **neşewitandibî**<br><sub>نەشەوتاندبی</sub><br><sub>/nɛʃɛwɪtaːndɪbiː/</sub> |
+| 3sg | ew | **neşewitandibe**<br><sub>نەشەوتاندبە</sub><br><sub>/nɛʃɛwɪtaːndɪbɛ/</sub> |
+| 1pl | em | **neşewitandibin**<br><sub>نەشەوتاندبن</sub><br><sub>/nɛʃɛwɪtaːndɪbɯn/</sub> |
+| 2pl | hûn | **neşewitandibin**<br><sub>نەشەوتاندبن</sub><br><sub>/nɛʃɛwɪtaːndɪbɯn/</sub> |
+| 3pl | ew | **neşewitandibin**<br><sub>نەشەوتاندبن</sub><br><sub>/nɛʃɛwɪtaːndɪbɯn/</sub> |
 
 ## Imperative
 

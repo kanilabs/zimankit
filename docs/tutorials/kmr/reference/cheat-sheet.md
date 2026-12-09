@@ -39,7 +39,7 @@ After a vowel: y is inserted (çiyayê, xaniyê).
 | person | agent (oblique) | object (direct) | Present | Subjunctive | Simple past | Past progressive | Present perfect | Past perfect |
 |---|---|---|---|---|---|---|---|---|
 | 1sg | min | ez | **dikim**<br><sub>دکم</sub> | **bikim**<br><sub>بکم</sub> | **kirim**<br><sub>کرم</sub> | **dikirim**<br><sub>دکرم</sub> | **kirime**<br><sub>کرمە</sub> | **kiribûm**<br><sub>کربووم</sub> |
-| 2sg | te | tu | **dikî**<br><sub>دکی</sub> | **bikî**<br><sub>بکی</sub> | **kirî**<br><sub>کری</sub> | **dikirî**<br><sub>دکری</sub> | **kiriyî**<br><sub>کریی</sub> | **kiribûyî**<br><sub>کربوویی</sub> |
+| 2sg | te | tu | **dikî**<br><sub>دکی</sub> | **bikî**<br><sub>بکی</sub> | **kirî**<br><sub>کری</sub> | **dikirî**<br><sub>دکری</sub> | **kiriye**<br><sub>کریە</sub> | **kiribûyî**<br><sub>کربوویی</sub> |
 | 3sg | wî / wê | ew | **dike**<br><sub>دکە</sub> | **bike**<br><sub>بکە</sub> | **kir**<br><sub>کر</sub> | **dikir**<br><sub>دکر</sub> | **kiriye**<br><sub>کریە</sub> | **kiribû**<br><sub>کربوو</sub> |
 | 1pl | me | em | **dikin**<br><sub>دکن</sub> | **bikin**<br><sub>بکن</sub> | **kirin**<br><sub>کرن</sub> | **dikirin**<br><sub>دکرن</sub> | **kirine**<br><sub>کرنە</sub> | **kiribûn**<br><sub>کربوون</sub> |
 | 2pl | we | hûn | **dikin**<br><sub>دکن</sub> | **bikin**<br><sub>بکن</sub> | **kirin**<br><sub>کرن</sub> | **dikirin**<br><sub>دکرن</sub> | **kirine**<br><sub>کرنە</sub> | **kiribûn**<br><sub>کربوون</sub> |
@@ -54,7 +54,7 @@ After a vowel: y is inserted (çiyayê, xaniyê).
 | person | pronoun | Present | Subjunctive | Simple past | Past progressive | Present perfect | Past perfect |
 |---|---|---|---|---|---|---|---|
 | 1sg | ez | **têm**<br><sub>تێم</sub> | **bêm**<br><sub>بێم</sub> | **hatim**<br><sub>هاتم</sub> | **dihatim**<br><sub>دهاتم</sub> | **hatime**<br><sub>هاتمە</sub> | **hatibûm**<br><sub>هاتبووم</sub> |
-| 2sg | tu | **têyî**<br><sub>تێیی</sub> | **bêyî**<br><sub>بێیی</sub> | **hatî**<br><sub>هاتی</sub> | **dihatî**<br><sub>دهاتی</sub> | **hatiyî**<br><sub>هاتیی</sub> | **hatibûyî**<br><sub>هاتبوویی</sub> |
+| 2sg | tu | **têyî**<br><sub>تێیی</sub> | **bêyî**<br><sub>بێیی</sub> | **hatî**<br><sub>هاتی</sub> | **dihatî**<br><sub>دهاتی</sub> | **hatiye**<br><sub>هاتیە</sub> | **hatibûyî**<br><sub>هاتبوویی</sub> |
 | 3sg | ew | **tê**<br><sub>تێ</sub> | **bê**<br><sub>بێ</sub> | **hat**<br><sub>هات</sub> | **dihat**<br><sub>دهات</sub> | **hatiye**<br><sub>هاتیە</sub> | **hatibû**<br><sub>هاتبوو</sub> |
 | 1pl | em | **tên**<br><sub>تێن</sub> | **bên**<br><sub>بێن</sub> | **hatin**<br><sub>هاتن</sub> | **dihatin**<br><sub>دهاتن</sub> | **hatine**<br><sub>هاتنە</sub> | **hatibûn**<br><sub>هاتبوون</sub> |
 | 2pl | hûn | **tên**<br><sub>تێن</sub> | **bên**<br><sub>بێن</sub> | **hatin**<br><sub>هاتن</sub> | **dihatin**<br><sub>دهاتن</sub> | **hatine**<br><sub>هاتنە</sub> | **hatibûn**<br><sub>هاتبوون</sub> |

@@ -70,16 +70,42 @@
 
 *şandin* (شاندن) “to send” — present stem **şîn**, past stem **şand**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **şandime**<br><sub>شاندمە</sub><br><sub>/ʃaːndɪmɛ/</sub> | **şandibûm**<br><sub>شاندبووم</sub><br><sub>/ʃaːndɪbuːm/</sub> |
-| 2sg | te | tu | **şandiyî**<br><sub>شاندیی</sub><br><sub>/ʃaːndɪjiː/</sub> | **şandibûyî**<br><sub>شاندبوویی</sub><br><sub>/ʃaːndɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **şandiye**<br><sub>شاندیە</sub><br><sub>/ʃaːndɪjɛ/</sub> | **şandibû**<br><sub>شاندبوو</sub><br><sub>/ʃaːndɪbuː/</sub> |
-| 1pl | me | em | **şandine**<br><sub>شاندنە</sub><br><sub>/ʃaːndɪnɛ/</sub> | **şandibûn**<br><sub>شاندبوون</sub><br><sub>/ʃaːndɪbuːn/</sub> |
-| 2pl | we | hûn | **şandine**<br><sub>شاندنە</sub><br><sub>/ʃaːndɪnɛ/</sub> | **şandibûn**<br><sub>شاندبوون</sub><br><sub>/ʃaːndɪbuːn/</sub> |
-| 3pl | wan | ew | **şandine**<br><sub>شاندنە</sub><br><sub>/ʃaːndɪnɛ/</sub> | **şandibûn**<br><sub>شاندبوون</sub><br><sub>/ʃaːndɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **şandime**<br><sub>شاندمە</sub><br><sub>/ʃaːndɪmɛ/</sub> | **neşandime**<br><sub>نەشاندمە</sub><br><sub>/nɛʃaːndɪmɛ/</sub> | **şandibûm**<br><sub>شاندبووم</sub><br><sub>/ʃaːndɪbuːm/</sub> | **neşandibûm**<br><sub>نەشاندبووم</sub><br><sub>/nɛʃaːndɪbuːm/</sub> |
+| 2sg | te | tu | **şandiye**<br><sub>شاندیە</sub><br><sub>/ʃaːndɪjɛ/</sub> | **neşandiye**<br><sub>نەشاندیە</sub><br><sub>/nɛʃaːndɪjɛ/</sub> | **şandibûyî**<br><sub>شاندبوویی</sub><br><sub>/ʃaːndɪbuːjiː/</sub> | **neşandibûyî**<br><sub>نەشاندبوویی</sub><br><sub>/nɛʃaːndɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **şandiye**<br><sub>شاندیە</sub><br><sub>/ʃaːndɪjɛ/</sub> | **neşandiye**<br><sub>نەشاندیە</sub><br><sub>/nɛʃaːndɪjɛ/</sub> | **şandibû**<br><sub>شاندبوو</sub><br><sub>/ʃaːndɪbuː/</sub> | **neşandibû**<br><sub>نەشاندبوو</sub><br><sub>/nɛʃaːndɪbuː/</sub> |
+| 1pl | me | em | **şandine**<br><sub>شاندنە</sub><br><sub>/ʃaːndɪnɛ/</sub> | **neşandine**<br><sub>نەشاندنە</sub><br><sub>/nɛʃaːndɪnɛ/</sub> | **şandibûn**<br><sub>شاندبوون</sub><br><sub>/ʃaːndɪbuːn/</sub> | **neşandibûn**<br><sub>نەشاندبوون</sub><br><sub>/nɛʃaːndɪbuːn/</sub> |
+| 2pl | we | hûn | **şandine**<br><sub>شاندنە</sub><br><sub>/ʃaːndɪnɛ/</sub> | **neşandine**<br><sub>نەشاندنە</sub><br><sub>/nɛʃaːndɪnɛ/</sub> | **şandibûn**<br><sub>شاندبوون</sub><br><sub>/ʃaːndɪbuːn/</sub> | **neşandibûn**<br><sub>نەشاندبوون</sub><br><sub>/nɛʃaːndɪbuːn/</sub> |
+| 3pl | wan | ew | **şandine**<br><sub>شاندنە</sub><br><sub>/ʃaːndɪnɛ/</sub> | **neşandine**<br><sub>نەشاندنە</sub><br><sub>/nɛʃaːndɪnɛ/</sub> | **şandibûn**<br><sub>شاندبوون</sub><br><sub>/ʃaːndɪbuːn/</sub> | **neşandibûn**<br><sub>نەشاندبوون</sub><br><sub>/nɛʃaːndɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*şandin* (شاندن) “to send” — present stem **şîn**, past stem **şand**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bişandibim**<br><sub>بشاندبم</sub><br><sub>/bɪʃaːndɪbɯm/</sub> |
+| 2sg | tu | **bişandibî**<br><sub>بشاندبی</sub><br><sub>/bɪʃaːndɪbiː/</sub> |
+| 3sg | ew | **bişandibe**<br><sub>بشاندبە</sub><br><sub>/bɪʃaːndɪbɛ/</sub> |
+| 1pl | em | **bişandibin**<br><sub>بشاندبن</sub><br><sub>/bɪʃaːndɪbɯn/</sub> |
+| 2pl | hûn | **bişandibin**<br><sub>بشاندبن</sub><br><sub>/bɪʃaːndɪbɯn/</sub> |
+| 3pl | ew | **bişandibin**<br><sub>بشاندبن</sub><br><sub>/bɪʃaːndɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*şandin* (شاندن) “to send” — present stem **şîn**, past stem **şand**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **neşandibim**<br><sub>نەشاندبم</sub><br><sub>/nɛʃaːndɪbɯm/</sub> |
+| 2sg | tu | **neşandibî**<br><sub>نەشاندبی</sub><br><sub>/nɛʃaːndɪbiː/</sub> |
+| 3sg | ew | **neşandibe**<br><sub>نەشاندبە</sub><br><sub>/nɛʃaːndɪbɛ/</sub> |
+| 1pl | em | **neşandibin**<br><sub>نەشاندبن</sub><br><sub>/nɛʃaːndɪbɯn/</sub> |
+| 2pl | hûn | **neşandibin**<br><sub>نەشاندبن</sub><br><sub>/nɛʃaːndɪbɯn/</sub> |
+| 3pl | ew | **neşandibin**<br><sub>نەشاندبن</sub><br><sub>/nɛʃaːndɪbɯn/</sub> |
 
 ## Imperative
 

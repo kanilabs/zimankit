@@ -71,16 +71,42 @@
 
 *hilgirtin* (هلگرتن) “to pick up, to lift” — present stem **gir**, past stem **girt**, transitive, preverb **hil**
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **hilgirtime**<br><sub>هلگرتمە</sub><br><sub>/hɪlɡɪɾtɪmɛ/</sub> | **hilgirtibûm**<br><sub>هلگرتبووم</sub><br><sub>/hɪlɡɪɾtɪbuːm/</sub> |
-| 2sg | te | tu | **hilgirtiyî**<br><sub>هلگرتیی</sub><br><sub>/hɪlɡɪɾtɪjiː/</sub> | **hilgirtibûyî**<br><sub>هلگرتبوویی</sub><br><sub>/hɪlɡɪɾtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **hilgirtiye**<br><sub>هلگرتیە</sub><br><sub>/hɪlɡɪɾtɪjɛ/</sub> | **hilgirtibû**<br><sub>هلگرتبوو</sub><br><sub>/hɪlɡɪɾtɪbuː/</sub> |
-| 1pl | me | em | **hilgirtine**<br><sub>هلگرتنە</sub><br><sub>/hɪlɡɪɾtɪnɛ/</sub> | **hilgirtibûn**<br><sub>هلگرتبوون</sub><br><sub>/hɪlɡɪɾtɪbuːn/</sub> |
-| 2pl | we | hûn | **hilgirtine**<br><sub>هلگرتنە</sub><br><sub>/hɪlɡɪɾtɪnɛ/</sub> | **hilgirtibûn**<br><sub>هلگرتبوون</sub><br><sub>/hɪlɡɪɾtɪbuːn/</sub> |
-| 3pl | wan | ew | **hilgirtine**<br><sub>هلگرتنە</sub><br><sub>/hɪlɡɪɾtɪnɛ/</sub> | **hilgirtibûn**<br><sub>هلگرتبوون</sub><br><sub>/hɪlɡɪɾtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **hilgirtime**<br><sub>هلگرتمە</sub><br><sub>/hɪlɡɪɾtɪmɛ/</sub> | **hilnegirtime**<br><sub>هلنەگرتمە</sub><br><sub>/hɪlnɛɡɪɾtɪmɛ/</sub> | **hilgirtibûm**<br><sub>هلگرتبووم</sub><br><sub>/hɪlɡɪɾtɪbuːm/</sub> | **hilnegirtibûm**<br><sub>هلنەگرتبووم</sub><br><sub>/hɪlnɛɡɪɾtɪbuːm/</sub> |
+| 2sg | te | tu | **hilgirtiye**<br><sub>هلگرتیە</sub><br><sub>/hɪlɡɪɾtɪjɛ/</sub> | **hilnegirtiye**<br><sub>هلنەگرتیە</sub><br><sub>/hɪlnɛɡɪɾtɪjɛ/</sub> | **hilgirtibûyî**<br><sub>هلگرتبوویی</sub><br><sub>/hɪlɡɪɾtɪbuːjiː/</sub> | **hilnegirtibûyî**<br><sub>هلنەگرتبوویی</sub><br><sub>/hɪlnɛɡɪɾtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **hilgirtiye**<br><sub>هلگرتیە</sub><br><sub>/hɪlɡɪɾtɪjɛ/</sub> | **hilnegirtiye**<br><sub>هلنەگرتیە</sub><br><sub>/hɪlnɛɡɪɾtɪjɛ/</sub> | **hilgirtibû**<br><sub>هلگرتبوو</sub><br><sub>/hɪlɡɪɾtɪbuː/</sub> | **hilnegirtibû**<br><sub>هلنەگرتبوو</sub><br><sub>/hɪlnɛɡɪɾtɪbuː/</sub> |
+| 1pl | me | em | **hilgirtine**<br><sub>هلگرتنە</sub><br><sub>/hɪlɡɪɾtɪnɛ/</sub> | **hilnegirtine**<br><sub>هلنەگرتنە</sub><br><sub>/hɪlnɛɡɪɾtɪnɛ/</sub> | **hilgirtibûn**<br><sub>هلگرتبوون</sub><br><sub>/hɪlɡɪɾtɪbuːn/</sub> | **hilnegirtibûn**<br><sub>هلنەگرتبوون</sub><br><sub>/hɪlnɛɡɪɾtɪbuːn/</sub> |
+| 2pl | we | hûn | **hilgirtine**<br><sub>هلگرتنە</sub><br><sub>/hɪlɡɪɾtɪnɛ/</sub> | **hilnegirtine**<br><sub>هلنەگرتنە</sub><br><sub>/hɪlnɛɡɪɾtɪnɛ/</sub> | **hilgirtibûn**<br><sub>هلگرتبوون</sub><br><sub>/hɪlɡɪɾtɪbuːn/</sub> | **hilnegirtibûn**<br><sub>هلنەگرتبوون</sub><br><sub>/hɪlnɛɡɪɾtɪbuːn/</sub> |
+| 3pl | wan | ew | **hilgirtine**<br><sub>هلگرتنە</sub><br><sub>/hɪlɡɪɾtɪnɛ/</sub> | **hilnegirtine**<br><sub>هلنەگرتنە</sub><br><sub>/hɪlnɛɡɪɾtɪnɛ/</sub> | **hilgirtibûn**<br><sub>هلگرتبوون</sub><br><sub>/hɪlɡɪɾtɪbuːn/</sub> | **hilnegirtibûn**<br><sub>هلنەگرتبوون</sub><br><sub>/hɪlnɛɡɪɾtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*hilgirtin* (هلگرتن) “to pick up, to lift” — present stem **gir**, past stem **girt**, transitive, preverb **hil**
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **hilgirtibim**<br><sub>هلگرتبم</sub><br><sub>/hɪlɡɪɾtɪbɯm/</sub> |
+| 2sg | tu | **hilgirtibî**<br><sub>هلگرتبی</sub><br><sub>/hɪlɡɪɾtɪbiː/</sub> |
+| 3sg | ew | **hilgirtibe**<br><sub>هلگرتبە</sub><br><sub>/hɪlɡɪɾtɪbɛ/</sub> |
+| 1pl | em | **hilgirtibin**<br><sub>هلگرتبن</sub><br><sub>/hɪlɡɪɾtɪbɯn/</sub> |
+| 2pl | hûn | **hilgirtibin**<br><sub>هلگرتبن</sub><br><sub>/hɪlɡɪɾtɪbɯn/</sub> |
+| 3pl | ew | **hilgirtibin**<br><sub>هلگرتبن</sub><br><sub>/hɪlɡɪɾtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*hilgirtin* (هلگرتن) “to pick up, to lift” — present stem **gir**, past stem **girt**, transitive, preverb **hil**
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **hilnegirtibim**<br><sub>هلنەگرتبم</sub><br><sub>/hɪlnɛɡɪɾtɪbɯm/</sub> |
+| 2sg | tu | **hilnegirtibî**<br><sub>هلنەگرتبی</sub><br><sub>/hɪlnɛɡɪɾtɪbiː/</sub> |
+| 3sg | ew | **hilnegirtibe**<br><sub>هلنەگرتبە</sub><br><sub>/hɪlnɛɡɪɾtɪbɛ/</sub> |
+| 1pl | em | **hilnegirtibin**<br><sub>هلنەگرتبن</sub><br><sub>/hɪlnɛɡɪɾtɪbɯn/</sub> |
+| 2pl | hûn | **hilnegirtibin**<br><sub>هلنەگرتبن</sub><br><sub>/hɪlnɛɡɪɾtɪbɯn/</sub> |
+| 3pl | ew | **hilnegirtibin**<br><sub>هلنەگرتبن</sub><br><sub>/hɪlnɛɡɪɾtɪbɯn/</sub> |
 
 ## Imperative
 

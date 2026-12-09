@@ -70,16 +70,42 @@
 
 *dizîn* (دزین) “to steal” — present stem **diz**, past stem **dizî**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **dizîme**<br><sub>دزیمە</sub><br><sub>/dɪziːmɛ/</sub> | **dizîbûm**<br><sub>دزیبووم</sub><br><sub>/dɪziːbuːm/</sub> |
-| 2sg | te | tu | **diziyî**<br><sub>دزیی</sub><br><sub>/dɪzɪjiː/</sub> | **dizîbûyî**<br><sub>دزیبوویی</sub><br><sub>/dɪziːbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **diziye**<br><sub>دزیە</sub><br><sub>/dɪzɪjɛ/</sub> | **dizîbû**<br><sub>دزیبوو</sub><br><sub>/dɪziːbuː/</sub> |
-| 1pl | me | em | **dizîne**<br><sub>دزینە</sub><br><sub>/dɪziːnɛ/</sub> | **dizîbûn**<br><sub>دزیبوون</sub><br><sub>/dɪziːbuːn/</sub> |
-| 2pl | we | hûn | **dizîne**<br><sub>دزینە</sub><br><sub>/dɪziːnɛ/</sub> | **dizîbûn**<br><sub>دزیبوون</sub><br><sub>/dɪziːbuːn/</sub> |
-| 3pl | wan | ew | **dizîne**<br><sub>دزینە</sub><br><sub>/dɪziːnɛ/</sub> | **dizîbûn**<br><sub>دزیبوون</sub><br><sub>/dɪziːbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **dizîme**<br><sub>دزیمە</sub><br><sub>/dɪziːmɛ/</sub> | **nedizîme**<br><sub>نەدزیمە</sub><br><sub>/nɛdɪziːmɛ/</sub> | **dizîbûm**<br><sub>دزیبووم</sub><br><sub>/dɪziːbuːm/</sub> | **nedizîbûm**<br><sub>نەدزیبووم</sub><br><sub>/nɛdɪziːbuːm/</sub> |
+| 2sg | te | tu | **diziye**<br><sub>دزیە</sub><br><sub>/dɪzɪjɛ/</sub> | **nediziye**<br><sub>نەدزیە</sub><br><sub>/nɛdɪzɪjɛ/</sub> | **dizîbûyî**<br><sub>دزیبوویی</sub><br><sub>/dɪziːbuːjiː/</sub> | **nedizîbûyî**<br><sub>نەدزیبوویی</sub><br><sub>/nɛdɪziːbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **diziye**<br><sub>دزیە</sub><br><sub>/dɪzɪjɛ/</sub> | **nediziye**<br><sub>نەدزیە</sub><br><sub>/nɛdɪzɪjɛ/</sub> | **dizîbû**<br><sub>دزیبوو</sub><br><sub>/dɪziːbuː/</sub> | **nedizîbû**<br><sub>نەدزیبوو</sub><br><sub>/nɛdɪziːbuː/</sub> |
+| 1pl | me | em | **dizîne**<br><sub>دزینە</sub><br><sub>/dɪziːnɛ/</sub> | **nedizîne**<br><sub>نەدزینە</sub><br><sub>/nɛdɪziːnɛ/</sub> | **dizîbûn**<br><sub>دزیبوون</sub><br><sub>/dɪziːbuːn/</sub> | **nedizîbûn**<br><sub>نەدزیبوون</sub><br><sub>/nɛdɪziːbuːn/</sub> |
+| 2pl | we | hûn | **dizîne**<br><sub>دزینە</sub><br><sub>/dɪziːnɛ/</sub> | **nedizîne**<br><sub>نەدزینە</sub><br><sub>/nɛdɪziːnɛ/</sub> | **dizîbûn**<br><sub>دزیبوون</sub><br><sub>/dɪziːbuːn/</sub> | **nedizîbûn**<br><sub>نەدزیبوون</sub><br><sub>/nɛdɪziːbuːn/</sub> |
+| 3pl | wan | ew | **dizîne**<br><sub>دزینە</sub><br><sub>/dɪziːnɛ/</sub> | **nedizîne**<br><sub>نەدزینە</sub><br><sub>/nɛdɪziːnɛ/</sub> | **dizîbûn**<br><sub>دزیبوون</sub><br><sub>/dɪziːbuːn/</sub> | **nedizîbûn**<br><sub>نەدزیبوون</sub><br><sub>/nɛdɪziːbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*dizîn* (دزین) “to steal” — present stem **diz**, past stem **dizî**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bidizîbim**<br><sub>بدزیبم</sub><br><sub>/bɪdɪziːbɯm/</sub> |
+| 2sg | tu | **bidizîbî**<br><sub>بدزیبی</sub><br><sub>/bɪdɪziːbiː/</sub> |
+| 3sg | ew | **bidizîbe**<br><sub>بدزیبە</sub><br><sub>/bɪdɪziːbɛ/</sub> |
+| 1pl | em | **bidizîbin**<br><sub>بدزیبن</sub><br><sub>/bɪdɪziːbɯn/</sub> |
+| 2pl | hûn | **bidizîbin**<br><sub>بدزیبن</sub><br><sub>/bɪdɪziːbɯn/</sub> |
+| 3pl | ew | **bidizîbin**<br><sub>بدزیبن</sub><br><sub>/bɪdɪziːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*dizîn* (دزین) “to steal” — present stem **diz**, past stem **dizî**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nedizîbim**<br><sub>نەدزیبم</sub><br><sub>/nɛdɪziːbɯm/</sub> |
+| 2sg | tu | **nedizîbî**<br><sub>نەدزیبی</sub><br><sub>/nɛdɪziːbiː/</sub> |
+| 3sg | ew | **nedizîbe**<br><sub>نەدزیبە</sub><br><sub>/nɛdɪziːbɛ/</sub> |
+| 1pl | em | **nedizîbin**<br><sub>نەدزیبن</sub><br><sub>/nɛdɪziːbɯn/</sub> |
+| 2pl | hûn | **nedizîbin**<br><sub>نەدزیبن</sub><br><sub>/nɛdɪziːbɯn/</sub> |
+| 3pl | ew | **nedizîbin**<br><sub>نەدزیبن</sub><br><sub>/nɛdɪziːbɯn/</sub> |
 
 ## Imperative
 
