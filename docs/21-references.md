@@ -38,6 +38,7 @@ These PDFs were converted to text locally and compared with the library. No text
 
 * W. M. Thackston, *Kurmanji Kurdish* (above): the present perfect, past subjunctive and the loss of ergativity before ku (§18.5).
 * *Hînker 2* (Kurmanji textbook), p. 54: the 2sg present perfect (`tu hatiye`).
+* *Hînker 1* (Kurmanji textbook; a scan, checked against its Tesseract text), PDF pp. 6, 14: the 2sg copula written apart (`Tu ji ku derê yî?`, `Tu Zozan î`).
 * وریا عومەر ئەمین, *ڕێزمانی کاری زمانی کوردی*, pp. 15, 41: the verbs هەڵسان and هەڵستان, پشکووتن, چێشتن, کرۆشتن, لێستن.
 * *ڕێنووسی کوردی*, p. 14: verb stems.
 * *ڕێزمان* (sample grammar), p. 8, and D. H. Kim, *A Basic Guide to Kurdish Grammar*, p. 34: the definite یەکە after the indefinite یەک.

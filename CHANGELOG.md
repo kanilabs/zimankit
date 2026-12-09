@@ -6,14 +6,14 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 
 ## [0.6.0] - 2026-12-09
 
-Checked against a corpus of Kurdish grammar PDFs (textbooks, reference grammars and spelling guides) converted to text with KurdPDF. The sources are listed in [chapter 21](docs/21-references.md#grammar-pdfs-checked-in-the-060-audit).
+Checked against a corpus of Kurdish grammar PDFs (textbooks, reference grammars and spelling guides) converted to text with KurdPDF, with Tesseract OCR for the scanned ones. The sources are listed in [chapter 21](docs/21-references.md#grammar-pdfs-checked-in-the-060-audit).
 
 ### Added
 
 - **Kurmanji past subjunctive** (`tense="perfect_subj"`): `bihatibim`, `biçûbim`, `hatibim`, `nehatibim`. Verbs with a preverb drop bi- ([chapter 14](docs/14-kmr-verbs-ergativity.md)).
 - **Kurmanji negative perfects**: `nehatiye`, `nehatibû`.
 - **Central Kurdish verbs** from Wirya Omer Amin's tables: هەڵستان, پشکووتن, چێشتن, کرۆشتن, لێستن, هەڵکردن, هەڵکشان.
-- **Kurmanji function word**: `gelo` (question particle).
+- **Kurmanji function words**: `gelo` (question particle), and the 2sg copula `î`/`yî` written apart ("Tu ji ku derê yî?", "Tu Zozan î", *Hînker 1* pp. 6, 14).
 
 ### Fixed
 
@@ -30,6 +30,7 @@ Checked against a corpus of Kurdish grammar PDFs (textbooks, reference grammars 
   - `مامۆستایەکە` is read with the definite یەکە rather than یەک + ە, also when corpora list the ezafe form (`نامەی`) as a word: `نامەیەکە` is `نامە+یەکە`.
   - Verbs built on a core verb with a preverb keep it: `هەڵسانەوە` is intransitive, like `هەڵسان`, and `لێوەرگرتن` is `لێوەر` + `گرتن`.
 - **Lexicon build**: perfect forms of Kurmanji verbs are tagged 3sg (the 2sg reading is still given by the analyser), and negative perfects (`nekiriye`, `negirtibûn`) now have their verb as the lemma.
+- **Central Kurdish lexicon**: an indefinite listed as a headword by the bilingual lists (`کتێبێک`, `وتارێک`) is filed under its noun (`کتێب`), so about 200 such lemmas are gone. Lexicalised words such as `کاتێک`, `کەمێک` and `ژیژێک` stay whole.
 
 ## [0.5.1] - 2026-11-21
 
