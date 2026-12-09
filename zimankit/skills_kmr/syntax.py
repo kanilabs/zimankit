@@ -29,6 +29,7 @@ PRONOUN_PERSON = {
 }
 DIRECT_PRONOUNS = {"ez", "tu", "ew", "em", "hûn", "ev"}
 OBLIQUE_PRONOUNS = {"min", "te", "wî", "wê", "me", "we", "wan", "vî", "vê", "van"}
+DIRECT_OF = {"min": "ez", "te": "tu", "wî": "ew", "wê": "ew", "me": "em", "we": "hûn", "wan": "ew", "vî": "ev", "vê": "ev", "van": "ev"}
 
 
 @dataclass
@@ -83,10 +84,16 @@ def detect_alignment(sentence: str, analyzer: KmrAnalyzer | None = None) -> Alig
     analyses = [an.best(t) for t in toks]
     # finite verb = last token with a finite verbal reading
     verb_i = None
-    for i in range(len(toks) - 1, -1, -1):
-        for a in an.analyze(toks[i]):
-            if a.pos == "VERB" and "person" in a.features and a.features.get("mood") != "imperative":
-                verb_i, analyses[i] = i, a
+    # a ku/ko complement clause follows the main verb: look in the main clause first (Min dîtim ku ew hat)
+    sub = next((i for i, t in enumerate(toks) if t.lower() in ("ku", "ko") and i > 0), None)
+    spans = [sub, len(toks)] if sub is not None else [len(toks)]
+    for end in spans:
+        for i in range(end - 1, -1, -1):
+            for a in an.analyze(toks[i]):
+                if a.pos == "VERB" and "person" in a.features and a.features.get("mood") != "imperative":
+                    verb_i, analyses[i] = i, a
+                    break
+            if verb_i is not None:
                 break
         if verb_i is not None:
             break
@@ -133,6 +140,17 @@ def detect_alignment(sentence: str, analyzer: KmrAnalyzer | None = None) -> Alig
         target = rec.agent
         if obl and not direct and past is False and rec.transitive:
             rec.notes.append("oblique-case subject with a present-tense verb: check agreement")
+    complement = verb_i + 1 < len(toks) and toks[verb_i + 1].lower() in ("ku", "ko")
+    if (rec.alignment == "ergative" and complement and rec.agent and rec.agent.person and rec.verb_person
+            and set(rec.verb_person.split("|")) & set(rec.agent.person.split("|"))):
+        # Thackston §18.5: "Min gotim ku…", "Min dîtim ku…": the verb may agree with the agent before a ku-clause
+        rec.agreement_ok = True
+        rec.notes.append("loss of ergativity before a ku-complement: the verb agrees with the agent (Thackston §18.5)")
+        return rec
+    if rec.alignment == "ergative" and rec.object is None and len(obl) >= 2:
+        direct_form = DIRECT_OF.get(obl[1].token.lower())
+        hint = f" ('{direct_form}')" if direct_form else ""
+        rec.notes.append(f"'{obl[1].token}' is oblique: the patient of a past transitive verb takes the direct case{hint}")
     if target is not None and target.person and rec.verb_person:
         rec.agreement_ok = bool(set(rec.verb_person.split("|")) & set(target.person.split("|")))  # ew = he/she/they
         if not rec.agreement_ok:

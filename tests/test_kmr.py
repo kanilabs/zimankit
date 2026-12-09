@@ -100,7 +100,7 @@ def test_decline_forms():
     ("axaftin", ("present", "neg", "1sg"), "naxivim"),
     ("anîn", ("past", None, "2sg"), "aniyî"),
     ("şûştin", ("imperative", "neg", "pl"), "neşon"),
-    # Thackston, Kurmanji Kurdish: A Reference Grammar §20 (p. 53); Hînker 2 p. 54
+    # Thackston, Kurmanji Kurdish: A Reference Grammar §20; Hînker 2 p. 54
     ("hatin", ("present_perfect", None, "2sg"), "hatiye"),
     ("çûn", ("present_perfect", None, "2sg"), "çûye"),
     ("çûn", ("present_perfect", None, "2sg"), "çûyiye"),
@@ -108,7 +108,7 @@ def test_decline_forms():
     ("dîtin", ("present_perfect", "neg", "3sg"), "nedîtiye"),
     # Hînker 2 p. 68 (nehatibûm ...), Thackston §21
     ("hatin", ("past_perfect", "neg", "1sg"), "nehatibûm"),
-    # Thackston §22 (pp. 58-59): past subjunctive, bi- optional
+    # Thackston §22: past subjunctive, bi- optional
     ("hatin", ("perfect_subj", None, "1sg"), "bihatibim"),
     ("hatin", ("perfect_subj", None, "1sg"), "hatibim"),
     ("dîtin", ("perfect_subj", None, "3sg"), "bidîtibe"),
@@ -193,3 +193,19 @@ def test_alignment_perfects_and_particles(sentence, agent, ok):
     r = detect_alignment(sentence)
     assert r.agent is not None and r.agent.token == agent
     assert r.agreement_ok is ok
+
+
+@pytest.mark.parametrize("sentence, verb", [
+    ("Min gotim ku ez dê werim.", "gotim"),   # Thackston §18.5: "Min gotim ku…" (not min got)
+    ("Min dîtim ku ew hat.", "dîtim"),         # Thackston §18.5: "Min dîtim ku…"; main clause, not hat
+])
+def test_loss_of_ergativity_before_ku(sentence, verb):
+    r = detect_alignment(sentence)
+    assert r.verb == verb and r.agreement_ok is True
+    assert any("18.5" in n for n in r.notes)
+
+
+def test_oblique_patient_is_flagged():
+    r = detect_alignment("Min te dît.")
+    assert any("'te' is oblique" in n and "'tu'" in n for n in r.notes)
+    assert detect_alignment("Min gotim.").agreement_ok is None  # no ku-clause: no §18.5 licence
