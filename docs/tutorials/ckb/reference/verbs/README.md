@@ -103,7 +103,7 @@ Every verb below is conjugated in full on its own page: all tenses, moods, negat
 | [**پێکەنین**](pekenin.md) | pêkenîn | to laugh | intransitive | پێ دەکەنم | پێ کەنی |
 | [**دەرکەوتن**](derkewtin.md) | derkewtin | to appear, to come out | intransitive | دەر دەکەوم | دەر کەوت |
 | [**دەرچوون**](dercun.md) | derçûn | to go out, to graduate | intransitive | دەر دەچم | دەر چوو |
-| [**هەڵسان**](hellsan.md) | hellsan | to get up, to rise | intransitive | دەهەڵسم | هەڵسا |
+| [**هەڵسان**](hellsan.md) | hellsan | to get up, to rise | intransitive | هەڵدەسم | هەڵسا |
 | [**پێکهاتن**](pekhatin.md) | pêkhatin | to consist of, to be formed | intransitive | پێک دێم | پێک هات |
 | [**بەکارهێنان**](bekarhenan.md) | bekarhênan | to use | transitive | بەکار دەهێنم | بەکاری هێنا |
 | [**دەستپێکردن**](destpekridin.md) | destpêkridin | to begin | transitive | دەست پێ دەکەم | دەستی پێ کرد |
@@ -130,4 +130,11 @@ Every verb below is conjugated in full on its own page: all tenses, moods, negat
 | [**شنین**](sinin.md) | şinîn | to blow gently | intransitive | دەشنێم | شنی |
 | [**ڕۆشتن**](rostin.md) | roştin | to go | intransitive | دەڕۆم | ڕۆشت |
 | [**دانان**](danan.md) | danan | to put down | transitive | دادەنێم | دای نا |
+| [**هەڵستان**](hellsitan.md) | hellsitan | to stand up, to rise | intransitive | هەڵدەستم | هەڵستا |
+| [**پشکووتن**](piskutin.md) | pişkûtin | to blossom, to bloom | intransitive | دەپشکوێم | پشکووت |
+| [**چێشتن**](cestin.md) | çêştin | to taste | transitive | دەچێژم | چێشتی |
+| [**کرۆشتن**](kirostin.md) | kiroştin | to gnaw, to crunch | transitive | دەکرۆژم | کرۆشتی |
+| [**لێستن**](lestin.md) | lêstin | to lick | transitive | دەلێسم | لێستی |
+| [**هەڵکردن**](hellkirdin.md) | hellkirdin | to light, to switch on; to put up with | transitive | هەڵدەکەم | هەڵی کرد |
+| [**هەڵکشان**](hellkisan.md) | hellkişan | to climb, to rise | intransitive | هەڵدەکشێم | هەڵکشا |
 <!-- /gen -->

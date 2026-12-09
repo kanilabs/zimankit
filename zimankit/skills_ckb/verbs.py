@@ -66,7 +66,7 @@ IRREGULAR_VARIANTS: dict[str, dict[tuple[str, str], str]] = {
 # the imperative (بتەوێ) and the passive (ویسترا) are rare.
 CLITIC_SUBJECT_PRESENT = {"ویستن": "ەوێت"}
 # Passive stems that the rules below do not derive.
-PASSIVE_STEM = {"گرتن": "گیر", "گوتن": "گوتر", "وتن": "وتر", "بیستن": "بیستر", "ویستن": "ویستر"}
+PASSIVE_STEM = {"گرتن": "گیر", "گوتن": "گوتر", "وتن": "وتر", "بیستن": "بیستر", "ویستن": "ویستر", "لێستن": "لێستر"}  # لێسترا (Wirya p.41)
 # Forms that are almost always another word: the particle نا and the noun نان, not "put".
 HIDDEN_FORMS = {"نان": frozenset({"نا", "نان"})}
 
@@ -531,6 +531,10 @@ def default_index() -> FormIndex:
     if _DEFAULT_INDEX is None:
         core = load_core_verbs()
         known = {v.infinitive: v for v in core if not v.preverb and not v.suffix}
-        full = [make_verb(v.infinitive, v.transitive, v.present, "core", known) or v for v in core]
+        full = []
+        for v in core:
+            built = make_verb(v.infinitive, v.transitive, v.present, "core", known)
+            # a row that declares its preverb is kept when the base verb is not listed on its own (هەڵ+ستان)
+            full.append(v if v.preverb and (built is None or built.preverb != v.preverb) else built or v)
         _DEFAULT_INDEX = FormIndex(full)
     return _DEFAULT_INDEX

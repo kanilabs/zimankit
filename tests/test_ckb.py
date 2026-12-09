@@ -123,6 +123,15 @@ def test_decline_round_trip(stem):
     ("ویستن", "دەمەوێت", ("person", "1sg")),
     ("گوتن", "گوترا", ("voice", "passive")),
     ("ناردن", "نێردرا", ("voice", "passive")),
+    # Wirya Omer Amin, Rêzmanî kar: p.41 (لێسترا / دەلێسترێ), p.15 (present stems)
+    ("لێستن", "لێسترا", ("voice", "passive")),
+    ("لێستن", "دەلێسترێ", ("voice", "passive")),
+    ("هەڵستان", "هەڵدەستێ", ("person", "3sg")),   # also Masoud Muhammad, Zarawesazî
+    ("هەڵسان", "هەڵدەسێ", ("person", "3sg")),     # (هەڵ)ستان, present ست / س
+    ("پشکووتن", "دەپشکوێ", ("person", "3sg")),
+    ("چێشتن", "دەچێژێ", ("person", "3sg")),
+    ("کرۆشتن", "دەکرۆژێ", ("person", "3sg")),
+    ("هەڵکردن", "هەڵمکرد", ("agent", "1sg")),      # Rênûsî kurdî p.14 lists هەڵکردن
 ])
 def test_verb_fixes(inf, form, feature):
     idx = verbs.default_index()
@@ -525,3 +534,12 @@ def test_ordinal_ending_needs_a_numeral():
 def test_regional_particle(word, lemma, variant):
     a = CkbAnalyzer().best(word)
     assert (a.lemma, a.pos, a.features.get("particle_variant")) == (lemma, "VERB", variant)
+
+
+def test_declared_preverb_survives_when_base_is_unlisted():
+    # ستان is not a verb of its own; the هەڵ row must keep its preverb (not دەهەڵستم)
+    idx = verbs.default_index()
+    v = idx.verbs["هەڵستان"]
+    assert v.preverb == "هەڵ"
+    assert not idx.lookup("دەهەڵستم") and not idx.lookup("دەهەڵسم")
+    assert verbs.default_index().verbs["پشکووتن"].transitive is False
