@@ -66,14 +66,40 @@
 
 *sekinîn* (سەکنین) “to stop, to stand still” — present stem **sekin**, past stem **sekinî**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **sekinîme**<br><sub>سەکنیمە</sub><br><sub>/sɛkɪniːmɛ/</sub> | **sekinîbûm**<br><sub>سەکنیبووم</sub><br><sub>/sɛkɪniːbuːm/</sub> |
-| 2sg | tu | **sekiniyî**<br><sub>سەکنیی</sub><br><sub>/sɛkɪnɪjiː/</sub> | **sekinîbûyî**<br><sub>سەکنیبوویی</sub><br><sub>/sɛkɪniːbuːjiː/</sub> |
-| 3sg | ew | **sekiniye**<br><sub>سەکنیە</sub><br><sub>/sɛkɪnɪjɛ/</sub> | **sekinîbû**<br><sub>سەکنیبوو</sub><br><sub>/sɛkɪniːbuː/</sub> |
-| 1pl | em | **sekinîne**<br><sub>سەکنینە</sub><br><sub>/sɛkɪniːnɛ/</sub> | **sekinîbûn**<br><sub>سەکنیبوون</sub><br><sub>/sɛkɪniːbuːn/</sub> |
-| 2pl | hûn | **sekinîne**<br><sub>سەکنینە</sub><br><sub>/sɛkɪniːnɛ/</sub> | **sekinîbûn**<br><sub>سەکنیبوون</sub><br><sub>/sɛkɪniːbuːn/</sub> |
-| 3pl | ew | **sekinîne**<br><sub>سەکنینە</sub><br><sub>/sɛkɪniːnɛ/</sub> | **sekinîbûn**<br><sub>سەکنیبوون</sub><br><sub>/sɛkɪniːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **sekinîme**<br><sub>سەکنیمە</sub><br><sub>/sɛkɪniːmɛ/</sub> | **nesekinîme**<br><sub>نەسەکنیمە</sub><br><sub>/nɛsɛkɪniːmɛ/</sub> | **sekinîbûm**<br><sub>سەکنیبووم</sub><br><sub>/sɛkɪniːbuːm/</sub> | **nesekinîbûm**<br><sub>نەسەکنیبووم</sub><br><sub>/nɛsɛkɪniːbuːm/</sub> |
+| 2sg | tu | **sekiniye**<br><sub>سەکنیە</sub><br><sub>/sɛkɪnɪjɛ/</sub> | **nesekiniye**<br><sub>نەسەکنیە</sub><br><sub>/nɛsɛkɪnɪjɛ/</sub> | **sekinîbûyî**<br><sub>سەکنیبوویی</sub><br><sub>/sɛkɪniːbuːjiː/</sub> | **nesekinîbûyî**<br><sub>نەسەکنیبوویی</sub><br><sub>/nɛsɛkɪniːbuːjiː/</sub> |
+| 3sg | ew | **sekiniye**<br><sub>سەکنیە</sub><br><sub>/sɛkɪnɪjɛ/</sub> | **nesekiniye**<br><sub>نەسەکنیە</sub><br><sub>/nɛsɛkɪnɪjɛ/</sub> | **sekinîbû**<br><sub>سەکنیبوو</sub><br><sub>/sɛkɪniːbuː/</sub> | **nesekinîbû**<br><sub>نەسەکنیبوو</sub><br><sub>/nɛsɛkɪniːbuː/</sub> |
+| 1pl | em | **sekinîne**<br><sub>سەکنینە</sub><br><sub>/sɛkɪniːnɛ/</sub> | **nesekinîne**<br><sub>نەسەکنینە</sub><br><sub>/nɛsɛkɪniːnɛ/</sub> | **sekinîbûn**<br><sub>سەکنیبوون</sub><br><sub>/sɛkɪniːbuːn/</sub> | **nesekinîbûn**<br><sub>نەسەکنیبوون</sub><br><sub>/nɛsɛkɪniːbuːn/</sub> |
+| 2pl | hûn | **sekinîne**<br><sub>سەکنینە</sub><br><sub>/sɛkɪniːnɛ/</sub> | **nesekinîne**<br><sub>نەسەکنینە</sub><br><sub>/nɛsɛkɪniːnɛ/</sub> | **sekinîbûn**<br><sub>سەکنیبوون</sub><br><sub>/sɛkɪniːbuːn/</sub> | **nesekinîbûn**<br><sub>نەسەکنیبوون</sub><br><sub>/nɛsɛkɪniːbuːn/</sub> |
+| 3pl | ew | **sekinîne**<br><sub>سەکنینە</sub><br><sub>/sɛkɪniːnɛ/</sub> | **nesekinîne**<br><sub>نەسەکنینە</sub><br><sub>/nɛsɛkɪniːnɛ/</sub> | **sekinîbûn**<br><sub>سەکنیبوون</sub><br><sub>/sɛkɪniːbuːn/</sub> | **nesekinîbûn**<br><sub>نەسەکنیبوون</sub><br><sub>/nɛsɛkɪniːbuːn/</sub> |
+
+## Past subjunctive
+
+*sekinîn* (سەکنین) “to stop, to stand still” — present stem **sekin**, past stem **sekinî**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bisekinîbim**<br><sub>بسەکنیبم</sub><br><sub>/bɪsɛkɪniːbɯm/</sub> |
+| 2sg | tu | **bisekinîbî**<br><sub>بسەکنیبی</sub><br><sub>/bɪsɛkɪniːbiː/</sub> |
+| 3sg | ew | **bisekinîbe**<br><sub>بسەکنیبە</sub><br><sub>/bɪsɛkɪniːbɛ/</sub> |
+| 1pl | em | **bisekinîbin**<br><sub>بسەکنیبن</sub><br><sub>/bɪsɛkɪniːbɯn/</sub> |
+| 2pl | hûn | **bisekinîbin**<br><sub>بسەکنیبن</sub><br><sub>/bɪsɛkɪniːbɯn/</sub> |
+| 3pl | ew | **bisekinîbin**<br><sub>بسەکنیبن</sub><br><sub>/bɪsɛkɪniːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*sekinîn* (سەکنین) “to stop, to stand still” — present stem **sekin**, past stem **sekinî**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nesekinîbim**<br><sub>نەسەکنیبم</sub><br><sub>/nɛsɛkɪniːbɯm/</sub> |
+| 2sg | tu | **nesekinîbî**<br><sub>نەسەکنیبی</sub><br><sub>/nɛsɛkɪniːbiː/</sub> |
+| 3sg | ew | **nesekinîbe**<br><sub>نەسەکنیبە</sub><br><sub>/nɛsɛkɪniːbɛ/</sub> |
+| 1pl | em | **nesekinîbin**<br><sub>نەسەکنیبن</sub><br><sub>/nɛsɛkɪniːbɯn/</sub> |
+| 2pl | hûn | **nesekinîbin**<br><sub>نەسەکنیبن</sub><br><sub>/nɛsɛkɪniːbɯn/</sub> |
+| 3pl | ew | **nesekinîbin**<br><sub>نەسەکنیبن</sub><br><sub>/nɛsɛkɪniːbɯn/</sub> |
 
 ## Imperative
 

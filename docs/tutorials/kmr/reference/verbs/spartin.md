@@ -70,16 +70,42 @@
 
 *spartin* (سپارتن) “to entrust” — present stem **spêr**, past stem **spart**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **spartime**<br><sub>سپارتمە</sub><br><sub>/spaːɾtɪmɛ/</sub> | **spartibûm**<br><sub>سپارتبووم</sub><br><sub>/spaːɾtɪbuːm/</sub> |
-| 2sg | te | tu | **spartiyî**<br><sub>سپارتیی</sub><br><sub>/spaːɾtɪjiː/</sub> | **spartibûyî**<br><sub>سپارتبوویی</sub><br><sub>/spaːɾtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **spartiye**<br><sub>سپارتیە</sub><br><sub>/spaːɾtɪjɛ/</sub> | **spartibû**<br><sub>سپارتبوو</sub><br><sub>/spaːɾtɪbuː/</sub> |
-| 1pl | me | em | **spartine**<br><sub>سپارتنە</sub><br><sub>/spaːɾtɪnɛ/</sub> | **spartibûn**<br><sub>سپارتبوون</sub><br><sub>/spaːɾtɪbuːn/</sub> |
-| 2pl | we | hûn | **spartine**<br><sub>سپارتنە</sub><br><sub>/spaːɾtɪnɛ/</sub> | **spartibûn**<br><sub>سپارتبوون</sub><br><sub>/spaːɾtɪbuːn/</sub> |
-| 3pl | wan | ew | **spartine**<br><sub>سپارتنە</sub><br><sub>/spaːɾtɪnɛ/</sub> | **spartibûn**<br><sub>سپارتبوون</sub><br><sub>/spaːɾtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **spartime**<br><sub>سپارتمە</sub><br><sub>/spaːɾtɪmɛ/</sub> | **nespartime**<br><sub>نەسپارتمە</sub><br><sub>/nɛspaːɾtɪmɛ/</sub> | **spartibûm**<br><sub>سپارتبووم</sub><br><sub>/spaːɾtɪbuːm/</sub> | **nespartibûm**<br><sub>نەسپارتبووم</sub><br><sub>/nɛspaːɾtɪbuːm/</sub> |
+| 2sg | te | tu | **spartiye**<br><sub>سپارتیە</sub><br><sub>/spaːɾtɪjɛ/</sub> | **nespartiye**<br><sub>نەسپارتیە</sub><br><sub>/nɛspaːɾtɪjɛ/</sub> | **spartibûyî**<br><sub>سپارتبوویی</sub><br><sub>/spaːɾtɪbuːjiː/</sub> | **nespartibûyî**<br><sub>نەسپارتبوویی</sub><br><sub>/nɛspaːɾtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **spartiye**<br><sub>سپارتیە</sub><br><sub>/spaːɾtɪjɛ/</sub> | **nespartiye**<br><sub>نەسپارتیە</sub><br><sub>/nɛspaːɾtɪjɛ/</sub> | **spartibû**<br><sub>سپارتبوو</sub><br><sub>/spaːɾtɪbuː/</sub> | **nespartibû**<br><sub>نەسپارتبوو</sub><br><sub>/nɛspaːɾtɪbuː/</sub> |
+| 1pl | me | em | **spartine**<br><sub>سپارتنە</sub><br><sub>/spaːɾtɪnɛ/</sub> | **nespartine**<br><sub>نەسپارتنە</sub><br><sub>/nɛspaːɾtɪnɛ/</sub> | **spartibûn**<br><sub>سپارتبوون</sub><br><sub>/spaːɾtɪbuːn/</sub> | **nespartibûn**<br><sub>نەسپارتبوون</sub><br><sub>/nɛspaːɾtɪbuːn/</sub> |
+| 2pl | we | hûn | **spartine**<br><sub>سپارتنە</sub><br><sub>/spaːɾtɪnɛ/</sub> | **nespartine**<br><sub>نەسپارتنە</sub><br><sub>/nɛspaːɾtɪnɛ/</sub> | **spartibûn**<br><sub>سپارتبوون</sub><br><sub>/spaːɾtɪbuːn/</sub> | **nespartibûn**<br><sub>نەسپارتبوون</sub><br><sub>/nɛspaːɾtɪbuːn/</sub> |
+| 3pl | wan | ew | **spartine**<br><sub>سپارتنە</sub><br><sub>/spaːɾtɪnɛ/</sub> | **nespartine**<br><sub>نەسپارتنە</sub><br><sub>/nɛspaːɾtɪnɛ/</sub> | **spartibûn**<br><sub>سپارتبوون</sub><br><sub>/spaːɾtɪbuːn/</sub> | **nespartibûn**<br><sub>نەسپارتبوون</sub><br><sub>/nɛspaːɾtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*spartin* (سپارتن) “to entrust” — present stem **spêr**, past stem **spart**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bispartibim**<br><sub>بسپارتبم</sub><br><sub>/bɪspaːɾtɪbɯm/</sub> |
+| 2sg | tu | **bispartibî**<br><sub>بسپارتبی</sub><br><sub>/bɪspaːɾtɪbiː/</sub> |
+| 3sg | ew | **bispartibe**<br><sub>بسپارتبە</sub><br><sub>/bɪspaːɾtɪbɛ/</sub> |
+| 1pl | em | **bispartibin**<br><sub>بسپارتبن</sub><br><sub>/bɪspaːɾtɪbɯn/</sub> |
+| 2pl | hûn | **bispartibin**<br><sub>بسپارتبن</sub><br><sub>/bɪspaːɾtɪbɯn/</sub> |
+| 3pl | ew | **bispartibin**<br><sub>بسپارتبن</sub><br><sub>/bɪspaːɾtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*spartin* (سپارتن) “to entrust” — present stem **spêr**, past stem **spart**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nespartibim**<br><sub>نەسپارتبم</sub><br><sub>/nɛspaːɾtɪbɯm/</sub> |
+| 2sg | tu | **nespartibî**<br><sub>نەسپارتبی</sub><br><sub>/nɛspaːɾtɪbiː/</sub> |
+| 3sg | ew | **nespartibe**<br><sub>نەسپارتبە</sub><br><sub>/nɛspaːɾtɪbɛ/</sub> |
+| 1pl | em | **nespartibin**<br><sub>نەسپارتبن</sub><br><sub>/nɛspaːɾtɪbɯn/</sub> |
+| 2pl | hûn | **nespartibin**<br><sub>نەسپارتبن</sub><br><sub>/nɛspaːɾtɪbɯn/</sub> |
+| 3pl | ew | **nespartibin**<br><sub>نەسپارتبن</sub><br><sub>/nɛspaːɾtɪbɯn/</sub> |
 
 ## Imperative
 

@@ -71,16 +71,42 @@
 
 *hilbijartin* (هلبژارتن) “to elect, to choose” — present stem **bijêr**, past stem **bijart**, transitive, preverb **hil**
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **hilbijartime**<br><sub>هلبژارتمە</sub><br><sub>/hɪlbɪʒaːɾtɪmɛ/</sub> | **hilbijartibûm**<br><sub>هلبژارتبووم</sub><br><sub>/hɪlbɪʒaːɾtɪbuːm/</sub> |
-| 2sg | te | tu | **hilbijartiyî**<br><sub>هلبژارتیی</sub><br><sub>/hɪlbɪʒaːɾtɪjiː/</sub> | **hilbijartibûyî**<br><sub>هلبژارتبوویی</sub><br><sub>/hɪlbɪʒaːɾtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **hilbijartiye**<br><sub>هلبژارتیە</sub><br><sub>/hɪlbɪʒaːɾtɪjɛ/</sub> | **hilbijartibû**<br><sub>هلبژارتبوو</sub><br><sub>/hɪlbɪʒaːɾtɪbuː/</sub> |
-| 1pl | me | em | **hilbijartine**<br><sub>هلبژارتنە</sub><br><sub>/hɪlbɪʒaːɾtɪnɛ/</sub> | **hilbijartibûn**<br><sub>هلبژارتبوون</sub><br><sub>/hɪlbɪʒaːɾtɪbuːn/</sub> |
-| 2pl | we | hûn | **hilbijartine**<br><sub>هلبژارتنە</sub><br><sub>/hɪlbɪʒaːɾtɪnɛ/</sub> | **hilbijartibûn**<br><sub>هلبژارتبوون</sub><br><sub>/hɪlbɪʒaːɾtɪbuːn/</sub> |
-| 3pl | wan | ew | **hilbijartine**<br><sub>هلبژارتنە</sub><br><sub>/hɪlbɪʒaːɾtɪnɛ/</sub> | **hilbijartibûn**<br><sub>هلبژارتبوون</sub><br><sub>/hɪlbɪʒaːɾtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **hilbijartime**<br><sub>هلبژارتمە</sub><br><sub>/hɪlbɪʒaːɾtɪmɛ/</sub> | **hilnebijartime**<br><sub>هلنەبژارتمە</sub><br><sub>/hɪlnɛbɪʒaːɾtɪmɛ/</sub> | **hilbijartibûm**<br><sub>هلبژارتبووم</sub><br><sub>/hɪlbɪʒaːɾtɪbuːm/</sub> | **hilnebijartibûm**<br><sub>هلنەبژارتبووم</sub><br><sub>/hɪlnɛbɪʒaːɾtɪbuːm/</sub> |
+| 2sg | te | tu | **hilbijartiye**<br><sub>هلبژارتیە</sub><br><sub>/hɪlbɪʒaːɾtɪjɛ/</sub> | **hilnebijartiye**<br><sub>هلنەبژارتیە</sub><br><sub>/hɪlnɛbɪʒaːɾtɪjɛ/</sub> | **hilbijartibûyî**<br><sub>هلبژارتبوویی</sub><br><sub>/hɪlbɪʒaːɾtɪbuːjiː/</sub> | **hilnebijartibûyî**<br><sub>هلنەبژارتبوویی</sub><br><sub>/hɪlnɛbɪʒaːɾtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **hilbijartiye**<br><sub>هلبژارتیە</sub><br><sub>/hɪlbɪʒaːɾtɪjɛ/</sub> | **hilnebijartiye**<br><sub>هلنەبژارتیە</sub><br><sub>/hɪlnɛbɪʒaːɾtɪjɛ/</sub> | **hilbijartibû**<br><sub>هلبژارتبوو</sub><br><sub>/hɪlbɪʒaːɾtɪbuː/</sub> | **hilnebijartibû**<br><sub>هلنەبژارتبوو</sub><br><sub>/hɪlnɛbɪʒaːɾtɪbuː/</sub> |
+| 1pl | me | em | **hilbijartine**<br><sub>هلبژارتنە</sub><br><sub>/hɪlbɪʒaːɾtɪnɛ/</sub> | **hilnebijartine**<br><sub>هلنەبژارتنە</sub><br><sub>/hɪlnɛbɪʒaːɾtɪnɛ/</sub> | **hilbijartibûn**<br><sub>هلبژارتبوون</sub><br><sub>/hɪlbɪʒaːɾtɪbuːn/</sub> | **hilnebijartibûn**<br><sub>هلنەبژارتبوون</sub><br><sub>/hɪlnɛbɪʒaːɾtɪbuːn/</sub> |
+| 2pl | we | hûn | **hilbijartine**<br><sub>هلبژارتنە</sub><br><sub>/hɪlbɪʒaːɾtɪnɛ/</sub> | **hilnebijartine**<br><sub>هلنەبژارتنە</sub><br><sub>/hɪlnɛbɪʒaːɾtɪnɛ/</sub> | **hilbijartibûn**<br><sub>هلبژارتبوون</sub><br><sub>/hɪlbɪʒaːɾtɪbuːn/</sub> | **hilnebijartibûn**<br><sub>هلنەبژارتبوون</sub><br><sub>/hɪlnɛbɪʒaːɾtɪbuːn/</sub> |
+| 3pl | wan | ew | **hilbijartine**<br><sub>هلبژارتنە</sub><br><sub>/hɪlbɪʒaːɾtɪnɛ/</sub> | **hilnebijartine**<br><sub>هلنەبژارتنە</sub><br><sub>/hɪlnɛbɪʒaːɾtɪnɛ/</sub> | **hilbijartibûn**<br><sub>هلبژارتبوون</sub><br><sub>/hɪlbɪʒaːɾtɪbuːn/</sub> | **hilnebijartibûn**<br><sub>هلنەبژارتبوون</sub><br><sub>/hɪlnɛbɪʒaːɾtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*hilbijartin* (هلبژارتن) “to elect, to choose” — present stem **bijêr**, past stem **bijart**, transitive, preverb **hil**
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **hilbijartibim**<br><sub>هلبژارتبم</sub><br><sub>/hɪlbɪʒaːɾtɪbɯm/</sub> |
+| 2sg | tu | **hilbijartibî**<br><sub>هلبژارتبی</sub><br><sub>/hɪlbɪʒaːɾtɪbiː/</sub> |
+| 3sg | ew | **hilbijartibe**<br><sub>هلبژارتبە</sub><br><sub>/hɪlbɪʒaːɾtɪbɛ/</sub> |
+| 1pl | em | **hilbijartibin**<br><sub>هلبژارتبن</sub><br><sub>/hɪlbɪʒaːɾtɪbɯn/</sub> |
+| 2pl | hûn | **hilbijartibin**<br><sub>هلبژارتبن</sub><br><sub>/hɪlbɪʒaːɾtɪbɯn/</sub> |
+| 3pl | ew | **hilbijartibin**<br><sub>هلبژارتبن</sub><br><sub>/hɪlbɪʒaːɾtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*hilbijartin* (هلبژارتن) “to elect, to choose” — present stem **bijêr**, past stem **bijart**, transitive, preverb **hil**
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **hilnebijartibim**<br><sub>هلنەبژارتبم</sub><br><sub>/hɪlnɛbɪʒaːɾtɪbɯm/</sub> |
+| 2sg | tu | **hilnebijartibî**<br><sub>هلنەبژارتبی</sub><br><sub>/hɪlnɛbɪʒaːɾtɪbiː/</sub> |
+| 3sg | ew | **hilnebijartibe**<br><sub>هلنەبژارتبە</sub><br><sub>/hɪlnɛbɪʒaːɾtɪbɛ/</sub> |
+| 1pl | em | **hilnebijartibin**<br><sub>هلنەبژارتبن</sub><br><sub>/hɪlnɛbɪʒaːɾtɪbɯn/</sub> |
+| 2pl | hûn | **hilnebijartibin**<br><sub>هلنەبژارتبن</sub><br><sub>/hɪlnɛbɪʒaːɾtɪbɯn/</sub> |
+| 3pl | ew | **hilnebijartibin**<br><sub>هلنەبژارتبن</sub><br><sub>/hɪlnɛbɪʒaːɾtɪbɯn/</sub> |
 
 ## Imperative
 

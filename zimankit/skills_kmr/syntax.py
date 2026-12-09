@@ -96,9 +96,14 @@ def detect_alignment(sentence: str, analyzer: KmrAnalyzer | None = None) -> Alig
     va = analyses[verb_i]
     assert va is not None
     rec.verb, rec.lemma = toks[verb_i], va.lemma
-    rec.verb_person = va.features.get("person")
+    # a form can mark several persons (present perfect 2sg = 3sg: hatiye); keep them all
+    same = ("tense", "mood", "polarity")
+    persons = [a.features["person"] for a in an.analyze(toks[verb_i])
+               if a.pos == "VERB" and a.lemma == va.lemma and "person" in a.features
+               and all(a.features.get(k) == va.features.get(k) for k in same)]
+    rec.verb_person = "|".join(dict.fromkeys(persons)) or va.features.get("person")
     rec.transitive = va.features.get("transitivity") == "transitive"
-    past = va.features.get("tense") in ("past", "present_perfect", "past_perfect")
+    past = va.features.get("tense") in ("past", "present_perfect", "past_perfect", "perfect_subj")
     rec.tense_stem = "past" if past else "present"
     rec.alignment = "ergative" if (past and rec.transitive) else "accusative"
 
@@ -129,7 +134,7 @@ def detect_alignment(sentence: str, analyzer: KmrAnalyzer | None = None) -> Alig
         if obl and not direct and past is False and rec.transitive:
             rec.notes.append("oblique-case subject with a present-tense verb: check agreement")
     if target is not None and target.person and rec.verb_person:
-        rec.agreement_ok = rec.verb_person in target.person.split("|")  # ew = he/she/they
+        rec.agreement_ok = bool(set(rec.verb_person.split("|")) & set(target.person.split("|")))  # ew = he/she/they
         if not rec.agreement_ok:
             rec.notes.append(f"verb ending marks {rec.verb_person} but {rec.controller} '{target.token}' is {target.person}")
     elif target is None:

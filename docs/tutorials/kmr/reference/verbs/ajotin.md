@@ -70,16 +70,42 @@
 
 *ajotin* (ئاژۆتن) “to drive” — present stem **ajo**, past stem **ajot**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **ajotime**<br><sub>ئاژۆتمە</sub><br><sub>/aːʒoːtɪmɛ/</sub> | **ajotibûm**<br><sub>ئاژۆتبووم</sub><br><sub>/aːʒoːtɪbuːm/</sub> |
-| 2sg | te | tu | **ajotiyî**<br><sub>ئاژۆتیی</sub><br><sub>/aːʒoːtɪjiː/</sub> | **ajotibûyî**<br><sub>ئاژۆتبوویی</sub><br><sub>/aːʒoːtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **ajotiye**<br><sub>ئاژۆتیە</sub><br><sub>/aːʒoːtɪjɛ/</sub> | **ajotibû**<br><sub>ئاژۆتبوو</sub><br><sub>/aːʒoːtɪbuː/</sub> |
-| 1pl | me | em | **ajotine**<br><sub>ئاژۆتنە</sub><br><sub>/aːʒoːtɪnɛ/</sub> | **ajotibûn**<br><sub>ئاژۆتبوون</sub><br><sub>/aːʒoːtɪbuːn/</sub> |
-| 2pl | we | hûn | **ajotine**<br><sub>ئاژۆتنە</sub><br><sub>/aːʒoːtɪnɛ/</sub> | **ajotibûn**<br><sub>ئاژۆتبوون</sub><br><sub>/aːʒoːtɪbuːn/</sub> |
-| 3pl | wan | ew | **ajotine**<br><sub>ئاژۆتنە</sub><br><sub>/aːʒoːtɪnɛ/</sub> | **ajotibûn**<br><sub>ئاژۆتبوون</sub><br><sub>/aːʒoːtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **ajotime**<br><sub>ئاژۆتمە</sub><br><sub>/aːʒoːtɪmɛ/</sub> | **neajotime**<br><sub>نەئاژۆتمە</sub><br><sub>/nɛaːʒoːtɪmɛ/</sub> | **ajotibûm**<br><sub>ئاژۆتبووم</sub><br><sub>/aːʒoːtɪbuːm/</sub> | **neajotibûm**<br><sub>نەئاژۆتبووم</sub><br><sub>/nɛaːʒoːtɪbuːm/</sub> |
+| 2sg | te | tu | **ajotiye**<br><sub>ئاژۆتیە</sub><br><sub>/aːʒoːtɪjɛ/</sub> | **neajotiye**<br><sub>نەئاژۆتیە</sub><br><sub>/nɛaːʒoːtɪjɛ/</sub> | **ajotibûyî**<br><sub>ئاژۆتبوویی</sub><br><sub>/aːʒoːtɪbuːjiː/</sub> | **neajotibûyî**<br><sub>نەئاژۆتبوویی</sub><br><sub>/nɛaːʒoːtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **ajotiye**<br><sub>ئاژۆتیە</sub><br><sub>/aːʒoːtɪjɛ/</sub> | **neajotiye**<br><sub>نەئاژۆتیە</sub><br><sub>/nɛaːʒoːtɪjɛ/</sub> | **ajotibû**<br><sub>ئاژۆتبوو</sub><br><sub>/aːʒoːtɪbuː/</sub> | **neajotibû**<br><sub>نەئاژۆتبوو</sub><br><sub>/nɛaːʒoːtɪbuː/</sub> |
+| 1pl | me | em | **ajotine**<br><sub>ئاژۆتنە</sub><br><sub>/aːʒoːtɪnɛ/</sub> | **neajotine**<br><sub>نەئاژۆتنە</sub><br><sub>/nɛaːʒoːtɪnɛ/</sub> | **ajotibûn**<br><sub>ئاژۆتبوون</sub><br><sub>/aːʒoːtɪbuːn/</sub> | **neajotibûn**<br><sub>نەئاژۆتبوون</sub><br><sub>/nɛaːʒoːtɪbuːn/</sub> |
+| 2pl | we | hûn | **ajotine**<br><sub>ئاژۆتنە</sub><br><sub>/aːʒoːtɪnɛ/</sub> | **neajotine**<br><sub>نەئاژۆتنە</sub><br><sub>/nɛaːʒoːtɪnɛ/</sub> | **ajotibûn**<br><sub>ئاژۆتبوون</sub><br><sub>/aːʒoːtɪbuːn/</sub> | **neajotibûn**<br><sub>نەئاژۆتبوون</sub><br><sub>/nɛaːʒoːtɪbuːn/</sub> |
+| 3pl | wan | ew | **ajotine**<br><sub>ئاژۆتنە</sub><br><sub>/aːʒoːtɪnɛ/</sub> | **neajotine**<br><sub>نەئاژۆتنە</sub><br><sub>/nɛaːʒoːtɪnɛ/</sub> | **ajotibûn**<br><sub>ئاژۆتبوون</sub><br><sub>/aːʒoːtɪbuːn/</sub> | **neajotibûn**<br><sub>نەئاژۆتبوون</sub><br><sub>/nɛaːʒoːtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*ajotin* (ئاژۆتن) “to drive” — present stem **ajo**, past stem **ajot**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **biajotibim**<br><sub>بئاژۆتبم</sub><br><sub>/bɪaːʒoːtɪbɯm/</sub> |
+| 2sg | tu | **biajotibî**<br><sub>بئاژۆتبی</sub><br><sub>/bɪaːʒoːtɪbiː/</sub> |
+| 3sg | ew | **biajotibe**<br><sub>بئاژۆتبە</sub><br><sub>/bɪaːʒoːtɪbɛ/</sub> |
+| 1pl | em | **biajotibin**<br><sub>بئاژۆتبن</sub><br><sub>/bɪaːʒoːtɪbɯn/</sub> |
+| 2pl | hûn | **biajotibin**<br><sub>بئاژۆتبن</sub><br><sub>/bɪaːʒoːtɪbɯn/</sub> |
+| 3pl | ew | **biajotibin**<br><sub>بئاژۆتبن</sub><br><sub>/bɪaːʒoːtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*ajotin* (ئاژۆتن) “to drive” — present stem **ajo**, past stem **ajot**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **neajotibim**<br><sub>نەئاژۆتبم</sub><br><sub>/nɛaːʒoːtɪbɯm/</sub> |
+| 2sg | tu | **neajotibî**<br><sub>نەئاژۆتبی</sub><br><sub>/nɛaːʒoːtɪbiː/</sub> |
+| 3sg | ew | **neajotibe**<br><sub>نەئاژۆتبە</sub><br><sub>/nɛaːʒoːtɪbɛ/</sub> |
+| 1pl | em | **neajotibin**<br><sub>نەئاژۆتبن</sub><br><sub>/nɛaːʒoːtɪbɯn/</sub> |
+| 2pl | hûn | **neajotibin**<br><sub>نەئاژۆتبن</sub><br><sub>/nɛaːʒoːtɪbɯn/</sub> |
+| 3pl | ew | **neajotibin**<br><sub>نەئاژۆتبن</sub><br><sub>/nɛaːʒoːtɪbɯn/</sub> |
 
 ## Imperative
 

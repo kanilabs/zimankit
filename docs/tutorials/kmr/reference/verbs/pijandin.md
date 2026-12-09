@@ -70,16 +70,42 @@
 
 *pijandin* (پژاندن) “to cook” — present stem **pijîn**, past stem **pijand**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **pijandime**<br><sub>پژاندمە</sub><br><sub>/pɪʒaːndɪmɛ/</sub> | **pijandibûm**<br><sub>پژاندبووم</sub><br><sub>/pɪʒaːndɪbuːm/</sub> |
-| 2sg | te | tu | **pijandiyî**<br><sub>پژاندیی</sub><br><sub>/pɪʒaːndɪjiː/</sub> | **pijandibûyî**<br><sub>پژاندبوویی</sub><br><sub>/pɪʒaːndɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **pijandiye**<br><sub>پژاندیە</sub><br><sub>/pɪʒaːndɪjɛ/</sub> | **pijandibû**<br><sub>پژاندبوو</sub><br><sub>/pɪʒaːndɪbuː/</sub> |
-| 1pl | me | em | **pijandine**<br><sub>پژاندنە</sub><br><sub>/pɪʒaːndɪnɛ/</sub> | **pijandibûn**<br><sub>پژاندبوون</sub><br><sub>/pɪʒaːndɪbuːn/</sub> |
-| 2pl | we | hûn | **pijandine**<br><sub>پژاندنە</sub><br><sub>/pɪʒaːndɪnɛ/</sub> | **pijandibûn**<br><sub>پژاندبوون</sub><br><sub>/pɪʒaːndɪbuːn/</sub> |
-| 3pl | wan | ew | **pijandine**<br><sub>پژاندنە</sub><br><sub>/pɪʒaːndɪnɛ/</sub> | **pijandibûn**<br><sub>پژاندبوون</sub><br><sub>/pɪʒaːndɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **pijandime**<br><sub>پژاندمە</sub><br><sub>/pɪʒaːndɪmɛ/</sub> | **nepijandime**<br><sub>نەپژاندمە</sub><br><sub>/nɛpɪʒaːndɪmɛ/</sub> | **pijandibûm**<br><sub>پژاندبووم</sub><br><sub>/pɪʒaːndɪbuːm/</sub> | **nepijandibûm**<br><sub>نەپژاندبووم</sub><br><sub>/nɛpɪʒaːndɪbuːm/</sub> |
+| 2sg | te | tu | **pijandiye**<br><sub>پژاندیە</sub><br><sub>/pɪʒaːndɪjɛ/</sub> | **nepijandiye**<br><sub>نەپژاندیە</sub><br><sub>/nɛpɪʒaːndɪjɛ/</sub> | **pijandibûyî**<br><sub>پژاندبوویی</sub><br><sub>/pɪʒaːndɪbuːjiː/</sub> | **nepijandibûyî**<br><sub>نەپژاندبوویی</sub><br><sub>/nɛpɪʒaːndɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **pijandiye**<br><sub>پژاندیە</sub><br><sub>/pɪʒaːndɪjɛ/</sub> | **nepijandiye**<br><sub>نەپژاندیە</sub><br><sub>/nɛpɪʒaːndɪjɛ/</sub> | **pijandibû**<br><sub>پژاندبوو</sub><br><sub>/pɪʒaːndɪbuː/</sub> | **nepijandibû**<br><sub>نەپژاندبوو</sub><br><sub>/nɛpɪʒaːndɪbuː/</sub> |
+| 1pl | me | em | **pijandine**<br><sub>پژاندنە</sub><br><sub>/pɪʒaːndɪnɛ/</sub> | **nepijandine**<br><sub>نەپژاندنە</sub><br><sub>/nɛpɪʒaːndɪnɛ/</sub> | **pijandibûn**<br><sub>پژاندبوون</sub><br><sub>/pɪʒaːndɪbuːn/</sub> | **nepijandibûn**<br><sub>نەپژاندبوون</sub><br><sub>/nɛpɪʒaːndɪbuːn/</sub> |
+| 2pl | we | hûn | **pijandine**<br><sub>پژاندنە</sub><br><sub>/pɪʒaːndɪnɛ/</sub> | **nepijandine**<br><sub>نەپژاندنە</sub><br><sub>/nɛpɪʒaːndɪnɛ/</sub> | **pijandibûn**<br><sub>پژاندبوون</sub><br><sub>/pɪʒaːndɪbuːn/</sub> | **nepijandibûn**<br><sub>نەپژاندبوون</sub><br><sub>/nɛpɪʒaːndɪbuːn/</sub> |
+| 3pl | wan | ew | **pijandine**<br><sub>پژاندنە</sub><br><sub>/pɪʒaːndɪnɛ/</sub> | **nepijandine**<br><sub>نەپژاندنە</sub><br><sub>/nɛpɪʒaːndɪnɛ/</sub> | **pijandibûn**<br><sub>پژاندبوون</sub><br><sub>/pɪʒaːndɪbuːn/</sub> | **nepijandibûn**<br><sub>نەپژاندبوون</sub><br><sub>/nɛpɪʒaːndɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*pijandin* (پژاندن) “to cook” — present stem **pijîn**, past stem **pijand**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bipijandibim**<br><sub>بپژاندبم</sub><br><sub>/bɪpɪʒaːndɪbɯm/</sub> |
+| 2sg | tu | **bipijandibî**<br><sub>بپژاندبی</sub><br><sub>/bɪpɪʒaːndɪbiː/</sub> |
+| 3sg | ew | **bipijandibe**<br><sub>بپژاندبە</sub><br><sub>/bɪpɪʒaːndɪbɛ/</sub> |
+| 1pl | em | **bipijandibin**<br><sub>بپژاندبن</sub><br><sub>/bɪpɪʒaːndɪbɯn/</sub> |
+| 2pl | hûn | **bipijandibin**<br><sub>بپژاندبن</sub><br><sub>/bɪpɪʒaːndɪbɯn/</sub> |
+| 3pl | ew | **bipijandibin**<br><sub>بپژاندبن</sub><br><sub>/bɪpɪʒaːndɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*pijandin* (پژاندن) “to cook” — present stem **pijîn**, past stem **pijand**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nepijandibim**<br><sub>نەپژاندبم</sub><br><sub>/nɛpɪʒaːndɪbɯm/</sub> |
+| 2sg | tu | **nepijandibî**<br><sub>نەپژاندبی</sub><br><sub>/nɛpɪʒaːndɪbiː/</sub> |
+| 3sg | ew | **nepijandibe**<br><sub>نەپژاندبە</sub><br><sub>/nɛpɪʒaːndɪbɛ/</sub> |
+| 1pl | em | **nepijandibin**<br><sub>نەپژاندبن</sub><br><sub>/nɛpɪʒaːndɪbɯn/</sub> |
+| 2pl | hûn | **nepijandibin**<br><sub>نەپژاندبن</sub><br><sub>/nɛpɪʒaːndɪbɯn/</sub> |
+| 3pl | ew | **nepijandibin**<br><sub>نەپژاندبن</sub><br><sub>/nɛpɪʒaːndɪbɯn/</sub> |
 
 ## Imperative
 

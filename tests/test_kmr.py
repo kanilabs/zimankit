@@ -100,6 +100,19 @@ def test_decline_forms():
     ("axaftin", ("present", "neg", "1sg"), "naxivim"),
     ("anîn", ("past", None, "2sg"), "aniyî"),
     ("şûştin", ("imperative", "neg", "pl"), "neşon"),
+    # Thackston, Kurmanji Kurdish: A Reference Grammar §20 (p. 53); Hînker 2 p. 54
+    ("hatin", ("present_perfect", None, "2sg"), "hatiye"),
+    ("çûn", ("present_perfect", None, "2sg"), "çûye"),
+    ("çûn", ("present_perfect", None, "2sg"), "çûyiye"),
+    ("hatin", ("present_perfect", "neg", "2sg"), "nehatiye"),
+    ("dîtin", ("present_perfect", "neg", "3sg"), "nedîtiye"),
+    # Hînker 2 p. 68 (nehatibûm ...), Thackston §21
+    ("hatin", ("past_perfect", "neg", "1sg"), "nehatibûm"),
+    # Thackston §22 (pp. 58-59): past subjunctive, bi- optional
+    ("hatin", ("perfect_subj", None, "1sg"), "bihatibim"),
+    ("hatin", ("perfect_subj", None, "1sg"), "hatibim"),
+    ("dîtin", ("perfect_subj", None, "3sg"), "bidîtibe"),
+    ("hatin", ("perfect_subj", "neg", "2sg"), "nehatibî"),
 ])
 def test_verb_regressions(inf, cell, form):
     v = next(v for v in verbs.load_core_verbs() if v.infinitive == inf)
@@ -115,6 +128,20 @@ def test_istan_derivation():
     lex = SimpleLexicon()
     lex.add("kurd", "NOUN", "m")
     assert KmrAnalyzer(lex).best("Kurdistan").segmentation == "kurd+istan"
+
+
+@pytest.mark.parametrize("word,seg,pos", [
+    ("xwendingeh", "xwendin+geh", "NOUN"),  # place suffix -geh
+    ("çayxane", "çay+xane", "NOUN"),        # place suffix -xane
+    ("mêrane", "mêr+ane", "ADV"),           # adverbialiser -ane
+])
+def test_geh_xane_ane_derivations(word, seg, pos):
+    # Regression: these DERIVATIONS entries were trapped inside a trailing comment.
+    lex = SimpleLexicon()
+    for stem in ("xwendin", "çay", "mêr"):
+        lex.add(stem, "NOUN", "m")
+    best = KmrAnalyzer(lex).best(word)
+    assert (best.segmentation, best.pos) == (seg, pos)
 
 
 def test_brother_is_bira():
@@ -146,3 +173,23 @@ def test_comparative_after_t():
     lex = SimpleLexicon()
     lex.add("pêwist", "ADJ")
     assert KmrAnalyzer(lex).best("pêwistir").lemma == "pêwist"
+
+
+def test_present_perfect_2sg_is_not_iyi():
+    # Thackston §20: tu hatiye (= 3sg); hatiyî is not a perfect form
+    v = next(v for v in verbs.load_core_verbs() if v.infinitive == "hatin")
+    perf = {f.form for f in verbs.conjugate(v) if f.features.get("tense") == "present_perfect"}
+    assert "hatiyî" not in perf
+
+
+@pytest.mark.parametrize("sentence, agent, ok", [
+    ("Min ew nedîtiye.", "Min", True),                 # Thackston §20.1, negative perfect
+    ("Tu hatiye.", "Tu", True),                         # 2sg = 3sg perfect
+    ("Ez hatiye.", "Ez", False),
+    ("Gelo ew jî wek min winda bûye.", "ew", True),    # gelo is a particle, not an argument
+    ("Min ew bidîtibe.", "Min", True),                  # Thackston §22, ergative past subjunctive
+])
+def test_alignment_perfects_and_particles(sentence, agent, ok):
+    r = detect_alignment(sentence)
+    assert r.agent is not None and r.agent.token == agent
+    assert r.agreement_ok is ok

@@ -70,16 +70,42 @@
 
 *dîtin* (دیتن) “to see, to find” — present stem **bîn**, past stem **dît**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **dîtime**<br><sub>دیتمە</sub><br><sub>/diːtɪmɛ/</sub> | **dîtibûm**<br><sub>دیتبووم</sub><br><sub>/diːtɪbuːm/</sub> |
-| 2sg | te | tu | **dîtiyî**<br><sub>دیتیی</sub><br><sub>/diːtɪjiː/</sub> | **dîtibûyî**<br><sub>دیتبوویی</sub><br><sub>/diːtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **dîtiye**<br><sub>دیتیە</sub><br><sub>/diːtɪjɛ/</sub> | **dîtibû**<br><sub>دیتبوو</sub><br><sub>/diːtɪbuː/</sub> |
-| 1pl | me | em | **dîtine**<br><sub>دیتنە</sub><br><sub>/diːtɪnɛ/</sub> | **dîtibûn**<br><sub>دیتبوون</sub><br><sub>/diːtɪbuːn/</sub> |
-| 2pl | we | hûn | **dîtine**<br><sub>دیتنە</sub><br><sub>/diːtɪnɛ/</sub> | **dîtibûn**<br><sub>دیتبوون</sub><br><sub>/diːtɪbuːn/</sub> |
-| 3pl | wan | ew | **dîtine**<br><sub>دیتنە</sub><br><sub>/diːtɪnɛ/</sub> | **dîtibûn**<br><sub>دیتبوون</sub><br><sub>/diːtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **dîtime**<br><sub>دیتمە</sub><br><sub>/diːtɪmɛ/</sub> | **nedîtime**<br><sub>نەدیتمە</sub><br><sub>/nɛdiːtɪmɛ/</sub> | **dîtibûm**<br><sub>دیتبووم</sub><br><sub>/diːtɪbuːm/</sub> | **nedîtibûm**<br><sub>نەدیتبووم</sub><br><sub>/nɛdiːtɪbuːm/</sub> |
+| 2sg | te | tu | **dîtiye**<br><sub>دیتیە</sub><br><sub>/diːtɪjɛ/</sub> | **nedîtiye**<br><sub>نەدیتیە</sub><br><sub>/nɛdiːtɪjɛ/</sub> | **dîtibûyî**<br><sub>دیتبوویی</sub><br><sub>/diːtɪbuːjiː/</sub> | **nedîtibûyî**<br><sub>نەدیتبوویی</sub><br><sub>/nɛdiːtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **dîtiye**<br><sub>دیتیە</sub><br><sub>/diːtɪjɛ/</sub> | **nedîtiye**<br><sub>نەدیتیە</sub><br><sub>/nɛdiːtɪjɛ/</sub> | **dîtibû**<br><sub>دیتبوو</sub><br><sub>/diːtɪbuː/</sub> | **nedîtibû**<br><sub>نەدیتبوو</sub><br><sub>/nɛdiːtɪbuː/</sub> |
+| 1pl | me | em | **dîtine**<br><sub>دیتنە</sub><br><sub>/diːtɪnɛ/</sub> | **nedîtine**<br><sub>نەدیتنە</sub><br><sub>/nɛdiːtɪnɛ/</sub> | **dîtibûn**<br><sub>دیتبوون</sub><br><sub>/diːtɪbuːn/</sub> | **nedîtibûn**<br><sub>نەدیتبوون</sub><br><sub>/nɛdiːtɪbuːn/</sub> |
+| 2pl | we | hûn | **dîtine**<br><sub>دیتنە</sub><br><sub>/diːtɪnɛ/</sub> | **nedîtine**<br><sub>نەدیتنە</sub><br><sub>/nɛdiːtɪnɛ/</sub> | **dîtibûn**<br><sub>دیتبوون</sub><br><sub>/diːtɪbuːn/</sub> | **nedîtibûn**<br><sub>نەدیتبوون</sub><br><sub>/nɛdiːtɪbuːn/</sub> |
+| 3pl | wan | ew | **dîtine**<br><sub>دیتنە</sub><br><sub>/diːtɪnɛ/</sub> | **nedîtine**<br><sub>نەدیتنە</sub><br><sub>/nɛdiːtɪnɛ/</sub> | **dîtibûn**<br><sub>دیتبوون</sub><br><sub>/diːtɪbuːn/</sub> | **nedîtibûn**<br><sub>نەدیتبوون</sub><br><sub>/nɛdiːtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*dîtin* (دیتن) “to see, to find” — present stem **bîn**, past stem **dît**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bidîtibim**<br><sub>بدیتبم</sub><br><sub>/bɪdiːtɪbɯm/</sub> |
+| 2sg | tu | **bidîtibî**<br><sub>بدیتبی</sub><br><sub>/bɪdiːtɪbiː/</sub> |
+| 3sg | ew | **bidîtibe**<br><sub>بدیتبە</sub><br><sub>/bɪdiːtɪbɛ/</sub> |
+| 1pl | em | **bidîtibin**<br><sub>بدیتبن</sub><br><sub>/bɪdiːtɪbɯn/</sub> |
+| 2pl | hûn | **bidîtibin**<br><sub>بدیتبن</sub><br><sub>/bɪdiːtɪbɯn/</sub> |
+| 3pl | ew | **bidîtibin**<br><sub>بدیتبن</sub><br><sub>/bɪdiːtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*dîtin* (دیتن) “to see, to find” — present stem **bîn**, past stem **dît**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nedîtibim**<br><sub>نەدیتبم</sub><br><sub>/nɛdiːtɪbɯm/</sub> |
+| 2sg | tu | **nedîtibî**<br><sub>نەدیتبی</sub><br><sub>/nɛdiːtɪbiː/</sub> |
+| 3sg | ew | **nedîtibe**<br><sub>نەدیتبە</sub><br><sub>/nɛdiːtɪbɛ/</sub> |
+| 1pl | em | **nedîtibin**<br><sub>نەدیتبن</sub><br><sub>/nɛdiːtɪbɯn/</sub> |
+| 2pl | hûn | **nedîtibin**<br><sub>نەدیتبن</sub><br><sub>/nɛdiːtɪbɯn/</sub> |
+| 3pl | ew | **nedîtibin**<br><sub>نەدیتبن</sub><br><sub>/nɛdiːtɪbɯn/</sub> |
 
 ## Imperative
 

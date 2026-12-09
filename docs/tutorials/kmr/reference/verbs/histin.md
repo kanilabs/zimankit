@@ -70,16 +70,42 @@
 
 *hiştin* (هشتن) “to leave, to let” — present stem **hêl**, past stem **hişt**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **hiştime**<br><sub>هشتمە</sub><br><sub>/hɪʃtɪmɛ/</sub> | **hiştibûm**<br><sub>هشتبووم</sub><br><sub>/hɪʃtɪbuːm/</sub> |
-| 2sg | te | tu | **hiştiyî**<br><sub>هشتیی</sub><br><sub>/hɪʃtɪjiː/</sub> | **hiştibûyî**<br><sub>هشتبوویی</sub><br><sub>/hɪʃtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **hiştiye**<br><sub>هشتیە</sub><br><sub>/hɪʃtɪjɛ/</sub> | **hiştibû**<br><sub>هشتبوو</sub><br><sub>/hɪʃtɪbuː/</sub> |
-| 1pl | me | em | **hiştine**<br><sub>هشتنە</sub><br><sub>/hɪʃtɪnɛ/</sub> | **hiştibûn**<br><sub>هشتبوون</sub><br><sub>/hɪʃtɪbuːn/</sub> |
-| 2pl | we | hûn | **hiştine**<br><sub>هشتنە</sub><br><sub>/hɪʃtɪnɛ/</sub> | **hiştibûn**<br><sub>هشتبوون</sub><br><sub>/hɪʃtɪbuːn/</sub> |
-| 3pl | wan | ew | **hiştine**<br><sub>هشتنە</sub><br><sub>/hɪʃtɪnɛ/</sub> | **hiştibûn**<br><sub>هشتبوون</sub><br><sub>/hɪʃtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **hiştime**<br><sub>هشتمە</sub><br><sub>/hɪʃtɪmɛ/</sub> | **nehiştime**<br><sub>نەهشتمە</sub><br><sub>/nɛhɪʃtɪmɛ/</sub> | **hiştibûm**<br><sub>هشتبووم</sub><br><sub>/hɪʃtɪbuːm/</sub> | **nehiştibûm**<br><sub>نەهشتبووم</sub><br><sub>/nɛhɪʃtɪbuːm/</sub> |
+| 2sg | te | tu | **hiştiye**<br><sub>هشتیە</sub><br><sub>/hɪʃtɪjɛ/</sub> | **nehiştiye**<br><sub>نەهشتیە</sub><br><sub>/nɛhɪʃtɪjɛ/</sub> | **hiştibûyî**<br><sub>هشتبوویی</sub><br><sub>/hɪʃtɪbuːjiː/</sub> | **nehiştibûyî**<br><sub>نەهشتبوویی</sub><br><sub>/nɛhɪʃtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **hiştiye**<br><sub>هشتیە</sub><br><sub>/hɪʃtɪjɛ/</sub> | **nehiştiye**<br><sub>نەهشتیە</sub><br><sub>/nɛhɪʃtɪjɛ/</sub> | **hiştibû**<br><sub>هشتبوو</sub><br><sub>/hɪʃtɪbuː/</sub> | **nehiştibû**<br><sub>نەهشتبوو</sub><br><sub>/nɛhɪʃtɪbuː/</sub> |
+| 1pl | me | em | **hiştine**<br><sub>هشتنە</sub><br><sub>/hɪʃtɪnɛ/</sub> | **nehiştine**<br><sub>نەهشتنە</sub><br><sub>/nɛhɪʃtɪnɛ/</sub> | **hiştibûn**<br><sub>هشتبوون</sub><br><sub>/hɪʃtɪbuːn/</sub> | **nehiştibûn**<br><sub>نەهشتبوون</sub><br><sub>/nɛhɪʃtɪbuːn/</sub> |
+| 2pl | we | hûn | **hiştine**<br><sub>هشتنە</sub><br><sub>/hɪʃtɪnɛ/</sub> | **nehiştine**<br><sub>نەهشتنە</sub><br><sub>/nɛhɪʃtɪnɛ/</sub> | **hiştibûn**<br><sub>هشتبوون</sub><br><sub>/hɪʃtɪbuːn/</sub> | **nehiştibûn**<br><sub>نەهشتبوون</sub><br><sub>/nɛhɪʃtɪbuːn/</sub> |
+| 3pl | wan | ew | **hiştine**<br><sub>هشتنە</sub><br><sub>/hɪʃtɪnɛ/</sub> | **nehiştine**<br><sub>نەهشتنە</sub><br><sub>/nɛhɪʃtɪnɛ/</sub> | **hiştibûn**<br><sub>هشتبوون</sub><br><sub>/hɪʃtɪbuːn/</sub> | **nehiştibûn**<br><sub>نەهشتبوون</sub><br><sub>/nɛhɪʃtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*hiştin* (هشتن) “to leave, to let” — present stem **hêl**, past stem **hişt**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bihiştibim**<br><sub>بهشتبم</sub><br><sub>/bɪhɪʃtɪbɯm/</sub> |
+| 2sg | tu | **bihiştibî**<br><sub>بهشتبی</sub><br><sub>/bɪhɪʃtɪbiː/</sub> |
+| 3sg | ew | **bihiştibe**<br><sub>بهشتبە</sub><br><sub>/bɪhɪʃtɪbɛ/</sub> |
+| 1pl | em | **bihiştibin**<br><sub>بهشتبن</sub><br><sub>/bɪhɪʃtɪbɯn/</sub> |
+| 2pl | hûn | **bihiştibin**<br><sub>بهشتبن</sub><br><sub>/bɪhɪʃtɪbɯn/</sub> |
+| 3pl | ew | **bihiştibin**<br><sub>بهشتبن</sub><br><sub>/bɪhɪʃtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*hiştin* (هشتن) “to leave, to let” — present stem **hêl**, past stem **hişt**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nehiştibim**<br><sub>نەهشتبم</sub><br><sub>/nɛhɪʃtɪbɯm/</sub> |
+| 2sg | tu | **nehiştibî**<br><sub>نەهشتبی</sub><br><sub>/nɛhɪʃtɪbiː/</sub> |
+| 3sg | ew | **nehiştibe**<br><sub>نەهشتبە</sub><br><sub>/nɛhɪʃtɪbɛ/</sub> |
+| 1pl | em | **nehiştibin**<br><sub>نەهشتبن</sub><br><sub>/nɛhɪʃtɪbɯn/</sub> |
+| 2pl | hûn | **nehiştibin**<br><sub>نەهشتبن</sub><br><sub>/nɛhɪʃtɪbɯn/</sub> |
+| 3pl | ew | **nehiştibin**<br><sub>نەهشتبن</sub><br><sub>/nɛhɪʃtɪbɯn/</sub> |
 
 ## Imperative
 

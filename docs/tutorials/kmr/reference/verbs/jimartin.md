@@ -70,16 +70,42 @@
 
 *jimartin* (ژمارتن) “to count” — present stem **jimêr**, past stem **jimart**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **jimartime**<br><sub>ژمارتمە</sub><br><sub>/ʒɪmaːɾtɪmɛ/</sub> | **jimartibûm**<br><sub>ژمارتبووم</sub><br><sub>/ʒɪmaːɾtɪbuːm/</sub> |
-| 2sg | te | tu | **jimartiyî**<br><sub>ژمارتیی</sub><br><sub>/ʒɪmaːɾtɪjiː/</sub> | **jimartibûyî**<br><sub>ژمارتبوویی</sub><br><sub>/ʒɪmaːɾtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **jimartiye**<br><sub>ژمارتیە</sub><br><sub>/ʒɪmaːɾtɪjɛ/</sub> | **jimartibû**<br><sub>ژمارتبوو</sub><br><sub>/ʒɪmaːɾtɪbuː/</sub> |
-| 1pl | me | em | **jimartine**<br><sub>ژمارتنە</sub><br><sub>/ʒɪmaːɾtɪnɛ/</sub> | **jimartibûn**<br><sub>ژمارتبوون</sub><br><sub>/ʒɪmaːɾtɪbuːn/</sub> |
-| 2pl | we | hûn | **jimartine**<br><sub>ژمارتنە</sub><br><sub>/ʒɪmaːɾtɪnɛ/</sub> | **jimartibûn**<br><sub>ژمارتبوون</sub><br><sub>/ʒɪmaːɾtɪbuːn/</sub> |
-| 3pl | wan | ew | **jimartine**<br><sub>ژمارتنە</sub><br><sub>/ʒɪmaːɾtɪnɛ/</sub> | **jimartibûn**<br><sub>ژمارتبوون</sub><br><sub>/ʒɪmaːɾtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **jimartime**<br><sub>ژمارتمە</sub><br><sub>/ʒɪmaːɾtɪmɛ/</sub> | **nejimartime**<br><sub>نەژمارتمە</sub><br><sub>/nɛʒɪmaːɾtɪmɛ/</sub> | **jimartibûm**<br><sub>ژمارتبووم</sub><br><sub>/ʒɪmaːɾtɪbuːm/</sub> | **nejimartibûm**<br><sub>نەژمارتبووم</sub><br><sub>/nɛʒɪmaːɾtɪbuːm/</sub> |
+| 2sg | te | tu | **jimartiye**<br><sub>ژمارتیە</sub><br><sub>/ʒɪmaːɾtɪjɛ/</sub> | **nejimartiye**<br><sub>نەژمارتیە</sub><br><sub>/nɛʒɪmaːɾtɪjɛ/</sub> | **jimartibûyî**<br><sub>ژمارتبوویی</sub><br><sub>/ʒɪmaːɾtɪbuːjiː/</sub> | **nejimartibûyî**<br><sub>نەژمارتبوویی</sub><br><sub>/nɛʒɪmaːɾtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **jimartiye**<br><sub>ژمارتیە</sub><br><sub>/ʒɪmaːɾtɪjɛ/</sub> | **nejimartiye**<br><sub>نەژمارتیە</sub><br><sub>/nɛʒɪmaːɾtɪjɛ/</sub> | **jimartibû**<br><sub>ژمارتبوو</sub><br><sub>/ʒɪmaːɾtɪbuː/</sub> | **nejimartibû**<br><sub>نەژمارتبوو</sub><br><sub>/nɛʒɪmaːɾtɪbuː/</sub> |
+| 1pl | me | em | **jimartine**<br><sub>ژمارتنە</sub><br><sub>/ʒɪmaːɾtɪnɛ/</sub> | **nejimartine**<br><sub>نەژمارتنە</sub><br><sub>/nɛʒɪmaːɾtɪnɛ/</sub> | **jimartibûn**<br><sub>ژمارتبوون</sub><br><sub>/ʒɪmaːɾtɪbuːn/</sub> | **nejimartibûn**<br><sub>نەژمارتبوون</sub><br><sub>/nɛʒɪmaːɾtɪbuːn/</sub> |
+| 2pl | we | hûn | **jimartine**<br><sub>ژمارتنە</sub><br><sub>/ʒɪmaːɾtɪnɛ/</sub> | **nejimartine**<br><sub>نەژمارتنە</sub><br><sub>/nɛʒɪmaːɾtɪnɛ/</sub> | **jimartibûn**<br><sub>ژمارتبوون</sub><br><sub>/ʒɪmaːɾtɪbuːn/</sub> | **nejimartibûn**<br><sub>نەژمارتبوون</sub><br><sub>/nɛʒɪmaːɾtɪbuːn/</sub> |
+| 3pl | wan | ew | **jimartine**<br><sub>ژمارتنە</sub><br><sub>/ʒɪmaːɾtɪnɛ/</sub> | **nejimartine**<br><sub>نەژمارتنە</sub><br><sub>/nɛʒɪmaːɾtɪnɛ/</sub> | **jimartibûn**<br><sub>ژمارتبوون</sub><br><sub>/ʒɪmaːɾtɪbuːn/</sub> | **nejimartibûn**<br><sub>نەژمارتبوون</sub><br><sub>/nɛʒɪmaːɾtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*jimartin* (ژمارتن) “to count” — present stem **jimêr**, past stem **jimart**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bijimartibim**<br><sub>بژمارتبم</sub><br><sub>/bɪʒɪmaːɾtɪbɯm/</sub> |
+| 2sg | tu | **bijimartibî**<br><sub>بژمارتبی</sub><br><sub>/bɪʒɪmaːɾtɪbiː/</sub> |
+| 3sg | ew | **bijimartibe**<br><sub>بژمارتبە</sub><br><sub>/bɪʒɪmaːɾtɪbɛ/</sub> |
+| 1pl | em | **bijimartibin**<br><sub>بژمارتبن</sub><br><sub>/bɪʒɪmaːɾtɪbɯn/</sub> |
+| 2pl | hûn | **bijimartibin**<br><sub>بژمارتبن</sub><br><sub>/bɪʒɪmaːɾtɪbɯn/</sub> |
+| 3pl | ew | **bijimartibin**<br><sub>بژمارتبن</sub><br><sub>/bɪʒɪmaːɾtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*jimartin* (ژمارتن) “to count” — present stem **jimêr**, past stem **jimart**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nejimartibim**<br><sub>نەژمارتبم</sub><br><sub>/nɛʒɪmaːɾtɪbɯm/</sub> |
+| 2sg | tu | **nejimartibî**<br><sub>نەژمارتبی</sub><br><sub>/nɛʒɪmaːɾtɪbiː/</sub> |
+| 3sg | ew | **nejimartibe**<br><sub>نەژمارتبە</sub><br><sub>/nɛʒɪmaːɾtɪbɛ/</sub> |
+| 1pl | em | **nejimartibin**<br><sub>نەژمارتبن</sub><br><sub>/nɛʒɪmaːɾtɪbɯn/</sub> |
+| 2pl | hûn | **nejimartibin**<br><sub>نەژمارتبن</sub><br><sub>/nɛʒɪmaːɾtɪbɯn/</sub> |
+| 3pl | ew | **nejimartibin**<br><sub>نەژمارتبن</sub><br><sub>/nɛʒɪmaːɾtɪbɯn/</sub> |
 
 ## Imperative
 

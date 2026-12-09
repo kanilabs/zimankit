@@ -70,16 +70,42 @@
 
 *kuştin* (کوشتن) “to kill” — present stem **kuj**, past stem **kuşt**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **kuştime**<br><sub>کوشتمە</sub><br><sub>/kʊʃtɪmɛ/</sub> | **kuştibûm**<br><sub>کوشتبووم</sub><br><sub>/kʊʃtɪbuːm/</sub> |
-| 2sg | te | tu | **kuştiyî**<br><sub>کوشتیی</sub><br><sub>/kʊʃtɪjiː/</sub> | **kuştibûyî**<br><sub>کوشتبوویی</sub><br><sub>/kʊʃtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **kuştiye**<br><sub>کوشتیە</sub><br><sub>/kʊʃtɪjɛ/</sub> | **kuştibû**<br><sub>کوشتبوو</sub><br><sub>/kʊʃtɪbuː/</sub> |
-| 1pl | me | em | **kuştine**<br><sub>کوشتنە</sub><br><sub>/kʊʃtɪnɛ/</sub> | **kuştibûn**<br><sub>کوشتبوون</sub><br><sub>/kʊʃtɪbuːn/</sub> |
-| 2pl | we | hûn | **kuştine**<br><sub>کوشتنە</sub><br><sub>/kʊʃtɪnɛ/</sub> | **kuştibûn**<br><sub>کوشتبوون</sub><br><sub>/kʊʃtɪbuːn/</sub> |
-| 3pl | wan | ew | **kuştine**<br><sub>کوشتنە</sub><br><sub>/kʊʃtɪnɛ/</sub> | **kuştibûn**<br><sub>کوشتبوون</sub><br><sub>/kʊʃtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **kuştime**<br><sub>کوشتمە</sub><br><sub>/kʊʃtɪmɛ/</sub> | **nekuştime**<br><sub>نەکوشتمە</sub><br><sub>/nɛkʊʃtɪmɛ/</sub> | **kuştibûm**<br><sub>کوشتبووم</sub><br><sub>/kʊʃtɪbuːm/</sub> | **nekuştibûm**<br><sub>نەکوشتبووم</sub><br><sub>/nɛkʊʃtɪbuːm/</sub> |
+| 2sg | te | tu | **kuştiye**<br><sub>کوشتیە</sub><br><sub>/kʊʃtɪjɛ/</sub> | **nekuştiye**<br><sub>نەکوشتیە</sub><br><sub>/nɛkʊʃtɪjɛ/</sub> | **kuştibûyî**<br><sub>کوشتبوویی</sub><br><sub>/kʊʃtɪbuːjiː/</sub> | **nekuştibûyî**<br><sub>نەکوشتبوویی</sub><br><sub>/nɛkʊʃtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **kuştiye**<br><sub>کوشتیە</sub><br><sub>/kʊʃtɪjɛ/</sub> | **nekuştiye**<br><sub>نەکوشتیە</sub><br><sub>/nɛkʊʃtɪjɛ/</sub> | **kuştibû**<br><sub>کوشتبوو</sub><br><sub>/kʊʃtɪbuː/</sub> | **nekuştibû**<br><sub>نەکوشتبوو</sub><br><sub>/nɛkʊʃtɪbuː/</sub> |
+| 1pl | me | em | **kuştine**<br><sub>کوشتنە</sub><br><sub>/kʊʃtɪnɛ/</sub> | **nekuştine**<br><sub>نەکوشتنە</sub><br><sub>/nɛkʊʃtɪnɛ/</sub> | **kuştibûn**<br><sub>کوشتبوون</sub><br><sub>/kʊʃtɪbuːn/</sub> | **nekuştibûn**<br><sub>نەکوشتبوون</sub><br><sub>/nɛkʊʃtɪbuːn/</sub> |
+| 2pl | we | hûn | **kuştine**<br><sub>کوشتنە</sub><br><sub>/kʊʃtɪnɛ/</sub> | **nekuştine**<br><sub>نەکوشتنە</sub><br><sub>/nɛkʊʃtɪnɛ/</sub> | **kuştibûn**<br><sub>کوشتبوون</sub><br><sub>/kʊʃtɪbuːn/</sub> | **nekuştibûn**<br><sub>نەکوشتبوون</sub><br><sub>/nɛkʊʃtɪbuːn/</sub> |
+| 3pl | wan | ew | **kuştine**<br><sub>کوشتنە</sub><br><sub>/kʊʃtɪnɛ/</sub> | **nekuştine**<br><sub>نەکوشتنە</sub><br><sub>/nɛkʊʃtɪnɛ/</sub> | **kuştibûn**<br><sub>کوشتبوون</sub><br><sub>/kʊʃtɪbuːn/</sub> | **nekuştibûn**<br><sub>نەکوشتبوون</sub><br><sub>/nɛkʊʃtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*kuştin* (کوشتن) “to kill” — present stem **kuj**, past stem **kuşt**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bikuştibim**<br><sub>بکوشتبم</sub><br><sub>/bɪkʊʃtɪbɯm/</sub> |
+| 2sg | tu | **bikuştibî**<br><sub>بکوشتبی</sub><br><sub>/bɪkʊʃtɪbiː/</sub> |
+| 3sg | ew | **bikuştibe**<br><sub>بکوشتبە</sub><br><sub>/bɪkʊʃtɪbɛ/</sub> |
+| 1pl | em | **bikuştibin**<br><sub>بکوشتبن</sub><br><sub>/bɪkʊʃtɪbɯn/</sub> |
+| 2pl | hûn | **bikuştibin**<br><sub>بکوشتبن</sub><br><sub>/bɪkʊʃtɪbɯn/</sub> |
+| 3pl | ew | **bikuştibin**<br><sub>بکوشتبن</sub><br><sub>/bɪkʊʃtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*kuştin* (کوشتن) “to kill” — present stem **kuj**, past stem **kuşt**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nekuştibim**<br><sub>نەکوشتبم</sub><br><sub>/nɛkʊʃtɪbɯm/</sub> |
+| 2sg | tu | **nekuştibî**<br><sub>نەکوشتبی</sub><br><sub>/nɛkʊʃtɪbiː/</sub> |
+| 3sg | ew | **nekuştibe**<br><sub>نەکوشتبە</sub><br><sub>/nɛkʊʃtɪbɛ/</sub> |
+| 1pl | em | **nekuştibin**<br><sub>نەکوشتبن</sub><br><sub>/nɛkʊʃtɪbɯn/</sub> |
+| 2pl | hûn | **nekuştibin**<br><sub>نەکوشتبن</sub><br><sub>/nɛkʊʃtɪbɯn/</sub> |
+| 3pl | ew | **nekuştibin**<br><sub>نەکوشتبن</sub><br><sub>/nɛkʊʃtɪbɯn/</sub> |
 
 ## Imperative
 

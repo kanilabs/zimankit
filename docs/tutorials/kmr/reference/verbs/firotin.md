@@ -70,16 +70,42 @@
 
 *firotin* (فرۆتن) “to sell” — present stem **firoş**, past stem **firot**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **firotime**<br><sub>فرۆتمە</sub><br><sub>/fɪɾoːtɪmɛ/</sub> | **firotibûm**<br><sub>فرۆتبووم</sub><br><sub>/fɪɾoːtɪbuːm/</sub> |
-| 2sg | te | tu | **firotiyî**<br><sub>فرۆتیی</sub><br><sub>/fɪɾoːtɪjiː/</sub> | **firotibûyî**<br><sub>فرۆتبوویی</sub><br><sub>/fɪɾoːtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **firotiye**<br><sub>فرۆتیە</sub><br><sub>/fɪɾoːtɪjɛ/</sub> | **firotibû**<br><sub>فرۆتبوو</sub><br><sub>/fɪɾoːtɪbuː/</sub> |
-| 1pl | me | em | **firotine**<br><sub>فرۆتنە</sub><br><sub>/fɪɾoːtɪnɛ/</sub> | **firotibûn**<br><sub>فرۆتبوون</sub><br><sub>/fɪɾoːtɪbuːn/</sub> |
-| 2pl | we | hûn | **firotine**<br><sub>فرۆتنە</sub><br><sub>/fɪɾoːtɪnɛ/</sub> | **firotibûn**<br><sub>فرۆتبوون</sub><br><sub>/fɪɾoːtɪbuːn/</sub> |
-| 3pl | wan | ew | **firotine**<br><sub>فرۆتنە</sub><br><sub>/fɪɾoːtɪnɛ/</sub> | **firotibûn**<br><sub>فرۆتبوون</sub><br><sub>/fɪɾoːtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **firotime**<br><sub>فرۆتمە</sub><br><sub>/fɪɾoːtɪmɛ/</sub> | **nefirotime**<br><sub>نەفرۆتمە</sub><br><sub>/nɛfɪɾoːtɪmɛ/</sub> | **firotibûm**<br><sub>فرۆتبووم</sub><br><sub>/fɪɾoːtɪbuːm/</sub> | **nefirotibûm**<br><sub>نەفرۆتبووم</sub><br><sub>/nɛfɪɾoːtɪbuːm/</sub> |
+| 2sg | te | tu | **firotiye**<br><sub>فرۆتیە</sub><br><sub>/fɪɾoːtɪjɛ/</sub> | **nefirotiye**<br><sub>نەفرۆتیە</sub><br><sub>/nɛfɪɾoːtɪjɛ/</sub> | **firotibûyî**<br><sub>فرۆتبوویی</sub><br><sub>/fɪɾoːtɪbuːjiː/</sub> | **nefirotibûyî**<br><sub>نەفرۆتبوویی</sub><br><sub>/nɛfɪɾoːtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **firotiye**<br><sub>فرۆتیە</sub><br><sub>/fɪɾoːtɪjɛ/</sub> | **nefirotiye**<br><sub>نەفرۆتیە</sub><br><sub>/nɛfɪɾoːtɪjɛ/</sub> | **firotibû**<br><sub>فرۆتبوو</sub><br><sub>/fɪɾoːtɪbuː/</sub> | **nefirotibû**<br><sub>نەفرۆتبوو</sub><br><sub>/nɛfɪɾoːtɪbuː/</sub> |
+| 1pl | me | em | **firotine**<br><sub>فرۆتنە</sub><br><sub>/fɪɾoːtɪnɛ/</sub> | **nefirotine**<br><sub>نەفرۆتنە</sub><br><sub>/nɛfɪɾoːtɪnɛ/</sub> | **firotibûn**<br><sub>فرۆتبوون</sub><br><sub>/fɪɾoːtɪbuːn/</sub> | **nefirotibûn**<br><sub>نەفرۆتبوون</sub><br><sub>/nɛfɪɾoːtɪbuːn/</sub> |
+| 2pl | we | hûn | **firotine**<br><sub>فرۆتنە</sub><br><sub>/fɪɾoːtɪnɛ/</sub> | **nefirotine**<br><sub>نەفرۆتنە</sub><br><sub>/nɛfɪɾoːtɪnɛ/</sub> | **firotibûn**<br><sub>فرۆتبوون</sub><br><sub>/fɪɾoːtɪbuːn/</sub> | **nefirotibûn**<br><sub>نەفرۆتبوون</sub><br><sub>/nɛfɪɾoːtɪbuːn/</sub> |
+| 3pl | wan | ew | **firotine**<br><sub>فرۆتنە</sub><br><sub>/fɪɾoːtɪnɛ/</sub> | **nefirotine**<br><sub>نەفرۆتنە</sub><br><sub>/nɛfɪɾoːtɪnɛ/</sub> | **firotibûn**<br><sub>فرۆتبوون</sub><br><sub>/fɪɾoːtɪbuːn/</sub> | **nefirotibûn**<br><sub>نەفرۆتبوون</sub><br><sub>/nɛfɪɾoːtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*firotin* (فرۆتن) “to sell” — present stem **firoş**, past stem **firot**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bifirotibim**<br><sub>بفرۆتبم</sub><br><sub>/bɪfɪɾoːtɪbɯm/</sub> |
+| 2sg | tu | **bifirotibî**<br><sub>بفرۆتبی</sub><br><sub>/bɪfɪɾoːtɪbiː/</sub> |
+| 3sg | ew | **bifirotibe**<br><sub>بفرۆتبە</sub><br><sub>/bɪfɪɾoːtɪbɛ/</sub> |
+| 1pl | em | **bifirotibin**<br><sub>بفرۆتبن</sub><br><sub>/bɪfɪɾoːtɪbɯn/</sub> |
+| 2pl | hûn | **bifirotibin**<br><sub>بفرۆتبن</sub><br><sub>/bɪfɪɾoːtɪbɯn/</sub> |
+| 3pl | ew | **bifirotibin**<br><sub>بفرۆتبن</sub><br><sub>/bɪfɪɾoːtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*firotin* (فرۆتن) “to sell” — present stem **firoş**, past stem **firot**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nefirotibim**<br><sub>نەفرۆتبم</sub><br><sub>/nɛfɪɾoːtɪbɯm/</sub> |
+| 2sg | tu | **nefirotibî**<br><sub>نەفرۆتبی</sub><br><sub>/nɛfɪɾoːtɪbiː/</sub> |
+| 3sg | ew | **nefirotibe**<br><sub>نەفرۆتبە</sub><br><sub>/nɛfɪɾoːtɪbɛ/</sub> |
+| 1pl | em | **nefirotibin**<br><sub>نەفرۆتبن</sub><br><sub>/nɛfɪɾoːtɪbɯn/</sub> |
+| 2pl | hûn | **nefirotibin**<br><sub>نەفرۆتبن</sub><br><sub>/nɛfɪɾoːtɪbɯn/</sub> |
+| 3pl | ew | **nefirotibin**<br><sub>نەفرۆتبن</sub><br><sub>/nɛfɪɾoːtɪbɯn/</sub> |
 
 ## Imperative
 

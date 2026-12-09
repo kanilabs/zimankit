@@ -66,14 +66,40 @@
 
 *giriyan* (گریان) “to cry” — present stem **gir**, past stem **giriya**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **giriyame**<br><sub>گریامە</sub><br><sub>/ɡɪɾɪjaːmɛ/</sub> | **giriyabûm**<br><sub>گریابووم</sub><br><sub>/ɡɪɾɪjaːbuːm/</sub> |
-| 2sg | tu | **giriyayî**<br><sub>گریایی</sub><br><sub>/ɡɪɾɪjaːjiː/</sub> | **giriyabûyî**<br><sub>گریابوویی</sub><br><sub>/ɡɪɾɪjaːbuːjiː/</sub> |
-| 3sg | ew | **giriyaye**<br><sub>گریایە</sub><br><sub>/ɡɪɾɪjaːjɛ/</sub> | **giriyabû**<br><sub>گریابوو</sub><br><sub>/ɡɪɾɪjaːbuː/</sub> |
-| 1pl | em | **giriyane**<br><sub>گریانە</sub><br><sub>/ɡɪɾɪjaːnɛ/</sub> | **giriyabûn**<br><sub>گریابوون</sub><br><sub>/ɡɪɾɪjaːbuːn/</sub> |
-| 2pl | hûn | **giriyane**<br><sub>گریانە</sub><br><sub>/ɡɪɾɪjaːnɛ/</sub> | **giriyabûn**<br><sub>گریابوون</sub><br><sub>/ɡɪɾɪjaːbuːn/</sub> |
-| 3pl | ew | **giriyane**<br><sub>گریانە</sub><br><sub>/ɡɪɾɪjaːnɛ/</sub> | **giriyabûn**<br><sub>گریابوون</sub><br><sub>/ɡɪɾɪjaːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **giriyame**<br><sub>گریامە</sub><br><sub>/ɡɪɾɪjaːmɛ/</sub> | **negiriyame**<br><sub>نەگریامە</sub><br><sub>/nɛɡɪɾɪjaːmɛ/</sub> | **giriyabûm**<br><sub>گریابووم</sub><br><sub>/ɡɪɾɪjaːbuːm/</sub> | **negiriyabûm**<br><sub>نەگریابووم</sub><br><sub>/nɛɡɪɾɪjaːbuːm/</sub> |
+| 2sg | tu | **giriyaye**<br><sub>گریایە</sub><br><sub>/ɡɪɾɪjaːjɛ/</sub> | **negiriyaye**<br><sub>نەگریایە</sub><br><sub>/nɛɡɪɾɪjaːjɛ/</sub> | **giriyabûyî**<br><sub>گریابوویی</sub><br><sub>/ɡɪɾɪjaːbuːjiː/</sub> | **negiriyabûyî**<br><sub>نەگریابوویی</sub><br><sub>/nɛɡɪɾɪjaːbuːjiː/</sub> |
+| 3sg | ew | **giriyaye**<br><sub>گریایە</sub><br><sub>/ɡɪɾɪjaːjɛ/</sub> | **negiriyaye**<br><sub>نەگریایە</sub><br><sub>/nɛɡɪɾɪjaːjɛ/</sub> | **giriyabû**<br><sub>گریابوو</sub><br><sub>/ɡɪɾɪjaːbuː/</sub> | **negiriyabû**<br><sub>نەگریابوو</sub><br><sub>/nɛɡɪɾɪjaːbuː/</sub> |
+| 1pl | em | **giriyane**<br><sub>گریانە</sub><br><sub>/ɡɪɾɪjaːnɛ/</sub> | **negiriyane**<br><sub>نەگریانە</sub><br><sub>/nɛɡɪɾɪjaːnɛ/</sub> | **giriyabûn**<br><sub>گریابوون</sub><br><sub>/ɡɪɾɪjaːbuːn/</sub> | **negiriyabûn**<br><sub>نەگریابوون</sub><br><sub>/nɛɡɪɾɪjaːbuːn/</sub> |
+| 2pl | hûn | **giriyane**<br><sub>گریانە</sub><br><sub>/ɡɪɾɪjaːnɛ/</sub> | **negiriyane**<br><sub>نەگریانە</sub><br><sub>/nɛɡɪɾɪjaːnɛ/</sub> | **giriyabûn**<br><sub>گریابوون</sub><br><sub>/ɡɪɾɪjaːbuːn/</sub> | **negiriyabûn**<br><sub>نەگریابوون</sub><br><sub>/nɛɡɪɾɪjaːbuːn/</sub> |
+| 3pl | ew | **giriyane**<br><sub>گریانە</sub><br><sub>/ɡɪɾɪjaːnɛ/</sub> | **negiriyane**<br><sub>نەگریانە</sub><br><sub>/nɛɡɪɾɪjaːnɛ/</sub> | **giriyabûn**<br><sub>گریابوون</sub><br><sub>/ɡɪɾɪjaːbuːn/</sub> | **negiriyabûn**<br><sub>نەگریابوون</sub><br><sub>/nɛɡɪɾɪjaːbuːn/</sub> |
+
+## Past subjunctive
+
+*giriyan* (گریان) “to cry” — present stem **gir**, past stem **giriya**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bigiriyabim**<br><sub>بگریابم</sub><br><sub>/bɪɡɪɾɪjaːbɯm/</sub> |
+| 2sg | tu | **bigiriyabî**<br><sub>بگریابی</sub><br><sub>/bɪɡɪɾɪjaːbiː/</sub> |
+| 3sg | ew | **bigiriyabe**<br><sub>بگریابە</sub><br><sub>/bɪɡɪɾɪjaːbɛ/</sub> |
+| 1pl | em | **bigiriyabin**<br><sub>بگریابن</sub><br><sub>/bɪɡɪɾɪjaːbɯn/</sub> |
+| 2pl | hûn | **bigiriyabin**<br><sub>بگریابن</sub><br><sub>/bɪɡɪɾɪjaːbɯn/</sub> |
+| 3pl | ew | **bigiriyabin**<br><sub>بگریابن</sub><br><sub>/bɪɡɪɾɪjaːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*giriyan* (گریان) “to cry” — present stem **gir**, past stem **giriya**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **negiriyabim**<br><sub>نەگریابم</sub><br><sub>/nɛɡɪɾɪjaːbɯm/</sub> |
+| 2sg | tu | **negiriyabî**<br><sub>نەگریابی</sub><br><sub>/nɛɡɪɾɪjaːbiː/</sub> |
+| 3sg | ew | **negiriyabe**<br><sub>نەگریابە</sub><br><sub>/nɛɡɪɾɪjaːbɛ/</sub> |
+| 1pl | em | **negiriyabin**<br><sub>نەگریابن</sub><br><sub>/nɛɡɪɾɪjaːbɯn/</sub> |
+| 2pl | hûn | **negiriyabin**<br><sub>نەگریابن</sub><br><sub>/nɛɡɪɾɪjaːbɯn/</sub> |
+| 3pl | ew | **negiriyabin**<br><sub>نەگریابن</sub><br><sub>/nɛɡɪɾɪjaːbɯn/</sub> |
 
 ## Imperative
 

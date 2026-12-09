@@ -53,7 +53,7 @@ Birayê min ji min biçûktir e. | My brother is younger than me.
 | **hevaltî** | heval+tî | STEM+ABST | heval | gender=m |
 | **rojnamevan** | rojname+van | STEM+AGENT | rojname | gender=f |
 | **birîndar** | birîn+dar | STEM+POSSR | birîn | — |
-| **zanîngeh** | zanîngeh | STEM | zanîngeh | — |
+| **zanîngeh** | zanîn+geh | STEM+PLACE | zanîn | — |
 <!-- /gen -->
 
 As in Sorani, derivational suffixes are less reliable than inflections: *-î* can be a derivation, the masculine oblique or the copula *î*. The analyzer gives a derived reading high confidence only when the stem is a known word.

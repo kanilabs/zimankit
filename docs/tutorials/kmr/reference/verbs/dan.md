@@ -70,16 +70,42 @@
 
 *dan* (دان) “to give” — present stem **d**, past stem **da**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **dame**<br><sub>دامە</sub><br><sub>/daːmɛ/</sub> | **dabûm**<br><sub>دابووم</sub><br><sub>/daːbuːm/</sub> |
-| 2sg | te | tu | **dayî**<br><sub>دایی</sub><br><sub>/daːjiː/</sub> | **dabûyî**<br><sub>دابوویی</sub><br><sub>/daːbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **daye**<br><sub>دایە</sub><br><sub>/daːjɛ/</sub> | **dabû**<br><sub>دابوو</sub><br><sub>/daːbuː/</sub> |
-| 1pl | me | em | **dane**<br><sub>دانە</sub><br><sub>/daːnɛ/</sub> | **dabûn**<br><sub>دابوون</sub><br><sub>/daːbuːn/</sub> |
-| 2pl | we | hûn | **dane**<br><sub>دانە</sub><br><sub>/daːnɛ/</sub> | **dabûn**<br><sub>دابوون</sub><br><sub>/daːbuːn/</sub> |
-| 3pl | wan | ew | **dane**<br><sub>دانە</sub><br><sub>/daːnɛ/</sub> | **dabûn**<br><sub>دابوون</sub><br><sub>/daːbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **dame**<br><sub>دامە</sub><br><sub>/daːmɛ/</sub> | **nedame**<br><sub>نەدامە</sub><br><sub>/nɛdaːmɛ/</sub> | **dabûm**<br><sub>دابووم</sub><br><sub>/daːbuːm/</sub> | **nedabûm**<br><sub>نەدابووم</sub><br><sub>/nɛdaːbuːm/</sub> |
+| 2sg | te | tu | **daye**<br><sub>دایە</sub><br><sub>/daːjɛ/</sub> | **nedaye**<br><sub>نەدایە</sub><br><sub>/nɛdaːjɛ/</sub> | **dabûyî**<br><sub>دابوویی</sub><br><sub>/daːbuːjiː/</sub> | **nedabûyî**<br><sub>نەدابوویی</sub><br><sub>/nɛdaːbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **daye**<br><sub>دایە</sub><br><sub>/daːjɛ/</sub> | **nedaye**<br><sub>نەدایە</sub><br><sub>/nɛdaːjɛ/</sub> | **dabû**<br><sub>دابوو</sub><br><sub>/daːbuː/</sub> | **nedabû**<br><sub>نەدابوو</sub><br><sub>/nɛdaːbuː/</sub> |
+| 1pl | me | em | **dane**<br><sub>دانە</sub><br><sub>/daːnɛ/</sub> | **nedane**<br><sub>نەدانە</sub><br><sub>/nɛdaːnɛ/</sub> | **dabûn**<br><sub>دابوون</sub><br><sub>/daːbuːn/</sub> | **nedabûn**<br><sub>نەدابوون</sub><br><sub>/nɛdaːbuːn/</sub> |
+| 2pl | we | hûn | **dane**<br><sub>دانە</sub><br><sub>/daːnɛ/</sub> | **nedane**<br><sub>نەدانە</sub><br><sub>/nɛdaːnɛ/</sub> | **dabûn**<br><sub>دابوون</sub><br><sub>/daːbuːn/</sub> | **nedabûn**<br><sub>نەدابوون</sub><br><sub>/nɛdaːbuːn/</sub> |
+| 3pl | wan | ew | **dane**<br><sub>دانە</sub><br><sub>/daːnɛ/</sub> | **nedane**<br><sub>نەدانە</sub><br><sub>/nɛdaːnɛ/</sub> | **dabûn**<br><sub>دابوون</sub><br><sub>/daːbuːn/</sub> | **nedabûn**<br><sub>نەدابوون</sub><br><sub>/nɛdaːbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*dan* (دان) “to give” — present stem **d**, past stem **da**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bidabim**<br><sub>بدابم</sub><br><sub>/bɪdaːbɯm/</sub> |
+| 2sg | tu | **bidabî**<br><sub>بدابی</sub><br><sub>/bɪdaːbiː/</sub> |
+| 3sg | ew | **bidabe**<br><sub>بدابە</sub><br><sub>/bɪdaːbɛ/</sub> |
+| 1pl | em | **bidabin**<br><sub>بدابن</sub><br><sub>/bɪdaːbɯn/</sub> |
+| 2pl | hûn | **bidabin**<br><sub>بدابن</sub><br><sub>/bɪdaːbɯn/</sub> |
+| 3pl | ew | **bidabin**<br><sub>بدابن</sub><br><sub>/bɪdaːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*dan* (دان) “to give” — present stem **d**, past stem **da**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nedabim**<br><sub>نەدابم</sub><br><sub>/nɛdaːbɯm/</sub> |
+| 2sg | tu | **nedabî**<br><sub>نەدابی</sub><br><sub>/nɛdaːbiː/</sub> |
+| 3sg | ew | **nedabe**<br><sub>نەدابە</sub><br><sub>/nɛdaːbɛ/</sub> |
+| 1pl | em | **nedabin**<br><sub>نەدابن</sub><br><sub>/nɛdaːbɯn/</sub> |
+| 2pl | hûn | **nedabin**<br><sub>نەدابن</sub><br><sub>/nɛdaːbɯn/</sub> |
+| 3pl | ew | **nedabin**<br><sub>نەدابن</sub><br><sub>/nɛdaːbɯn/</sub> |
 
 ## Imperative
 

@@ -66,14 +66,40 @@
 
 *lîstin* (لیستن) “to play” — present stem **lîz**, past stem **lîst**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **lîstime**<br><sub>لیستمە</sub><br><sub>/liːstɪmɛ/</sub> | **lîstibûm**<br><sub>لیستبووم</sub><br><sub>/liːstɪbuːm/</sub> |
-| 2sg | tu | **lîstiyî**<br><sub>لیستیی</sub><br><sub>/liːstɪjiː/</sub> | **lîstibûyî**<br><sub>لیستبوویی</sub><br><sub>/liːstɪbuːjiː/</sub> |
-| 3sg | ew | **lîstiye**<br><sub>لیستیە</sub><br><sub>/liːstɪjɛ/</sub> | **lîstibû**<br><sub>لیستبوو</sub><br><sub>/liːstɪbuː/</sub> |
-| 1pl | em | **lîstine**<br><sub>لیستنە</sub><br><sub>/liːstɪnɛ/</sub> | **lîstibûn**<br><sub>لیستبوون</sub><br><sub>/liːstɪbuːn/</sub> |
-| 2pl | hûn | **lîstine**<br><sub>لیستنە</sub><br><sub>/liːstɪnɛ/</sub> | **lîstibûn**<br><sub>لیستبوون</sub><br><sub>/liːstɪbuːn/</sub> |
-| 3pl | ew | **lîstine**<br><sub>لیستنە</sub><br><sub>/liːstɪnɛ/</sub> | **lîstibûn**<br><sub>لیستبوون</sub><br><sub>/liːstɪbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **lîstime**<br><sub>لیستمە</sub><br><sub>/liːstɪmɛ/</sub> | **nelîstime**<br><sub>نەلیستمە</sub><br><sub>/nɛliːstɪmɛ/</sub> | **lîstibûm**<br><sub>لیستبووم</sub><br><sub>/liːstɪbuːm/</sub> | **nelîstibûm**<br><sub>نەلیستبووم</sub><br><sub>/nɛliːstɪbuːm/</sub> |
+| 2sg | tu | **lîstiye**<br><sub>لیستیە</sub><br><sub>/liːstɪjɛ/</sub> | **nelîstiye**<br><sub>نەلیستیە</sub><br><sub>/nɛliːstɪjɛ/</sub> | **lîstibûyî**<br><sub>لیستبوویی</sub><br><sub>/liːstɪbuːjiː/</sub> | **nelîstibûyî**<br><sub>نەلیستبوویی</sub><br><sub>/nɛliːstɪbuːjiː/</sub> |
+| 3sg | ew | **lîstiye**<br><sub>لیستیە</sub><br><sub>/liːstɪjɛ/</sub> | **nelîstiye**<br><sub>نەلیستیە</sub><br><sub>/nɛliːstɪjɛ/</sub> | **lîstibû**<br><sub>لیستبوو</sub><br><sub>/liːstɪbuː/</sub> | **nelîstibû**<br><sub>نەلیستبوو</sub><br><sub>/nɛliːstɪbuː/</sub> |
+| 1pl | em | **lîstine**<br><sub>لیستنە</sub><br><sub>/liːstɪnɛ/</sub> | **nelîstine**<br><sub>نەلیستنە</sub><br><sub>/nɛliːstɪnɛ/</sub> | **lîstibûn**<br><sub>لیستبوون</sub><br><sub>/liːstɪbuːn/</sub> | **nelîstibûn**<br><sub>نەلیستبوون</sub><br><sub>/nɛliːstɪbuːn/</sub> |
+| 2pl | hûn | **lîstine**<br><sub>لیستنە</sub><br><sub>/liːstɪnɛ/</sub> | **nelîstine**<br><sub>نەلیستنە</sub><br><sub>/nɛliːstɪnɛ/</sub> | **lîstibûn**<br><sub>لیستبوون</sub><br><sub>/liːstɪbuːn/</sub> | **nelîstibûn**<br><sub>نەلیستبوون</sub><br><sub>/nɛliːstɪbuːn/</sub> |
+| 3pl | ew | **lîstine**<br><sub>لیستنە</sub><br><sub>/liːstɪnɛ/</sub> | **nelîstine**<br><sub>نەلیستنە</sub><br><sub>/nɛliːstɪnɛ/</sub> | **lîstibûn**<br><sub>لیستبوون</sub><br><sub>/liːstɪbuːn/</sub> | **nelîstibûn**<br><sub>نەلیستبوون</sub><br><sub>/nɛliːstɪbuːn/</sub> |
+
+## Past subjunctive
+
+*lîstin* (لیستن) “to play” — present stem **lîz**, past stem **lîst**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bilîstibim**<br><sub>بلیستبم</sub><br><sub>/bɪliːstɪbɯm/</sub> |
+| 2sg | tu | **bilîstibî**<br><sub>بلیستبی</sub><br><sub>/bɪliːstɪbiː/</sub> |
+| 3sg | ew | **bilîstibe**<br><sub>بلیستبە</sub><br><sub>/bɪliːstɪbɛ/</sub> |
+| 1pl | em | **bilîstibin**<br><sub>بلیستبن</sub><br><sub>/bɪliːstɪbɯn/</sub> |
+| 2pl | hûn | **bilîstibin**<br><sub>بلیستبن</sub><br><sub>/bɪliːstɪbɯn/</sub> |
+| 3pl | ew | **bilîstibin**<br><sub>بلیستبن</sub><br><sub>/bɪliːstɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*lîstin* (لیستن) “to play” — present stem **lîz**, past stem **lîst**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nelîstibim**<br><sub>نەلیستبم</sub><br><sub>/nɛliːstɪbɯm/</sub> |
+| 2sg | tu | **nelîstibî**<br><sub>نەلیستبی</sub><br><sub>/nɛliːstɪbiː/</sub> |
+| 3sg | ew | **nelîstibe**<br><sub>نەلیستبە</sub><br><sub>/nɛliːstɪbɛ/</sub> |
+| 1pl | em | **nelîstibin**<br><sub>نەلیستبن</sub><br><sub>/nɛliːstɪbɯn/</sub> |
+| 2pl | hûn | **nelîstibin**<br><sub>نەلیستبن</sub><br><sub>/nɛliːstɪbɯn/</sub> |
+| 3pl | ew | **nelîstibin**<br><sub>نەلیستبن</sub><br><sub>/nɛliːstɪbɯn/</sub> |
 
 ## Imperative
 

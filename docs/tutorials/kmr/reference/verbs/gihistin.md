@@ -66,14 +66,40 @@
 
 *gihîştin* (گهیشتن) “to arrive, to reach” — present stem **gihîj**, past stem **gihîşt**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **gihîştime**<br><sub>گهیشتمە</sub><br><sub>/ɡɪhiːʃtɪmɛ/</sub> | **gihîştibûm**<br><sub>گهیشتبووم</sub><br><sub>/ɡɪhiːʃtɪbuːm/</sub> |
-| 2sg | tu | **gihîştiyî**<br><sub>گهیشتیی</sub><br><sub>/ɡɪhiːʃtɪjiː/</sub> | **gihîştibûyî**<br><sub>گهیشتبوویی</sub><br><sub>/ɡɪhiːʃtɪbuːjiː/</sub> |
-| 3sg | ew | **gihîştiye**<br><sub>گهیشتیە</sub><br><sub>/ɡɪhiːʃtɪjɛ/</sub> | **gihîştibû**<br><sub>گهیشتبوو</sub><br><sub>/ɡɪhiːʃtɪbuː/</sub> |
-| 1pl | em | **gihîştine**<br><sub>گهیشتنە</sub><br><sub>/ɡɪhiːʃtɪnɛ/</sub> | **gihîştibûn**<br><sub>گهیشتبوون</sub><br><sub>/ɡɪhiːʃtɪbuːn/</sub> |
-| 2pl | hûn | **gihîştine**<br><sub>گهیشتنە</sub><br><sub>/ɡɪhiːʃtɪnɛ/</sub> | **gihîştibûn**<br><sub>گهیشتبوون</sub><br><sub>/ɡɪhiːʃtɪbuːn/</sub> |
-| 3pl | ew | **gihîştine**<br><sub>گهیشتنە</sub><br><sub>/ɡɪhiːʃtɪnɛ/</sub> | **gihîştibûn**<br><sub>گهیشتبوون</sub><br><sub>/ɡɪhiːʃtɪbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **gihîştime**<br><sub>گهیشتمە</sub><br><sub>/ɡɪhiːʃtɪmɛ/</sub> | **negihîştime**<br><sub>نەگهیشتمە</sub><br><sub>/nɛɡɪhiːʃtɪmɛ/</sub> | **gihîştibûm**<br><sub>گهیشتبووم</sub><br><sub>/ɡɪhiːʃtɪbuːm/</sub> | **negihîştibûm**<br><sub>نەگهیشتبووم</sub><br><sub>/nɛɡɪhiːʃtɪbuːm/</sub> |
+| 2sg | tu | **gihîştiye**<br><sub>گهیشتیە</sub><br><sub>/ɡɪhiːʃtɪjɛ/</sub> | **negihîştiye**<br><sub>نەگهیشتیە</sub><br><sub>/nɛɡɪhiːʃtɪjɛ/</sub> | **gihîştibûyî**<br><sub>گهیشتبوویی</sub><br><sub>/ɡɪhiːʃtɪbuːjiː/</sub> | **negihîştibûyî**<br><sub>نەگهیشتبوویی</sub><br><sub>/nɛɡɪhiːʃtɪbuːjiː/</sub> |
+| 3sg | ew | **gihîştiye**<br><sub>گهیشتیە</sub><br><sub>/ɡɪhiːʃtɪjɛ/</sub> | **negihîştiye**<br><sub>نەگهیشتیە</sub><br><sub>/nɛɡɪhiːʃtɪjɛ/</sub> | **gihîştibû**<br><sub>گهیشتبوو</sub><br><sub>/ɡɪhiːʃtɪbuː/</sub> | **negihîştibû**<br><sub>نەگهیشتبوو</sub><br><sub>/nɛɡɪhiːʃtɪbuː/</sub> |
+| 1pl | em | **gihîştine**<br><sub>گهیشتنە</sub><br><sub>/ɡɪhiːʃtɪnɛ/</sub> | **negihîştine**<br><sub>نەگهیشتنە</sub><br><sub>/nɛɡɪhiːʃtɪnɛ/</sub> | **gihîştibûn**<br><sub>گهیشتبوون</sub><br><sub>/ɡɪhiːʃtɪbuːn/</sub> | **negihîştibûn**<br><sub>نەگهیشتبوون</sub><br><sub>/nɛɡɪhiːʃtɪbuːn/</sub> |
+| 2pl | hûn | **gihîştine**<br><sub>گهیشتنە</sub><br><sub>/ɡɪhiːʃtɪnɛ/</sub> | **negihîştine**<br><sub>نەگهیشتنە</sub><br><sub>/nɛɡɪhiːʃtɪnɛ/</sub> | **gihîştibûn**<br><sub>گهیشتبوون</sub><br><sub>/ɡɪhiːʃtɪbuːn/</sub> | **negihîştibûn**<br><sub>نەگهیشتبوون</sub><br><sub>/nɛɡɪhiːʃtɪbuːn/</sub> |
+| 3pl | ew | **gihîştine**<br><sub>گهیشتنە</sub><br><sub>/ɡɪhiːʃtɪnɛ/</sub> | **negihîştine**<br><sub>نەگهیشتنە</sub><br><sub>/nɛɡɪhiːʃtɪnɛ/</sub> | **gihîştibûn**<br><sub>گهیشتبوون</sub><br><sub>/ɡɪhiːʃtɪbuːn/</sub> | **negihîştibûn**<br><sub>نەگهیشتبوون</sub><br><sub>/nɛɡɪhiːʃtɪbuːn/</sub> |
+
+## Past subjunctive
+
+*gihîştin* (گهیشتن) “to arrive, to reach” — present stem **gihîj**, past stem **gihîşt**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bigihîştibim**<br><sub>بگهیشتبم</sub><br><sub>/bɪɡɪhiːʃtɪbɯm/</sub> |
+| 2sg | tu | **bigihîştibî**<br><sub>بگهیشتبی</sub><br><sub>/bɪɡɪhiːʃtɪbiː/</sub> |
+| 3sg | ew | **bigihîştibe**<br><sub>بگهیشتبە</sub><br><sub>/bɪɡɪhiːʃtɪbɛ/</sub> |
+| 1pl | em | **bigihîştibin**<br><sub>بگهیشتبن</sub><br><sub>/bɪɡɪhiːʃtɪbɯn/</sub> |
+| 2pl | hûn | **bigihîştibin**<br><sub>بگهیشتبن</sub><br><sub>/bɪɡɪhiːʃtɪbɯn/</sub> |
+| 3pl | ew | **bigihîştibin**<br><sub>بگهیشتبن</sub><br><sub>/bɪɡɪhiːʃtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*gihîştin* (گهیشتن) “to arrive, to reach” — present stem **gihîj**, past stem **gihîşt**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **negihîştibim**<br><sub>نەگهیشتبم</sub><br><sub>/nɛɡɪhiːʃtɪbɯm/</sub> |
+| 2sg | tu | **negihîştibî**<br><sub>نەگهیشتبی</sub><br><sub>/nɛɡɪhiːʃtɪbiː/</sub> |
+| 3sg | ew | **negihîştibe**<br><sub>نەگهیشتبە</sub><br><sub>/nɛɡɪhiːʃtɪbɛ/</sub> |
+| 1pl | em | **negihîştibin**<br><sub>نەگهیشتبن</sub><br><sub>/nɛɡɪhiːʃtɪbɯn/</sub> |
+| 2pl | hûn | **negihîştibin**<br><sub>نەگهیشتبن</sub><br><sub>/nɛɡɪhiːʃtɪbɯn/</sub> |
+| 3pl | ew | **negihîştibin**<br><sub>نەگهیشتبن</sub><br><sub>/nɛɡɪhiːʃtɪbɯn/</sub> |
 
 ## Imperative
 

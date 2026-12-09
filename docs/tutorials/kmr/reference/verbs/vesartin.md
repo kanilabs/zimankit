@@ -71,16 +71,42 @@
 
 *veşartin* (ڤەشارتن) “to hide” — present stem **şêr**, past stem **şart**, transitive, preverb **ve**
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **veşartime**<br><sub>ڤەشارتمە</sub><br><sub>/vɛʃaːɾtɪmɛ/</sub> | **veşartibûm**<br><sub>ڤەشارتبووم</sub><br><sub>/vɛʃaːɾtɪbuːm/</sub> |
-| 2sg | te | tu | **veşartiyî**<br><sub>ڤەشارتیی</sub><br><sub>/vɛʃaːɾtɪjiː/</sub> | **veşartibûyî**<br><sub>ڤەشارتبوویی</sub><br><sub>/vɛʃaːɾtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **veşartiye**<br><sub>ڤەشارتیە</sub><br><sub>/vɛʃaːɾtɪjɛ/</sub> | **veşartibû**<br><sub>ڤەشارتبوو</sub><br><sub>/vɛʃaːɾtɪbuː/</sub> |
-| 1pl | me | em | **veşartine**<br><sub>ڤەشارتنە</sub><br><sub>/vɛʃaːɾtɪnɛ/</sub> | **veşartibûn**<br><sub>ڤەشارتبوون</sub><br><sub>/vɛʃaːɾtɪbuːn/</sub> |
-| 2pl | we | hûn | **veşartine**<br><sub>ڤەشارتنە</sub><br><sub>/vɛʃaːɾtɪnɛ/</sub> | **veşartibûn**<br><sub>ڤەشارتبوون</sub><br><sub>/vɛʃaːɾtɪbuːn/</sub> |
-| 3pl | wan | ew | **veşartine**<br><sub>ڤەشارتنە</sub><br><sub>/vɛʃaːɾtɪnɛ/</sub> | **veşartibûn**<br><sub>ڤەشارتبوون</sub><br><sub>/vɛʃaːɾtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **veşartime**<br><sub>ڤەشارتمە</sub><br><sub>/vɛʃaːɾtɪmɛ/</sub> | **veneşartime**<br><sub>ڤەنەشارتمە</sub><br><sub>/vɛnɛʃaːɾtɪmɛ/</sub> | **veşartibûm**<br><sub>ڤەشارتبووم</sub><br><sub>/vɛʃaːɾtɪbuːm/</sub> | **veneşartibûm**<br><sub>ڤەنەشارتبووم</sub><br><sub>/vɛnɛʃaːɾtɪbuːm/</sub> |
+| 2sg | te | tu | **veşartiye**<br><sub>ڤەشارتیە</sub><br><sub>/vɛʃaːɾtɪjɛ/</sub> | **veneşartiye**<br><sub>ڤەنەشارتیە</sub><br><sub>/vɛnɛʃaːɾtɪjɛ/</sub> | **veşartibûyî**<br><sub>ڤەشارتبوویی</sub><br><sub>/vɛʃaːɾtɪbuːjiː/</sub> | **veneşartibûyî**<br><sub>ڤەنەشارتبوویی</sub><br><sub>/vɛnɛʃaːɾtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **veşartiye**<br><sub>ڤەشارتیە</sub><br><sub>/vɛʃaːɾtɪjɛ/</sub> | **veneşartiye**<br><sub>ڤەنەشارتیە</sub><br><sub>/vɛnɛʃaːɾtɪjɛ/</sub> | **veşartibû**<br><sub>ڤەشارتبوو</sub><br><sub>/vɛʃaːɾtɪbuː/</sub> | **veneşartibû**<br><sub>ڤەنەشارتبوو</sub><br><sub>/vɛnɛʃaːɾtɪbuː/</sub> |
+| 1pl | me | em | **veşartine**<br><sub>ڤەشارتنە</sub><br><sub>/vɛʃaːɾtɪnɛ/</sub> | **veneşartine**<br><sub>ڤەنەشارتنە</sub><br><sub>/vɛnɛʃaːɾtɪnɛ/</sub> | **veşartibûn**<br><sub>ڤەشارتبوون</sub><br><sub>/vɛʃaːɾtɪbuːn/</sub> | **veneşartibûn**<br><sub>ڤەنەشارتبوون</sub><br><sub>/vɛnɛʃaːɾtɪbuːn/</sub> |
+| 2pl | we | hûn | **veşartine**<br><sub>ڤەشارتنە</sub><br><sub>/vɛʃaːɾtɪnɛ/</sub> | **veneşartine**<br><sub>ڤەنەشارتنە</sub><br><sub>/vɛnɛʃaːɾtɪnɛ/</sub> | **veşartibûn**<br><sub>ڤەشارتبوون</sub><br><sub>/vɛʃaːɾtɪbuːn/</sub> | **veneşartibûn**<br><sub>ڤەنەشارتبوون</sub><br><sub>/vɛnɛʃaːɾtɪbuːn/</sub> |
+| 3pl | wan | ew | **veşartine**<br><sub>ڤەشارتنە</sub><br><sub>/vɛʃaːɾtɪnɛ/</sub> | **veneşartine**<br><sub>ڤەنەشارتنە</sub><br><sub>/vɛnɛʃaːɾtɪnɛ/</sub> | **veşartibûn**<br><sub>ڤەشارتبوون</sub><br><sub>/vɛʃaːɾtɪbuːn/</sub> | **veneşartibûn**<br><sub>ڤەنەشارتبوون</sub><br><sub>/vɛnɛʃaːɾtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*veşartin* (ڤەشارتن) “to hide” — present stem **şêr**, past stem **şart**, transitive, preverb **ve**
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **veşartibim**<br><sub>ڤەشارتبم</sub><br><sub>/vɛʃaːɾtɪbɯm/</sub> |
+| 2sg | tu | **veşartibî**<br><sub>ڤەشارتبی</sub><br><sub>/vɛʃaːɾtɪbiː/</sub> |
+| 3sg | ew | **veşartibe**<br><sub>ڤەشارتبە</sub><br><sub>/vɛʃaːɾtɪbɛ/</sub> |
+| 1pl | em | **veşartibin**<br><sub>ڤەشارتبن</sub><br><sub>/vɛʃaːɾtɪbɯn/</sub> |
+| 2pl | hûn | **veşartibin**<br><sub>ڤەشارتبن</sub><br><sub>/vɛʃaːɾtɪbɯn/</sub> |
+| 3pl | ew | **veşartibin**<br><sub>ڤەشارتبن</sub><br><sub>/vɛʃaːɾtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*veşartin* (ڤەشارتن) “to hide” — present stem **şêr**, past stem **şart**, transitive, preverb **ve**
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **veneşartibim**<br><sub>ڤەنەشارتبم</sub><br><sub>/vɛnɛʃaːɾtɪbɯm/</sub> |
+| 2sg | tu | **veneşartibî**<br><sub>ڤەنەشارتبی</sub><br><sub>/vɛnɛʃaːɾtɪbiː/</sub> |
+| 3sg | ew | **veneşartibe**<br><sub>ڤەنەشارتبە</sub><br><sub>/vɛnɛʃaːɾtɪbɛ/</sub> |
+| 1pl | em | **veneşartibin**<br><sub>ڤەنەشارتبن</sub><br><sub>/vɛnɛʃaːɾtɪbɯn/</sub> |
+| 2pl | hûn | **veneşartibin**<br><sub>ڤەنەشارتبن</sub><br><sub>/vɛnɛʃaːɾtɪbɯn/</sub> |
+| 3pl | ew | **veneşartibin**<br><sub>ڤەنەشارتبن</sub><br><sub>/vɛnɛʃaːɾtɪbɯn/</sub> |
 
 ## Imperative
 

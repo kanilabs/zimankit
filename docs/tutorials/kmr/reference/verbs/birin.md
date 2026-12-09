@@ -70,16 +70,42 @@
 
 *birin* (برن) “to take (away), to carry” — present stem **b**, past stem **bir**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **birime**<br><sub>برمە</sub><br><sub>/bɪɾɪmɛ/</sub> | **biribûm**<br><sub>بربووم</sub><br><sub>/bɪɾɪbuːm/</sub> |
-| 2sg | te | tu | **biriyî**<br><sub>بریی</sub><br><sub>/bɪɾɪjiː/</sub> | **biribûyî**<br><sub>بربوویی</sub><br><sub>/bɪɾɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **biriye**<br><sub>بریە</sub><br><sub>/bɪɾɪjɛ/</sub> | **biribû**<br><sub>بربوو</sub><br><sub>/bɪɾɪbuː/</sub> |
-| 1pl | me | em | **birine**<br><sub>برنە</sub><br><sub>/bɪɾɪnɛ/</sub> | **biribûn**<br><sub>بربوون</sub><br><sub>/bɪɾɪbuːn/</sub> |
-| 2pl | we | hûn | **birine**<br><sub>برنە</sub><br><sub>/bɪɾɪnɛ/</sub> | **biribûn**<br><sub>بربوون</sub><br><sub>/bɪɾɪbuːn/</sub> |
-| 3pl | wan | ew | **birine**<br><sub>برنە</sub><br><sub>/bɪɾɪnɛ/</sub> | **biribûn**<br><sub>بربوون</sub><br><sub>/bɪɾɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **birime**<br><sub>برمە</sub><br><sub>/bɪɾɪmɛ/</sub> | **nebirime**<br><sub>نەبرمە</sub><br><sub>/nɛbɪɾɪmɛ/</sub> | **biribûm**<br><sub>بربووم</sub><br><sub>/bɪɾɪbuːm/</sub> | **nebiribûm**<br><sub>نەبربووم</sub><br><sub>/nɛbɪɾɪbuːm/</sub> |
+| 2sg | te | tu | **biriye**<br><sub>بریە</sub><br><sub>/bɪɾɪjɛ/</sub> | **nebiriye**<br><sub>نەبریە</sub><br><sub>/nɛbɪɾɪjɛ/</sub> | **biribûyî**<br><sub>بربوویی</sub><br><sub>/bɪɾɪbuːjiː/</sub> | **nebiribûyî**<br><sub>نەبربوویی</sub><br><sub>/nɛbɪɾɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **biriye**<br><sub>بریە</sub><br><sub>/bɪɾɪjɛ/</sub> | **nebiriye**<br><sub>نەبریە</sub><br><sub>/nɛbɪɾɪjɛ/</sub> | **biribû**<br><sub>بربوو</sub><br><sub>/bɪɾɪbuː/</sub> | **nebiribû**<br><sub>نەبربوو</sub><br><sub>/nɛbɪɾɪbuː/</sub> |
+| 1pl | me | em | **birine**<br><sub>برنە</sub><br><sub>/bɪɾɪnɛ/</sub> | **nebirine**<br><sub>نەبرنە</sub><br><sub>/nɛbɪɾɪnɛ/</sub> | **biribûn**<br><sub>بربوون</sub><br><sub>/bɪɾɪbuːn/</sub> | **nebiribûn**<br><sub>نەبربوون</sub><br><sub>/nɛbɪɾɪbuːn/</sub> |
+| 2pl | we | hûn | **birine**<br><sub>برنە</sub><br><sub>/bɪɾɪnɛ/</sub> | **nebirine**<br><sub>نەبرنە</sub><br><sub>/nɛbɪɾɪnɛ/</sub> | **biribûn**<br><sub>بربوون</sub><br><sub>/bɪɾɪbuːn/</sub> | **nebiribûn**<br><sub>نەبربوون</sub><br><sub>/nɛbɪɾɪbuːn/</sub> |
+| 3pl | wan | ew | **birine**<br><sub>برنە</sub><br><sub>/bɪɾɪnɛ/</sub> | **nebirine**<br><sub>نەبرنە</sub><br><sub>/nɛbɪɾɪnɛ/</sub> | **biribûn**<br><sub>بربوون</sub><br><sub>/bɪɾɪbuːn/</sub> | **nebiribûn**<br><sub>نەبربوون</sub><br><sub>/nɛbɪɾɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*birin* (برن) “to take (away), to carry” — present stem **b**, past stem **bir**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bibiribim**<br><sub>ببربم</sub><br><sub>/bɪbɪɾɪbɯm/</sub> |
+| 2sg | tu | **bibiribî**<br><sub>ببربی</sub><br><sub>/bɪbɪɾɪbiː/</sub> |
+| 3sg | ew | **bibiribe**<br><sub>ببربە</sub><br><sub>/bɪbɪɾɪbɛ/</sub> |
+| 1pl | em | **bibiribin**<br><sub>ببربن</sub><br><sub>/bɪbɪɾɪbɯn/</sub> |
+| 2pl | hûn | **bibiribin**<br><sub>ببربن</sub><br><sub>/bɪbɪɾɪbɯn/</sub> |
+| 3pl | ew | **bibiribin**<br><sub>ببربن</sub><br><sub>/bɪbɪɾɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*birin* (برن) “to take (away), to carry” — present stem **b**, past stem **bir**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nebiribim**<br><sub>نەبربم</sub><br><sub>/nɛbɪɾɪbɯm/</sub> |
+| 2sg | tu | **nebiribî**<br><sub>نەبربی</sub><br><sub>/nɛbɪɾɪbiː/</sub> |
+| 3sg | ew | **nebiribe**<br><sub>نەبربە</sub><br><sub>/nɛbɪɾɪbɛ/</sub> |
+| 1pl | em | **nebiribin**<br><sub>نەبربن</sub><br><sub>/nɛbɪɾɪbɯn/</sub> |
+| 2pl | hûn | **nebiribin**<br><sub>نەبربن</sub><br><sub>/nɛbɪɾɪbɯn/</sub> |
+| 3pl | ew | **nebiribin**<br><sub>نەبربن</sub><br><sub>/nɛbɪɾɪbɯn/</sub> |
 
 ## Imperative
 

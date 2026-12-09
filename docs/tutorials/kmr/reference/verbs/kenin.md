@@ -66,14 +66,40 @@
 
 *kenîn* (کەنین) “to laugh” — present stem **ken**, past stem **kenî**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **kenîme**<br><sub>کەنیمە</sub><br><sub>/kɛniːmɛ/</sub> | **kenîbûm**<br><sub>کەنیبووم</sub><br><sub>/kɛniːbuːm/</sub> |
-| 2sg | tu | **keniyî**<br><sub>کەنیی</sub><br><sub>/kɛnɪjiː/</sub> | **kenîbûyî**<br><sub>کەنیبوویی</sub><br><sub>/kɛniːbuːjiː/</sub> |
-| 3sg | ew | **keniye**<br><sub>کەنیە</sub><br><sub>/kɛnɪjɛ/</sub> | **kenîbû**<br><sub>کەنیبوو</sub><br><sub>/kɛniːbuː/</sub> |
-| 1pl | em | **kenîne**<br><sub>کەنینە</sub><br><sub>/kɛniːnɛ/</sub> | **kenîbûn**<br><sub>کەنیبوون</sub><br><sub>/kɛniːbuːn/</sub> |
-| 2pl | hûn | **kenîne**<br><sub>کەنینە</sub><br><sub>/kɛniːnɛ/</sub> | **kenîbûn**<br><sub>کەنیبوون</sub><br><sub>/kɛniːbuːn/</sub> |
-| 3pl | ew | **kenîne**<br><sub>کەنینە</sub><br><sub>/kɛniːnɛ/</sub> | **kenîbûn**<br><sub>کەنیبوون</sub><br><sub>/kɛniːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **kenîme**<br><sub>کەنیمە</sub><br><sub>/kɛniːmɛ/</sub> | **nekenîme**<br><sub>نەکەنیمە</sub><br><sub>/nɛkɛniːmɛ/</sub> | **kenîbûm**<br><sub>کەنیبووم</sub><br><sub>/kɛniːbuːm/</sub> | **nekenîbûm**<br><sub>نەکەنیبووم</sub><br><sub>/nɛkɛniːbuːm/</sub> |
+| 2sg | tu | **keniye**<br><sub>کەنیە</sub><br><sub>/kɛnɪjɛ/</sub> | **nekeniye**<br><sub>نەکەنیە</sub><br><sub>/nɛkɛnɪjɛ/</sub> | **kenîbûyî**<br><sub>کەنیبوویی</sub><br><sub>/kɛniːbuːjiː/</sub> | **nekenîbûyî**<br><sub>نەکەنیبوویی</sub><br><sub>/nɛkɛniːbuːjiː/</sub> |
+| 3sg | ew | **keniye**<br><sub>کەنیە</sub><br><sub>/kɛnɪjɛ/</sub> | **nekeniye**<br><sub>نەکەنیە</sub><br><sub>/nɛkɛnɪjɛ/</sub> | **kenîbû**<br><sub>کەنیبوو</sub><br><sub>/kɛniːbuː/</sub> | **nekenîbû**<br><sub>نەکەنیبوو</sub><br><sub>/nɛkɛniːbuː/</sub> |
+| 1pl | em | **kenîne**<br><sub>کەنینە</sub><br><sub>/kɛniːnɛ/</sub> | **nekenîne**<br><sub>نەکەنینە</sub><br><sub>/nɛkɛniːnɛ/</sub> | **kenîbûn**<br><sub>کەنیبوون</sub><br><sub>/kɛniːbuːn/</sub> | **nekenîbûn**<br><sub>نەکەنیبوون</sub><br><sub>/nɛkɛniːbuːn/</sub> |
+| 2pl | hûn | **kenîne**<br><sub>کەنینە</sub><br><sub>/kɛniːnɛ/</sub> | **nekenîne**<br><sub>نەکەنینە</sub><br><sub>/nɛkɛniːnɛ/</sub> | **kenîbûn**<br><sub>کەنیبوون</sub><br><sub>/kɛniːbuːn/</sub> | **nekenîbûn**<br><sub>نەکەنیبوون</sub><br><sub>/nɛkɛniːbuːn/</sub> |
+| 3pl | ew | **kenîne**<br><sub>کەنینە</sub><br><sub>/kɛniːnɛ/</sub> | **nekenîne**<br><sub>نەکەنینە</sub><br><sub>/nɛkɛniːnɛ/</sub> | **kenîbûn**<br><sub>کەنیبوون</sub><br><sub>/kɛniːbuːn/</sub> | **nekenîbûn**<br><sub>نەکەنیبوون</sub><br><sub>/nɛkɛniːbuːn/</sub> |
+
+## Past subjunctive
+
+*kenîn* (کەنین) “to laugh” — present stem **ken**, past stem **kenî**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bikenîbim**<br><sub>بکەنیبم</sub><br><sub>/bɪkɛniːbɯm/</sub> |
+| 2sg | tu | **bikenîbî**<br><sub>بکەنیبی</sub><br><sub>/bɪkɛniːbiː/</sub> |
+| 3sg | ew | **bikenîbe**<br><sub>بکەنیبە</sub><br><sub>/bɪkɛniːbɛ/</sub> |
+| 1pl | em | **bikenîbin**<br><sub>بکەنیبن</sub><br><sub>/bɪkɛniːbɯn/</sub> |
+| 2pl | hûn | **bikenîbin**<br><sub>بکەنیبن</sub><br><sub>/bɪkɛniːbɯn/</sub> |
+| 3pl | ew | **bikenîbin**<br><sub>بکەنیبن</sub><br><sub>/bɪkɛniːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*kenîn* (کەنین) “to laugh” — present stem **ken**, past stem **kenî**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nekenîbim**<br><sub>نەکەنیبم</sub><br><sub>/nɛkɛniːbɯm/</sub> |
+| 2sg | tu | **nekenîbî**<br><sub>نەکەنیبی</sub><br><sub>/nɛkɛniːbiː/</sub> |
+| 3sg | ew | **nekenîbe**<br><sub>نەکەنیبە</sub><br><sub>/nɛkɛniːbɛ/</sub> |
+| 1pl | em | **nekenîbin**<br><sub>نەکەنیبن</sub><br><sub>/nɛkɛniːbɯn/</sub> |
+| 2pl | hûn | **nekenîbin**<br><sub>نەکەنیبن</sub><br><sub>/nɛkɛniːbɯn/</sub> |
+| 3pl | ew | **nekenîbin**<br><sub>نەکەنیبن</sub><br><sub>/nɛkɛniːbɯn/</sub> |
 
 ## Imperative
 
