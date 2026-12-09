@@ -579,3 +579,14 @@ def test_ewe_verb_keeps_preverb_of_its_base():
     known = {v.infinitive: v for v in verbs.load_core_verbs()}
     v = verbs.make_verb("هەڵسانەوە", None, None, "lexicon", known)
     assert (v.preverb, v.past, v.present, v.suffix, v.transitive) == ("هەڵ", "سا", "س", "ەوە", False)
+
+
+def test_listed_indefinite_ranks_under_its_noun():
+    # کتێبێک is listed as a headword by the bilingual lists but is کتێب+ێک; کاتێک "when" stays whole
+    freqs = {"کتێبێک": 1031, "کتێب": 5883, "کاتێک": 66569, "کات": 30701}
+    lex = SimpleLexicon(freqs=freqs)
+    for w in freqs:
+        lex.add(w, "NOUN")
+    a = CkbAnalyzer(lex)
+    assert a.best("کتێبێک").segmentation == "کتێب+ێک"
+    assert a.best("کاتێک").segmentation == "کاتێک"
