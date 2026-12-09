@@ -85,7 +85,7 @@ The analyzer splits a word into stem and endings. This is the same logic as abov
 | **ژنەکان** | ژن+ەکان | STEM+DEF.PL | ژن | definite=def, number=pl |
 | **کتێبێک** | کتێب+ێک | STEM+INDEF | کتێب | definite=ind, number=sg |
 | **دەرگاکە** | دەرگا+کە | STEM+DEF.SG | دەرگا | definite=def, number=sg |
-| **ماسییەکە** | ماسی+یەک+ە | STEM+INDEF+E | ماسی | definite=ind, number=sg, copula=3sg|ezafe.def|dem|voc|def.short |
+| **ماسییەکە** | ماسی+یەکە | STEM+DEF.SG | ماسی | definite=def, number=sg |
 | **مامۆستایان** | مامۆستا+یان | STEM+3PL | مامۆستا | enclitic=3pl |
 <!-- /gen -->
 

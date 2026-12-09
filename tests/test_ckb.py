@@ -543,3 +543,22 @@ def test_declared_preverb_survives_when_base_is_unlisted():
     assert v.preverb == "هەڵ"
     assert not idx.lookup("دەهەڵستم") and not idx.lookup("دەهەڵسم")
     assert verbs.default_index().verbs["پشکووتن"].transitive is False
+
+
+@pytest.mark.parametrize("word, stem, seg", [
+    # Rêzman sample (ckb-rezman-sample), the -کە / -یەکە section: مامۆستایەکە، مەلایەکە، کانییەکە
+    ("مامۆستایەکە", "مامۆستا", "مامۆستا+یەکە"),
+    ("مەلایەکە", "مەلا", "مەلا+یەکە"),
+    ("ماسییەکە", "ماسی", "ماسی+یەکە"),
+    # Kim, basic guide PDF p.34 (باوکمە) and Rêzman sample PDF p.8 (کتێبێک): possessive clitic, indefinite
+    ("باوکم", "باوک", "باوک+م"),
+    ("کتێبێک", "کتێب", "کتێب+ێک"),
+])
+def test_definite_allomorph_and_short_suffixes(word, stem, seg):
+    lex = SimpleLexicon()
+    lex.add(stem, "NOUN")
+    assert CkbAnalyzer(lex).best(word).segmentation == seg
+
+
+def test_glide_definite_without_lexicon():
+    assert CkbAnalyzer().best("مامۆستایەکە").segmentation == "مامۆستا+یەکە"
