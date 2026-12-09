@@ -13,6 +13,7 @@
 * past stem = infinitive − `ن`: `کردن → کرد`, `چوون → چوو`, `نووسین → نووسی`, `هێنان → هێنا`.
 * present stem is lexical: `کردن → کە`, `بردن → بە`, `گوتن → ڵێ`, `خواردن → خۆ`, `هاتن → ێ`. Reference list: `zimankit/data/ckb_verbs_core.tsv`; verbs from the lexicon use its stem, otherwise `guess_present_stem` applies the regular patterns (`-اند → -ێن`, `-ارد → -ێر`, `-ی → ∅`, `-ا → ∅` if transitive and `-ێ` if intransitive, `-وو` unchanged).
 * preverbs precede the aspect marker. Simple ones are `هەڵ وەر دەر دا ڕا ڕۆ ڕێ تێ پێ لێ`, and complex (ناسادە) ones are `پێدا تێدا پێڕا تێڕا لێڕا تێوە پێوە لێوە پێک تێک ڕێک وێک لێک`: `هەڵدەگرم`. `ب` follows the preverb and may be dropped: `هەڵبگرم` or `هەڵگرم`, `دابنیشە` or `دانیشە`. Both forms are generated, the bare one with `variant=no_b`.
+* a preverb verb with `-ەوە` keeps its base's preverb and transitivity: `هەڵسانەوە` is built on `هەڵسان`. A preverb added to a preverb verb joins it, as in a compound: `لێ` + `وەرگرتن` gives `لێوەربگرە`.
 * `ڕاکردن` means "run" but takes the agent clitics (`ڕام کرد`), so it is listed as transitive and has no passive.
 
 ## Agreement
