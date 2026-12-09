@@ -164,11 +164,14 @@ def make_verb(infinitive: str, transitive: bool | None = None, present: str | No
         rest = core[len(pre) :]
         if core.startswith(pre) and rest in known:
             base = known[rest]
-            return Verb(infinitive, base.past, base.present, base.transitive if transitive is None else transitive,
-                        pre, suffix, source)
+            tr = base.transitive if transitive is None else transitive
+            if base.preverb:  # لێ+وەرگرتن: the preverbs join (لێوەربگرە), as for a compound
+                return Verb(infinitive, base.past, base.present, tr, pre + base.preverb, suffix, source,
+                            light=pre + base.preverb not in PREVERBS)
+            return Verb(infinitive, base.past, base.present, tr, pre, suffix, source)
     if suffix and core in known:
         base = known[core]
-        return Verb(infinitive, base.past, base.present, base.transitive, "", suffix, source)
+        return Verb(infinitive, base.past, base.present, base.transitive, base.preverb, suffix, source, light=base.light)
     # compound written solid: non-verbal element + known verb (دەرکەوتن, بەکارهێنان, دەستپێکردن)
     for k in range(2, len(core) - 2):
         rest = core[k:]

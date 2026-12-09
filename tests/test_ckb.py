@@ -562,3 +562,20 @@ def test_definite_allomorph_and_short_suffixes(word, stem, seg):
 
 def test_glide_definite_without_lexicon():
     assert CkbAnalyzer().best("مامۆستایەکە").segmentation == "مامۆستا+یەکە"
+
+
+def test_glide_definite_beats_listed_ezafe_form():
+    # corpora list the ezafe form نامەی (often commoner than نامە); نامەیەکە is still نامە+یەکە
+    lex = SimpleLexicon(freqs={"نامە": 2401, "نامەی": 3590})
+    lex.add("نامە", "NOUN")
+    lex.add("نامەی", "ADJ")
+    a = CkbAnalyzer(lex)
+    assert a.best("نامەیەکە").segmentation == "نامە+یەکە"
+    assert a.best("نامەیەکان").segmentation == "نامە+یەکان"
+
+
+def test_ewe_verb_keeps_preverb_of_its_base():
+    # the lexicon builder derives هەڵسانەوە from the core row هەڵسان (preverb هەڵ, intransitive)
+    known = {v.infinitive: v for v in verbs.load_core_verbs()}
+    v = verbs.make_verb("هەڵسانەوە", None, None, "lexicon", known)
+    assert (v.preverb, v.past, v.present, v.suffix, v.transitive) == ("هەڵ", "سا", "س", "ەوە", False)
