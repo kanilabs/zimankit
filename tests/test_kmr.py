@@ -221,3 +221,11 @@ def test_listed_derived_word_stays_whole():
     assert a.best("pirtûkxaneya").segmentation == "pirtûkxane+ya"
     assert a.best("dermanxaneyê").segmentation == "derman+xane+yê"
     assert a.best("rihetir").pos == "ADJ"
+
+
+def test_second_person_copula_is_written_apart():
+    # Hînker 1 pp. 6, 14: "Tu ji ku derê yî?", "Tu Zozan î"
+    a = KmrAnalyzer(SimpleLexicon())
+    for w in ("î", "yî"):
+        best = a.best(w)
+        assert (best.pos, best.features.get("copula"), best.features.get("person")) == ("AUX", "yes", "2sg")

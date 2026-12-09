@@ -72,6 +72,8 @@ gelo	PART	prontype=int
 e	AUX	copula=yes|person=3sg
 ye	AUX	copula=yes|person=3sg
 im	AUX	copula=yes|person=1sg
+î	AUX	copula=yes|person=2sg
+yî	AUX	copula=yes|person=2sg
 in	AUX	copula=yes|person=pl
 heye	VERB	existential=yes|polarity=pos
 tune	VERB	existential=yes|polarity=neg
