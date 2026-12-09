@@ -209,3 +209,15 @@ def test_oblique_patient_is_flagged():
     r = detect_alignment("Min te dît.")
     assert any("'te' is oblique" in n and "'tu'" in n for n in r.notes)
     assert detect_alignment("Min gotim.").agreement_ok is None  # no ku-clause: no §18.5 licence
+
+
+def test_listed_derived_word_stays_whole():
+    # pirtûkxane is a listed word: pirtûkxane+ya, not pirtûk+xane+ya; an unlisted one still splits
+    lex = SimpleLexicon(freqs={"pirtûk": 900, "pirtûkxane": 400, "derman": 500})
+    lex.add("pirtûk", "NOUN")
+    lex.add("pirtûkxane", "NOUN", "f")
+    lex.add("derman", "NOUN")
+    a = KmrAnalyzer(lex)
+    assert a.best("pirtûkxaneya").segmentation == "pirtûkxane+ya"
+    assert a.best("dermanxaneyê").segmentation == "derman+xane+yê"
+    assert a.best("rihetir").pos == "ADJ"

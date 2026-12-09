@@ -162,12 +162,18 @@ def conjugate(v: Verb) -> Iterator[VerbForm]:
         yield from emit("nedi" + pe, tense="past", aspect="progressive", person=p, polarity="neg", agreement=agr_past, alignment=align)
         vowel_final = past[-1] in VOWELS
         # present perfect: 2sg = 3sg (tu hatiye, tu çûye; Thackston §20, Hînker 2 p.54),
-        # with the longer 2sg variant çûyiye (Hînker 2 p.54) for vowel-final stems
+        # with the longer 2sg variant çûyiye (Hînker 2 p.54) for û-final stems
         perf = {"1sg": "me", "2sg": "ye", "3sg": "ye", "pl": "ne"} if vowel_final else {"1sg": "ime", "2sg": "iye", "3sg": "iye", "pl": "ine"}
-        pp = [_join(past, perf[p])] + ([past + "yiye"] if vowel_final and p == "2sg" else [])
-        for f in pp:
-            yield from emit(f, tense="present_perfect", person=p, agreement=agr_past, alignment=align)
-            yield from emit("ne" + f, tense="present_perfect", person=p, polarity="neg", agreement=agr_past, alignment=align)
+        # the shared 2sg/3sg form comes with 3sg first (a single-reading consumer keeps 3sg), then the variant
+        if p == "2sg":
+            pp = []
+        elif p == "3sg":
+            pp = [(_join(past, perf[p]), "3sg"), (_join(past, perf[p]), "2sg")] + ([(past + "yiye", "2sg")] if past.endswith("û") else [])
+        else:
+            pp = [(_join(past, perf[p]), p)]
+        for f, fp in pp:
+            yield from emit(f, tense="present_perfect", person=fp, agreement=agr_past, alignment=align)
+            yield from emit("ne" + f, tense="present_perfect", person=fp, polarity="neg", agreement=agr_past, alignment=align)
         plup = past + ("bû" if vowel_final else "ibû")
         pf = plup + _ending(plup, p, "past")
         yield from emit(pf, tense="past_perfect", person=p, agreement=agr_past, alignment=align)
