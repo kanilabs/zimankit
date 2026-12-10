@@ -248,3 +248,10 @@ def test_unknown_oblique_noun_is_the_agent(sentence, agent, obj):
     r = detect_alignment(sentence)
     assert r.alignment == "ergative"
     assert (r.agent.token, r.object.token) == (agent, obj)
+
+
+@pytest.mark.parametrize("word, person", [("ezê", "1sg"), ("tuyê", "2sg"), ("emê", "1pl"), ("hûnê", "2pl")])
+def test_pronoun_with_future_e(word, person):
+    # Ibrahim Osman, Rêzimana Kurdî p. 102: "Ezê biçim deştê"; ê is the future, not the oblique ending
+    best = KmrAnalyzer(SimpleLexicon()).best(word)
+    assert (best.pos, best.features.get("person"), best.features.get("case"), best.features.get("tense")) == ("PRON", person, "dir", "fut")
