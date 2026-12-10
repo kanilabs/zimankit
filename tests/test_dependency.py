@@ -143,3 +143,14 @@ def test_function_and_module_do_not_collide():
 
     assert zimankit.parse("Ew baş e.").lang == "kmr"
     assert zimankit.parse("Ew baş e.").tokens[1].deprel == "root"
+
+
+@pytest.mark.parametrize("sentence, roles", [
+    ("Nermînê pirtûk xwend.", {"Nermînê": "nsubj", "pirtûk": "obj"}),
+    ("Min cil şûştin.", {"Min": "nsubj", "cil": "obj"}),
+    ("Jinê nanê germ xwar.", {"Jinê": "nsubj", "nanê": "obj", "germ": "nmod"}),
+    ("Mirovê baş hat.", {"Mirovê": "nsubj", "baş": "nmod"}),
+])
+def test_kmr_roles_follow_the_alignment(sentence, roles):
+    p = parse(sentence, lang="kmr")
+    assert {w.text: w.deprel for w in p.tokens if w.text in roles} == roles

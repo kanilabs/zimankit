@@ -237,3 +237,14 @@ def test_standin_is_a_core_verb():
     for w, mood in (("distînim", "indicative"), ("bistînim", "subjunctive"), ("nastîne", "indicative")):
         best = a.best(w)
         assert (best.lemma, best.pos, best.features.get("mood")) == ("standin", "VERB", mood)
+
+
+@pytest.mark.parametrize("sentence, agent, obj", [
+    ("Nermînê pirtûk xwend.", "Nermînê", "pirtûk"),   # a name the lexicon does not know, oblique -ê
+    ("Mirovî nan xwar.", "Mirovî", "nan"),             # oblique -î
+    ("Jinê ez dîtim.", "Jinê", "ez"),
+])
+def test_unknown_oblique_noun_is_the_agent(sentence, agent, obj):
+    r = detect_alignment(sentence)
+    assert r.alignment == "ergative"
+    assert (r.agent.token, r.object.token) == (agent, obj)
