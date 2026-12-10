@@ -4,9 +4,9 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
-## [0.6.0] - 2026-12-09
+## [0.6.0] - 2026-12-10
 
-Checked against a corpus of Kurdish grammar PDFs (textbooks, reference grammars and spelling guides) converted to text with KurdPDF, with Tesseract OCR for the scanned ones. The sources are listed in [chapter 21](docs/21-references.md#grammar-pdfs-checked-in-the-060-audit).
+Checked against a corpus of Kurdish grammar PDFs (textbooks, reference grammars and spelling guides) converted to text with KurdPDF 0.3.0, with Tesseract OCR for the scanned ones. KurdPDF 0.3.0 also made the books in legacy fonts and those with shifted glyphs readable, and they were checked too. The sources are listed in [chapter 21](docs/21-references.md#grammar-pdfs-checked-in-the-060-audit).
 
 ### Added
 
@@ -14,6 +14,9 @@ Checked against a corpus of Kurdish grammar PDFs (textbooks, reference grammars 
 - **Kurmanji negative perfects**: `nehatiye`, `nehatibû`.
 - **Central Kurdish verbs** from Wirya Omer Amin's tables: هەڵستان, پشکووتن, چێشتن, کرۆشتن, لێستن, هەڵکردن, هەڵکشان.
 - **Kurmanji function words**: `gelo` (question particle), and the 2sg copula `î`/`yî` written apart ("Tu ji ku derê yî?", "Tu Zozan î", *Hînker 1* pp. 6, 14).
+- **Kurmanji pronoun + future ê** written as one word: `ezê`, `tuyê`, `ewê`, `emê`, `hûnê` ("Ezê biçim deştê", Ibrahim Osman p. 102). These were read as oblique pronouns.
+- **Kurmanji verb** `standin` (to take, to buy): `bistînim` is `bi-` + `stîn` + `-im`, not `b-` + `istîn` of the variant `istandin`.
+- Tested on Python 3.14; the GitHub Actions are on their current major versions.
 
 ### Fixed
 
@@ -24,6 +27,9 @@ Checked against a corpus of Kurdish grammar PDFs (textbooks, reference grammars 
   - A past transitive verb followed by ku that agrees with the agent is accepted, with a note (Thackston §18.5).
   - A second oblique pronoun where a direct one is expected (`min te dît` → `tu`) gets a note.
   - Person agreement accepts every reading of an ambiguous verb form.
+  - A name or noun the lexicon does not know, in the oblique (`Nermînê`, `Mirovî`), is the agent of a past transitive verb before another argument: "Nermînê pirtûk xwend" (Rojava *Ziman 6*, p. 122).
+  - The dependency parser follows the ergativity check: in "Nermînê pirtûk xwend" and "Min cil şûştin" the agent is `nsubj` and the object `obj`.
+- **Language detection**: text with no letters goes by its digits, so `١٢٪` is normalised as Central Kurdish.
 - **Central Kurdish**:
   - هەڵسان has the stems سا/س with the preverb هەڵ.
   - A verb row keeps its declared preverb when the base verb is not listed.

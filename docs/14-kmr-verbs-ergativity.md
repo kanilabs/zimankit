@@ -57,6 +57,9 @@ Min tu dîtim.    *                          ergative,  -im marks 1sg but object
 2. past stem + transitive → ergative, else accusative;
 3. classify preceding tokens by case: pronoun tables (`ez tu ew em hûn ev` direct, `min te wî wê me we wan vî vê van` oblique) and nominal analyses (`-ê -î -an -ekê -ekî` oblique); arguments of prepositions (`di ji bi li …`) are skipped;
 4. choose agent/object by alignment and check the verb ending against the controller; notes record pro-drop, marked object-before-agent order and mismatches.
+5. in an ergative clause with no oblique word, a first noun the lexicon does not know (`Nermînê`, `Mirovî`) is read in the oblique when another argument follows: "Nermînê pirtûk xwend". The dependency parser takes its subject and object from this check.
+
+A pronoun written together with the future ê (`ezê`, `tuyê`, `ewê`, `emê`, `hûnê`: "Ezê biçim") is a direct pronoun plus the future, not an oblique.
 
 ```bash
 echo "Min tu dîtim." | python -m zimankit ergativity

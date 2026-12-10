@@ -41,6 +41,9 @@ These PDFs were converted to text locally and compared with the library. No text
 * *Hînker 1* (Kurmanji textbook; a scan, checked against its Tesseract text), PDF pp. 6, 14: the 2sg copula written apart (`Tu ji ku derê yî?`, `Tu Zozan î`).
 * وریا عومەر ئەمین, *ڕێزمانی کاری زمانی کوردی*, pp. 15, 41: the verbs هەڵسان and هەڵستان, پشکووتن, چێشتن, کرۆشتن, لێستن.
 * *ڕێنووسی کوردی*, p. 14: verb stems.
+* *Ziman 6* (Rojava school textbook), p. 122: the oblique agent of a past transitive verb (`Nermînê pirtûk xwend`).
+* Ibrahim Osman, *Rêzimana Kurdî*, p. 102: the pronoun with the future ê written together (`Ezê biçim deştê`).
+* *ڕیشەی وشە* (2 vols.) and the other Central Kurdish books that KurdPDF 0.3.0 made readable: checked against the lexicon with no change needed (causatives in ـاندن, verbs in ـەوە, nouns in ـانە).
 * *ڕێزمان* (sample grammar), p. 8, and D. H. Kim, *A Basic Guide to Kurdish Grammar*, p. 34: the definite یەکە after the indefinite یەک.
 
 ## Articles used in the literature audit
