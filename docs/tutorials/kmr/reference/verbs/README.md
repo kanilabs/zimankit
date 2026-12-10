@@ -34,6 +34,7 @@ Every verb below is conjugated in full on its own page: all tenses, moods, negat
 | [**bihîstin**](bihistin.md) | بهیستن | to hear | transitive | dibihîzim | bihîst |
 | [**guhertin**](guhertin.md) | گوهەرتن | to change | transitive | diguherim | guhert |
 | [**firotin**](firotin.md) | فرۆتن | to sell | transitive | difiroşim | firot |
+| [**standin**](standin.md) | ستاندن | to take, to buy | transitive | distînim | stand |
 | [**kirîn**](kirin.md) | کرین | to buy | transitive | dikirim | kirî |
 | [**şandin**](sandin.md) | شاندن | to send | transitive | dişînim | şand |
 | [**gihîştin**](gihistin.md) | گهیشتن | to arrive, to reach | intransitive | digihîjim | gihîşt |

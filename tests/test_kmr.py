@@ -229,3 +229,11 @@ def test_second_person_copula_is_written_apart():
     for w in ("î", "yî"):
         best = a.best(w)
         assert (best.pos, best.features.get("copula"), best.features.get("person")) == ("AUX", "yes", "2sg")
+
+
+def test_standin_is_a_core_verb():
+    # bistînim is bi- + stîn + -im of standin, not b- + istîn of the variant istandin
+    a = KmrAnalyzer(SimpleLexicon())
+    for w, mood in (("distînim", "indicative"), ("bistînim", "subjunctive"), ("nastîne", "indicative")):
+        best = a.best(w)
+        assert (best.lemma, best.pos, best.features.get("mood")) == ("standin", "VERB", mood)
