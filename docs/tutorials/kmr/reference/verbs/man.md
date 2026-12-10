@@ -66,14 +66,40 @@
 
 *man* (مان) “to stay, to remain” — present stem **mîn**, past stem **ma**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **mame**<br><sub>مامە</sub><br><sub>/maːmɛ/</sub> | **mabûm**<br><sub>مابووم</sub><br><sub>/maːbuːm/</sub> |
-| 2sg | tu | **mayî**<br><sub>مایی</sub><br><sub>/maːjiː/</sub> | **mabûyî**<br><sub>مابوویی</sub><br><sub>/maːbuːjiː/</sub> |
-| 3sg | ew | **maye**<br><sub>مایە</sub><br><sub>/maːjɛ/</sub> | **mabû**<br><sub>مابوو</sub><br><sub>/maːbuː/</sub> |
-| 1pl | em | **mane**<br><sub>مانە</sub><br><sub>/maːnɛ/</sub> | **mabûn**<br><sub>مابوون</sub><br><sub>/maːbuːn/</sub> |
-| 2pl | hûn | **mane**<br><sub>مانە</sub><br><sub>/maːnɛ/</sub> | **mabûn**<br><sub>مابوون</sub><br><sub>/maːbuːn/</sub> |
-| 3pl | ew | **mane**<br><sub>مانە</sub><br><sub>/maːnɛ/</sub> | **mabûn**<br><sub>مابوون</sub><br><sub>/maːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **mame**<br><sub>مامە</sub><br><sub>/maːmɛ/</sub> | **nemame**<br><sub>نەمامە</sub><br><sub>/nɛmaːmɛ/</sub> | **mabûm**<br><sub>مابووم</sub><br><sub>/maːbuːm/</sub> | **nemabûm**<br><sub>نەمابووم</sub><br><sub>/nɛmaːbuːm/</sub> |
+| 2sg | tu | **maye**<br><sub>مایە</sub><br><sub>/maːjɛ/</sub> | **nemaye**<br><sub>نەمایە</sub><br><sub>/nɛmaːjɛ/</sub> | **mabûyî**<br><sub>مابوویی</sub><br><sub>/maːbuːjiː/</sub> | **nemabûyî**<br><sub>نەمابوویی</sub><br><sub>/nɛmaːbuːjiː/</sub> |
+| 3sg | ew | **maye**<br><sub>مایە</sub><br><sub>/maːjɛ/</sub> | **nemaye**<br><sub>نەمایە</sub><br><sub>/nɛmaːjɛ/</sub> | **mabû**<br><sub>مابوو</sub><br><sub>/maːbuː/</sub> | **nemabû**<br><sub>نەمابوو</sub><br><sub>/nɛmaːbuː/</sub> |
+| 1pl | em | **mane**<br><sub>مانە</sub><br><sub>/maːnɛ/</sub> | **nemane**<br><sub>نەمانە</sub><br><sub>/nɛmaːnɛ/</sub> | **mabûn**<br><sub>مابوون</sub><br><sub>/maːbuːn/</sub> | **nemabûn**<br><sub>نەمابوون</sub><br><sub>/nɛmaːbuːn/</sub> |
+| 2pl | hûn | **mane**<br><sub>مانە</sub><br><sub>/maːnɛ/</sub> | **nemane**<br><sub>نەمانە</sub><br><sub>/nɛmaːnɛ/</sub> | **mabûn**<br><sub>مابوون</sub><br><sub>/maːbuːn/</sub> | **nemabûn**<br><sub>نەمابوون</sub><br><sub>/nɛmaːbuːn/</sub> |
+| 3pl | ew | **mane**<br><sub>مانە</sub><br><sub>/maːnɛ/</sub> | **nemane**<br><sub>نەمانە</sub><br><sub>/nɛmaːnɛ/</sub> | **mabûn**<br><sub>مابوون</sub><br><sub>/maːbuːn/</sub> | **nemabûn**<br><sub>نەمابوون</sub><br><sub>/nɛmaːbuːn/</sub> |
+
+## Past subjunctive
+
+*man* (مان) “to stay, to remain” — present stem **mîn**, past stem **ma**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bimabim**<br><sub>بمابم</sub><br><sub>/bɪmaːbɯm/</sub> |
+| 2sg | tu | **bimabî**<br><sub>بمابی</sub><br><sub>/bɪmaːbiː/</sub> |
+| 3sg | ew | **bimabe**<br><sub>بمابە</sub><br><sub>/bɪmaːbɛ/</sub> |
+| 1pl | em | **bimabin**<br><sub>بمابن</sub><br><sub>/bɪmaːbɯn/</sub> |
+| 2pl | hûn | **bimabin**<br><sub>بمابن</sub><br><sub>/bɪmaːbɯn/</sub> |
+| 3pl | ew | **bimabin**<br><sub>بمابن</sub><br><sub>/bɪmaːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*man* (مان) “to stay, to remain” — present stem **mîn**, past stem **ma**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nemabim**<br><sub>نەمابم</sub><br><sub>/nɛmaːbɯm/</sub> |
+| 2sg | tu | **nemabî**<br><sub>نەمابی</sub><br><sub>/nɛmaːbiː/</sub> |
+| 3sg | ew | **nemabe**<br><sub>نەمابە</sub><br><sub>/nɛmaːbɛ/</sub> |
+| 1pl | em | **nemabin**<br><sub>نەمابن</sub><br><sub>/nɛmaːbɯn/</sub> |
+| 2pl | hûn | **nemabin**<br><sub>نەمابن</sub><br><sub>/nɛmaːbɯn/</sub> |
+| 3pl | ew | **nemabin**<br><sub>نەمابن</sub><br><sub>/nɛmaːbɯn/</sub> |
 
 ## Imperative
 

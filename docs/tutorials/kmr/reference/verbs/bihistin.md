@@ -70,16 +70,42 @@
 
 *bihîstin* (بهیستن) “to hear” — present stem **bihîz**, past stem **bihîst**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **bihîstime**<br><sub>بهیستمە</sub><br><sub>/bɪhiːstɪmɛ/</sub> | **bihîstibûm**<br><sub>بهیستبووم</sub><br><sub>/bɪhiːstɪbuːm/</sub> |
-| 2sg | te | tu | **bihîstiyî**<br><sub>بهیستیی</sub><br><sub>/bɪhiːstɪjiː/</sub> | **bihîstibûyî**<br><sub>بهیستبوویی</sub><br><sub>/bɪhiːstɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **bihîstiye**<br><sub>بهیستیە</sub><br><sub>/bɪhiːstɪjɛ/</sub> | **bihîstibû**<br><sub>بهیستبوو</sub><br><sub>/bɪhiːstɪbuː/</sub> |
-| 1pl | me | em | **bihîstine**<br><sub>بهیستنە</sub><br><sub>/bɪhiːstɪnɛ/</sub> | **bihîstibûn**<br><sub>بهیستبوون</sub><br><sub>/bɪhiːstɪbuːn/</sub> |
-| 2pl | we | hûn | **bihîstine**<br><sub>بهیستنە</sub><br><sub>/bɪhiːstɪnɛ/</sub> | **bihîstibûn**<br><sub>بهیستبوون</sub><br><sub>/bɪhiːstɪbuːn/</sub> |
-| 3pl | wan | ew | **bihîstine**<br><sub>بهیستنە</sub><br><sub>/bɪhiːstɪnɛ/</sub> | **bihîstibûn**<br><sub>بهیستبوون</sub><br><sub>/bɪhiːstɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **bihîstime**<br><sub>بهیستمە</sub><br><sub>/bɪhiːstɪmɛ/</sub> | **nebihîstime**<br><sub>نەبهیستمە</sub><br><sub>/nɛbɪhiːstɪmɛ/</sub> | **bihîstibûm**<br><sub>بهیستبووم</sub><br><sub>/bɪhiːstɪbuːm/</sub> | **nebihîstibûm**<br><sub>نەبهیستبووم</sub><br><sub>/nɛbɪhiːstɪbuːm/</sub> |
+| 2sg | te | tu | **bihîstiye**<br><sub>بهیستیە</sub><br><sub>/bɪhiːstɪjɛ/</sub> | **nebihîstiye**<br><sub>نەبهیستیە</sub><br><sub>/nɛbɪhiːstɪjɛ/</sub> | **bihîstibûyî**<br><sub>بهیستبوویی</sub><br><sub>/bɪhiːstɪbuːjiː/</sub> | **nebihîstibûyî**<br><sub>نەبهیستبوویی</sub><br><sub>/nɛbɪhiːstɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **bihîstiye**<br><sub>بهیستیە</sub><br><sub>/bɪhiːstɪjɛ/</sub> | **nebihîstiye**<br><sub>نەبهیستیە</sub><br><sub>/nɛbɪhiːstɪjɛ/</sub> | **bihîstibû**<br><sub>بهیستبوو</sub><br><sub>/bɪhiːstɪbuː/</sub> | **nebihîstibû**<br><sub>نەبهیستبوو</sub><br><sub>/nɛbɪhiːstɪbuː/</sub> |
+| 1pl | me | em | **bihîstine**<br><sub>بهیستنە</sub><br><sub>/bɪhiːstɪnɛ/</sub> | **nebihîstine**<br><sub>نەبهیستنە</sub><br><sub>/nɛbɪhiːstɪnɛ/</sub> | **bihîstibûn**<br><sub>بهیستبوون</sub><br><sub>/bɪhiːstɪbuːn/</sub> | **nebihîstibûn**<br><sub>نەبهیستبوون</sub><br><sub>/nɛbɪhiːstɪbuːn/</sub> |
+| 2pl | we | hûn | **bihîstine**<br><sub>بهیستنە</sub><br><sub>/bɪhiːstɪnɛ/</sub> | **nebihîstine**<br><sub>نەبهیستنە</sub><br><sub>/nɛbɪhiːstɪnɛ/</sub> | **bihîstibûn**<br><sub>بهیستبوون</sub><br><sub>/bɪhiːstɪbuːn/</sub> | **nebihîstibûn**<br><sub>نەبهیستبوون</sub><br><sub>/nɛbɪhiːstɪbuːn/</sub> |
+| 3pl | wan | ew | **bihîstine**<br><sub>بهیستنە</sub><br><sub>/bɪhiːstɪnɛ/</sub> | **nebihîstine**<br><sub>نەبهیستنە</sub><br><sub>/nɛbɪhiːstɪnɛ/</sub> | **bihîstibûn**<br><sub>بهیستبوون</sub><br><sub>/bɪhiːstɪbuːn/</sub> | **nebihîstibûn**<br><sub>نەبهیستبوون</sub><br><sub>/nɛbɪhiːstɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*bihîstin* (بهیستن) “to hear” — present stem **bihîz**, past stem **bihîst**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bibihîstibim**<br><sub>ببهیستبم</sub><br><sub>/bɪbɪhiːstɪbɯm/</sub> |
+| 2sg | tu | **bibihîstibî**<br><sub>ببهیستبی</sub><br><sub>/bɪbɪhiːstɪbiː/</sub> |
+| 3sg | ew | **bibihîstibe**<br><sub>ببهیستبە</sub><br><sub>/bɪbɪhiːstɪbɛ/</sub> |
+| 1pl | em | **bibihîstibin**<br><sub>ببهیستبن</sub><br><sub>/bɪbɪhiːstɪbɯn/</sub> |
+| 2pl | hûn | **bibihîstibin**<br><sub>ببهیستبن</sub><br><sub>/bɪbɪhiːstɪbɯn/</sub> |
+| 3pl | ew | **bibihîstibin**<br><sub>ببهیستبن</sub><br><sub>/bɪbɪhiːstɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*bihîstin* (بهیستن) “to hear” — present stem **bihîz**, past stem **bihîst**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nebihîstibim**<br><sub>نەبهیستبم</sub><br><sub>/nɛbɪhiːstɪbɯm/</sub> |
+| 2sg | tu | **nebihîstibî**<br><sub>نەبهیستبی</sub><br><sub>/nɛbɪhiːstɪbiː/</sub> |
+| 3sg | ew | **nebihîstibe**<br><sub>نەبهیستبە</sub><br><sub>/nɛbɪhiːstɪbɛ/</sub> |
+| 1pl | em | **nebihîstibin**<br><sub>نەبهیستبن</sub><br><sub>/nɛbɪhiːstɪbɯn/</sub> |
+| 2pl | hûn | **nebihîstibin**<br><sub>نەبهیستبن</sub><br><sub>/nɛbɪhiːstɪbɯn/</sub> |
+| 3pl | ew | **nebihîstibin**<br><sub>نەبهیستبن</sub><br><sub>/nɛbɪhiːstɪbɯn/</sub> |
 
 ## Imperative
 

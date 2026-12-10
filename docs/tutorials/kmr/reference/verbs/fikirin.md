@@ -66,14 +66,40 @@
 
 *fikirîn* (فکرین) “to think” — present stem **fikir**, past stem **fikirî**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **fikirîme**<br><sub>فکریمە</sub><br><sub>/fɪkɪɾiːmɛ/</sub> | **fikirîbûm**<br><sub>فکریبووم</sub><br><sub>/fɪkɪɾiːbuːm/</sub> |
-| 2sg | tu | **fikiriyî**<br><sub>فکریی</sub><br><sub>/fɪkɪɾɪjiː/</sub> | **fikirîbûyî**<br><sub>فکریبوویی</sub><br><sub>/fɪkɪɾiːbuːjiː/</sub> |
-| 3sg | ew | **fikiriye**<br><sub>فکریە</sub><br><sub>/fɪkɪɾɪjɛ/</sub> | **fikirîbû**<br><sub>فکریبوو</sub><br><sub>/fɪkɪɾiːbuː/</sub> |
-| 1pl | em | **fikirîne**<br><sub>فکرینە</sub><br><sub>/fɪkɪɾiːnɛ/</sub> | **fikirîbûn**<br><sub>فکریبوون</sub><br><sub>/fɪkɪɾiːbuːn/</sub> |
-| 2pl | hûn | **fikirîne**<br><sub>فکرینە</sub><br><sub>/fɪkɪɾiːnɛ/</sub> | **fikirîbûn**<br><sub>فکریبوون</sub><br><sub>/fɪkɪɾiːbuːn/</sub> |
-| 3pl | ew | **fikirîne**<br><sub>فکرینە</sub><br><sub>/fɪkɪɾiːnɛ/</sub> | **fikirîbûn**<br><sub>فکریبوون</sub><br><sub>/fɪkɪɾiːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **fikirîme**<br><sub>فکریمە</sub><br><sub>/fɪkɪɾiːmɛ/</sub> | **nefikirîme**<br><sub>نەفکریمە</sub><br><sub>/nɛfɪkɪɾiːmɛ/</sub> | **fikirîbûm**<br><sub>فکریبووم</sub><br><sub>/fɪkɪɾiːbuːm/</sub> | **nefikirîbûm**<br><sub>نەفکریبووم</sub><br><sub>/nɛfɪkɪɾiːbuːm/</sub> |
+| 2sg | tu | **fikiriye**<br><sub>فکریە</sub><br><sub>/fɪkɪɾɪjɛ/</sub> | **nefikiriye**<br><sub>نەفکریە</sub><br><sub>/nɛfɪkɪɾɪjɛ/</sub> | **fikirîbûyî**<br><sub>فکریبوویی</sub><br><sub>/fɪkɪɾiːbuːjiː/</sub> | **nefikirîbûyî**<br><sub>نەفکریبوویی</sub><br><sub>/nɛfɪkɪɾiːbuːjiː/</sub> |
+| 3sg | ew | **fikiriye**<br><sub>فکریە</sub><br><sub>/fɪkɪɾɪjɛ/</sub> | **nefikiriye**<br><sub>نەفکریە</sub><br><sub>/nɛfɪkɪɾɪjɛ/</sub> | **fikirîbû**<br><sub>فکریبوو</sub><br><sub>/fɪkɪɾiːbuː/</sub> | **nefikirîbû**<br><sub>نەفکریبوو</sub><br><sub>/nɛfɪkɪɾiːbuː/</sub> |
+| 1pl | em | **fikirîne**<br><sub>فکرینە</sub><br><sub>/fɪkɪɾiːnɛ/</sub> | **nefikirîne**<br><sub>نەفکرینە</sub><br><sub>/nɛfɪkɪɾiːnɛ/</sub> | **fikirîbûn**<br><sub>فکریبوون</sub><br><sub>/fɪkɪɾiːbuːn/</sub> | **nefikirîbûn**<br><sub>نەفکریبوون</sub><br><sub>/nɛfɪkɪɾiːbuːn/</sub> |
+| 2pl | hûn | **fikirîne**<br><sub>فکرینە</sub><br><sub>/fɪkɪɾiːnɛ/</sub> | **nefikirîne**<br><sub>نەفکرینە</sub><br><sub>/nɛfɪkɪɾiːnɛ/</sub> | **fikirîbûn**<br><sub>فکریبوون</sub><br><sub>/fɪkɪɾiːbuːn/</sub> | **nefikirîbûn**<br><sub>نەفکریبوون</sub><br><sub>/nɛfɪkɪɾiːbuːn/</sub> |
+| 3pl | ew | **fikirîne**<br><sub>فکرینە</sub><br><sub>/fɪkɪɾiːnɛ/</sub> | **nefikirîne**<br><sub>نەفکرینە</sub><br><sub>/nɛfɪkɪɾiːnɛ/</sub> | **fikirîbûn**<br><sub>فکریبوون</sub><br><sub>/fɪkɪɾiːbuːn/</sub> | **nefikirîbûn**<br><sub>نەفکریبوون</sub><br><sub>/nɛfɪkɪɾiːbuːn/</sub> |
+
+## Past subjunctive
+
+*fikirîn* (فکرین) “to think” — present stem **fikir**, past stem **fikirî**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bifikirîbim**<br><sub>بفکریبم</sub><br><sub>/bɪfɪkɪɾiːbɯm/</sub> |
+| 2sg | tu | **bifikirîbî**<br><sub>بفکریبی</sub><br><sub>/bɪfɪkɪɾiːbiː/</sub> |
+| 3sg | ew | **bifikirîbe**<br><sub>بفکریبە</sub><br><sub>/bɪfɪkɪɾiːbɛ/</sub> |
+| 1pl | em | **bifikirîbin**<br><sub>بفکریبن</sub><br><sub>/bɪfɪkɪɾiːbɯn/</sub> |
+| 2pl | hûn | **bifikirîbin**<br><sub>بفکریبن</sub><br><sub>/bɪfɪkɪɾiːbɯn/</sub> |
+| 3pl | ew | **bifikirîbin**<br><sub>بفکریبن</sub><br><sub>/bɪfɪkɪɾiːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*fikirîn* (فکرین) “to think” — present stem **fikir**, past stem **fikirî**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nefikirîbim**<br><sub>نەفکریبم</sub><br><sub>/nɛfɪkɪɾiːbɯm/</sub> |
+| 2sg | tu | **nefikirîbî**<br><sub>نەفکریبی</sub><br><sub>/nɛfɪkɪɾiːbiː/</sub> |
+| 3sg | ew | **nefikirîbe**<br><sub>نەفکریبە</sub><br><sub>/nɛfɪkɪɾiːbɛ/</sub> |
+| 1pl | em | **nefikirîbin**<br><sub>نەفکریبن</sub><br><sub>/nɛfɪkɪɾiːbɯn/</sub> |
+| 2pl | hûn | **nefikirîbin**<br><sub>نەفکریبن</sub><br><sub>/nɛfɪkɪɾiːbɯn/</sub> |
+| 3pl | ew | **nefikirîbin**<br><sub>نەفکریبن</sub><br><sub>/nɛfɪkɪɾiːbɯn/</sub> |
 
 ## Imperative
 

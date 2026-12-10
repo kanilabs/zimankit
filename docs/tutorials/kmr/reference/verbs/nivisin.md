@@ -70,16 +70,42 @@
 
 *nivîsîn* (نڤیسین) “to write” — present stem **nivîs**, past stem **nivîsî**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **nivîsîme**<br><sub>نڤیسیمە</sub><br><sub>/nɪviːsiːmɛ/</sub> | **nivîsîbûm**<br><sub>نڤیسیبووم</sub><br><sub>/nɪviːsiːbuːm/</sub> |
-| 2sg | te | tu | **nivîsiyî**<br><sub>نڤیسیی</sub><br><sub>/nɪviːsɪjiː/</sub> | **nivîsîbûyî**<br><sub>نڤیسیبوویی</sub><br><sub>/nɪviːsiːbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **nivîsiye**<br><sub>نڤیسیە</sub><br><sub>/nɪviːsɪjɛ/</sub> | **nivîsîbû**<br><sub>نڤیسیبوو</sub><br><sub>/nɪviːsiːbuː/</sub> |
-| 1pl | me | em | **nivîsîne**<br><sub>نڤیسینە</sub><br><sub>/nɪviːsiːnɛ/</sub> | **nivîsîbûn**<br><sub>نڤیسیبوون</sub><br><sub>/nɪviːsiːbuːn/</sub> |
-| 2pl | we | hûn | **nivîsîne**<br><sub>نڤیسینە</sub><br><sub>/nɪviːsiːnɛ/</sub> | **nivîsîbûn**<br><sub>نڤیسیبوون</sub><br><sub>/nɪviːsiːbuːn/</sub> |
-| 3pl | wan | ew | **nivîsîne**<br><sub>نڤیسینە</sub><br><sub>/nɪviːsiːnɛ/</sub> | **nivîsîbûn**<br><sub>نڤیسیبوون</sub><br><sub>/nɪviːsiːbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **nivîsîme**<br><sub>نڤیسیمە</sub><br><sub>/nɪviːsiːmɛ/</sub> | **nenivîsîme**<br><sub>نەنڤیسیمە</sub><br><sub>/nɛnɪviːsiːmɛ/</sub> | **nivîsîbûm**<br><sub>نڤیسیبووم</sub><br><sub>/nɪviːsiːbuːm/</sub> | **nenivîsîbûm**<br><sub>نەنڤیسیبووم</sub><br><sub>/nɛnɪviːsiːbuːm/</sub> |
+| 2sg | te | tu | **nivîsiye**<br><sub>نڤیسیە</sub><br><sub>/nɪviːsɪjɛ/</sub> | **nenivîsiye**<br><sub>نەنڤیسیە</sub><br><sub>/nɛnɪviːsɪjɛ/</sub> | **nivîsîbûyî**<br><sub>نڤیسیبوویی</sub><br><sub>/nɪviːsiːbuːjiː/</sub> | **nenivîsîbûyî**<br><sub>نەنڤیسیبوویی</sub><br><sub>/nɛnɪviːsiːbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **nivîsiye**<br><sub>نڤیسیە</sub><br><sub>/nɪviːsɪjɛ/</sub> | **nenivîsiye**<br><sub>نەنڤیسیە</sub><br><sub>/nɛnɪviːsɪjɛ/</sub> | **nivîsîbû**<br><sub>نڤیسیبوو</sub><br><sub>/nɪviːsiːbuː/</sub> | **nenivîsîbû**<br><sub>نەنڤیسیبوو</sub><br><sub>/nɛnɪviːsiːbuː/</sub> |
+| 1pl | me | em | **nivîsîne**<br><sub>نڤیسینە</sub><br><sub>/nɪviːsiːnɛ/</sub> | **nenivîsîne**<br><sub>نەنڤیسینە</sub><br><sub>/nɛnɪviːsiːnɛ/</sub> | **nivîsîbûn**<br><sub>نڤیسیبوون</sub><br><sub>/nɪviːsiːbuːn/</sub> | **nenivîsîbûn**<br><sub>نەنڤیسیبوون</sub><br><sub>/nɛnɪviːsiːbuːn/</sub> |
+| 2pl | we | hûn | **nivîsîne**<br><sub>نڤیسینە</sub><br><sub>/nɪviːsiːnɛ/</sub> | **nenivîsîne**<br><sub>نەنڤیسینە</sub><br><sub>/nɛnɪviːsiːnɛ/</sub> | **nivîsîbûn**<br><sub>نڤیسیبوون</sub><br><sub>/nɪviːsiːbuːn/</sub> | **nenivîsîbûn**<br><sub>نەنڤیسیبوون</sub><br><sub>/nɛnɪviːsiːbuːn/</sub> |
+| 3pl | wan | ew | **nivîsîne**<br><sub>نڤیسینە</sub><br><sub>/nɪviːsiːnɛ/</sub> | **nenivîsîne**<br><sub>نەنڤیسینە</sub><br><sub>/nɛnɪviːsiːnɛ/</sub> | **nivîsîbûn**<br><sub>نڤیسیبوون</sub><br><sub>/nɪviːsiːbuːn/</sub> | **nenivîsîbûn**<br><sub>نەنڤیسیبوون</sub><br><sub>/nɛnɪviːsiːbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*nivîsîn* (نڤیسین) “to write” — present stem **nivîs**, past stem **nivîsî**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **binivîsîbim**<br><sub>بنڤیسیبم</sub><br><sub>/bɪnɪviːsiːbɯm/</sub> |
+| 2sg | tu | **binivîsîbî**<br><sub>بنڤیسیبی</sub><br><sub>/bɪnɪviːsiːbiː/</sub> |
+| 3sg | ew | **binivîsîbe**<br><sub>بنڤیسیبە</sub><br><sub>/bɪnɪviːsiːbɛ/</sub> |
+| 1pl | em | **binivîsîbin**<br><sub>بنڤیسیبن</sub><br><sub>/bɪnɪviːsiːbɯn/</sub> |
+| 2pl | hûn | **binivîsîbin**<br><sub>بنڤیسیبن</sub><br><sub>/bɪnɪviːsiːbɯn/</sub> |
+| 3pl | ew | **binivîsîbin**<br><sub>بنڤیسیبن</sub><br><sub>/bɪnɪviːsiːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*nivîsîn* (نڤیسین) “to write” — present stem **nivîs**, past stem **nivîsî**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nenivîsîbim**<br><sub>نەنڤیسیبم</sub><br><sub>/nɛnɪviːsiːbɯm/</sub> |
+| 2sg | tu | **nenivîsîbî**<br><sub>نەنڤیسیبی</sub><br><sub>/nɛnɪviːsiːbiː/</sub> |
+| 3sg | ew | **nenivîsîbe**<br><sub>نەنڤیسیبە</sub><br><sub>/nɛnɪviːsiːbɛ/</sub> |
+| 1pl | em | **nenivîsîbin**<br><sub>نەنڤیسیبن</sub><br><sub>/nɛnɪviːsiːbɯn/</sub> |
+| 2pl | hûn | **nenivîsîbin**<br><sub>نەنڤیسیبن</sub><br><sub>/nɛnɪviːsiːbɯn/</sub> |
+| 3pl | ew | **nenivîsîbin**<br><sub>نەنڤیسیبن</sub><br><sub>/nɛnɪviːsiːbɯn/</sub> |
 
 ## Imperative
 

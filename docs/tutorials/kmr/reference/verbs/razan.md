@@ -66,14 +66,40 @@
 
 *razan* (ڕازان) “to sleep, to lie down” — present stem **raz**, past stem **raza**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **razame**<br><sub>ڕازامە</sub><br><sub>/raːzaːmɛ/</sub> | **razabûm**<br><sub>ڕازابووم</sub><br><sub>/raːzaːbuːm/</sub> |
-| 2sg | tu | **razayî**<br><sub>ڕازایی</sub><br><sub>/raːzaːjiː/</sub> | **razabûyî**<br><sub>ڕازابوویی</sub><br><sub>/raːzaːbuːjiː/</sub> |
-| 3sg | ew | **razaye**<br><sub>ڕازایە</sub><br><sub>/raːzaːjɛ/</sub> | **razabû**<br><sub>ڕازابوو</sub><br><sub>/raːzaːbuː/</sub> |
-| 1pl | em | **razane**<br><sub>ڕازانە</sub><br><sub>/raːzaːnɛ/</sub> | **razabûn**<br><sub>ڕازابوون</sub><br><sub>/raːzaːbuːn/</sub> |
-| 2pl | hûn | **razane**<br><sub>ڕازانە</sub><br><sub>/raːzaːnɛ/</sub> | **razabûn**<br><sub>ڕازابوون</sub><br><sub>/raːzaːbuːn/</sub> |
-| 3pl | ew | **razane**<br><sub>ڕازانە</sub><br><sub>/raːzaːnɛ/</sub> | **razabûn**<br><sub>ڕازابوون</sub><br><sub>/raːzaːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **razame**<br><sub>ڕازامە</sub><br><sub>/raːzaːmɛ/</sub> | **nerazame**<br><sub>نەرازامە</sub><br><sub>/nɛɾaːzaːmɛ/</sub> | **razabûm**<br><sub>ڕازابووم</sub><br><sub>/raːzaːbuːm/</sub> | **nerazabûm**<br><sub>نەرازابووم</sub><br><sub>/nɛɾaːzaːbuːm/</sub> |
+| 2sg | tu | **razaye**<br><sub>ڕازایە</sub><br><sub>/raːzaːjɛ/</sub> | **nerazaye**<br><sub>نەرازایە</sub><br><sub>/nɛɾaːzaːjɛ/</sub> | **razabûyî**<br><sub>ڕازابوویی</sub><br><sub>/raːzaːbuːjiː/</sub> | **nerazabûyî**<br><sub>نەرازابوویی</sub><br><sub>/nɛɾaːzaːbuːjiː/</sub> |
+| 3sg | ew | **razaye**<br><sub>ڕازایە</sub><br><sub>/raːzaːjɛ/</sub> | **nerazaye**<br><sub>نەرازایە</sub><br><sub>/nɛɾaːzaːjɛ/</sub> | **razabû**<br><sub>ڕازابوو</sub><br><sub>/raːzaːbuː/</sub> | **nerazabû**<br><sub>نەرازابوو</sub><br><sub>/nɛɾaːzaːbuː/</sub> |
+| 1pl | em | **razane**<br><sub>ڕازانە</sub><br><sub>/raːzaːnɛ/</sub> | **nerazane**<br><sub>نەرازانە</sub><br><sub>/nɛɾaːzaːnɛ/</sub> | **razabûn**<br><sub>ڕازابوون</sub><br><sub>/raːzaːbuːn/</sub> | **nerazabûn**<br><sub>نەرازابوون</sub><br><sub>/nɛɾaːzaːbuːn/</sub> |
+| 2pl | hûn | **razane**<br><sub>ڕازانە</sub><br><sub>/raːzaːnɛ/</sub> | **nerazane**<br><sub>نەرازانە</sub><br><sub>/nɛɾaːzaːnɛ/</sub> | **razabûn**<br><sub>ڕازابوون</sub><br><sub>/raːzaːbuːn/</sub> | **nerazabûn**<br><sub>نەرازابوون</sub><br><sub>/nɛɾaːzaːbuːn/</sub> |
+| 3pl | ew | **razane**<br><sub>ڕازانە</sub><br><sub>/raːzaːnɛ/</sub> | **nerazane**<br><sub>نەرازانە</sub><br><sub>/nɛɾaːzaːnɛ/</sub> | **razabûn**<br><sub>ڕازابوون</sub><br><sub>/raːzaːbuːn/</sub> | **nerazabûn**<br><sub>نەرازابوون</sub><br><sub>/nɛɾaːzaːbuːn/</sub> |
+
+## Past subjunctive
+
+*razan* (ڕازان) “to sleep, to lie down” — present stem **raz**, past stem **raza**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **birazabim**<br><sub>برازابم</sub><br><sub>/bɪɾaːzaːbɯm/</sub> |
+| 2sg | tu | **birazabî**<br><sub>برازابی</sub><br><sub>/bɪɾaːzaːbiː/</sub> |
+| 3sg | ew | **birazabe**<br><sub>برازابە</sub><br><sub>/bɪɾaːzaːbɛ/</sub> |
+| 1pl | em | **birazabin**<br><sub>برازابن</sub><br><sub>/bɪɾaːzaːbɯn/</sub> |
+| 2pl | hûn | **birazabin**<br><sub>برازابن</sub><br><sub>/bɪɾaːzaːbɯn/</sub> |
+| 3pl | ew | **birazabin**<br><sub>برازابن</sub><br><sub>/bɪɾaːzaːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*razan* (ڕازان) “to sleep, to lie down” — present stem **raz**, past stem **raza**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nerazabim**<br><sub>نەرازابم</sub><br><sub>/nɛɾaːzaːbɯm/</sub> |
+| 2sg | tu | **nerazabî**<br><sub>نەرازابی</sub><br><sub>/nɛɾaːzaːbiː/</sub> |
+| 3sg | ew | **nerazabe**<br><sub>نەرازابە</sub><br><sub>/nɛɾaːzaːbɛ/</sub> |
+| 1pl | em | **nerazabin**<br><sub>نەرازابن</sub><br><sub>/nɛɾaːzaːbɯn/</sub> |
+| 2pl | hûn | **nerazabin**<br><sub>نەرازابن</sub><br><sub>/nɛɾaːzaːbɯn/</sub> |
+| 3pl | ew | **nerazabin**<br><sub>نەرازابن</sub><br><sub>/nɛɾaːzaːbɯn/</sub> |
 
 ## Imperative
 

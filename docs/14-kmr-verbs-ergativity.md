@@ -28,8 +28,11 @@ Prefixes: `di-` indicative (`t-` before a vowel-initial stem: `têm`, `tînim`),
 | subjunctive | bibînim | bibînî | bibîne | bibînin |
 | simple past | dîtim | dîtî | dît | dîtin |
 | past progressive | didîtim | didîtî | didît | didîtin |
-| present perfect | dîtime | dîtiyî | dîtiye | dîtine |
+| present perfect | dîtime | dîtiye | dîtiye | dîtine |
 | past perfect | dîtibûm | dîtibûyî | dîtibû | dîtibûn |
+| past subjunctive | bidîtibim | bidîtibî | bidîtibe | bidîtibin |
+
+The perfect tenses and the past subjunctive are made negative with `ne-` (`nedîtiye`, `nedîtibû`, `nedîtibe`). The present perfect 2sg is the same as the 3sg (`tu hatiye`, `tu çûye`; Thackston §20, Hînker 2 p. 54); after a stem in û, the longer `çûyiye` is also recognised. The past subjunctive's `bi-` may be dropped (`dîtibe`; Thackston §22). Tagged `tense=perfect_subj`, as in Sorani.
 
 Irregulars: `hatin` (`têm`, `nayêm`, `bêm`, imperative `were`), `çûn` (imperative `here`).
 
@@ -54,6 +57,9 @@ Min tu dîtim.    *                          ergative,  -im marks 1sg but object
 2. past stem + transitive → ergative, else accusative;
 3. classify preceding tokens by case: pronoun tables (`ez tu ew em hûn ev` direct, `min te wî wê me we wan vî vê van` oblique) and nominal analyses (`-ê -î -an -ekê -ekî` oblique); arguments of prepositions (`di ji bi li …`) are skipped;
 4. choose agent/object by alignment and check the verb ending against the controller; notes record pro-drop, marked object-before-agent order and mismatches.
+5. in an ergative clause with no oblique word, a first noun the lexicon does not know (`Nermînê`, `Mirovî`) is read in the oblique when another argument follows: "Nermînê pirtûk xwend". The dependency parser takes its subject and object from this check.
+
+A pronoun written together with the future ê (`ezê`, `tuyê`, `ewê`, `emê`, `hûnê`: "Ezê biçim") is a direct pronoun plus the future, not an oblique.
 
 ```bash
 echo "Min tu dîtim." | python -m zimankit ergativity

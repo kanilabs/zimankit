@@ -71,16 +71,42 @@
 
 *vekirin* (ڤەکرن) “to open” — present stem **k**, past stem **kir**, transitive, preverb **ve**
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **vekirime**<br><sub>ڤەکرمە</sub><br><sub>/vɛkɪɾɪmɛ/</sub> | **vekiribûm**<br><sub>ڤەکربووم</sub><br><sub>/vɛkɪɾɪbuːm/</sub> |
-| 2sg | te | tu | **vekiriyî**<br><sub>ڤەکریی</sub><br><sub>/vɛkɪɾɪjiː/</sub> | **vekiribûyî**<br><sub>ڤەکربوویی</sub><br><sub>/vɛkɪɾɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **vekiriye**<br><sub>ڤەکریە</sub><br><sub>/vɛkɪɾɪjɛ/</sub> | **vekiribû**<br><sub>ڤەکربوو</sub><br><sub>/vɛkɪɾɪbuː/</sub> |
-| 1pl | me | em | **vekirine**<br><sub>ڤەکرنە</sub><br><sub>/vɛkɪɾɪnɛ/</sub> | **vekiribûn**<br><sub>ڤەکربوون</sub><br><sub>/vɛkɪɾɪbuːn/</sub> |
-| 2pl | we | hûn | **vekirine**<br><sub>ڤەکرنە</sub><br><sub>/vɛkɪɾɪnɛ/</sub> | **vekiribûn**<br><sub>ڤەکربوون</sub><br><sub>/vɛkɪɾɪbuːn/</sub> |
-| 3pl | wan | ew | **vekirine**<br><sub>ڤەکرنە</sub><br><sub>/vɛkɪɾɪnɛ/</sub> | **vekiribûn**<br><sub>ڤەکربوون</sub><br><sub>/vɛkɪɾɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **vekirime**<br><sub>ڤەکرمە</sub><br><sub>/vɛkɪɾɪmɛ/</sub> | **venekirime**<br><sub>ڤەنەکرمە</sub><br><sub>/vɛnɛkɪɾɪmɛ/</sub> | **vekiribûm**<br><sub>ڤەکربووم</sub><br><sub>/vɛkɪɾɪbuːm/</sub> | **venekiribûm**<br><sub>ڤەنەکربووم</sub><br><sub>/vɛnɛkɪɾɪbuːm/</sub> |
+| 2sg | te | tu | **vekiriye**<br><sub>ڤەکریە</sub><br><sub>/vɛkɪɾɪjɛ/</sub> | **venekiriye**<br><sub>ڤەنەکریە</sub><br><sub>/vɛnɛkɪɾɪjɛ/</sub> | **vekiribûyî**<br><sub>ڤەکربوویی</sub><br><sub>/vɛkɪɾɪbuːjiː/</sub> | **venekiribûyî**<br><sub>ڤەنەکربوویی</sub><br><sub>/vɛnɛkɪɾɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **vekiriye**<br><sub>ڤەکریە</sub><br><sub>/vɛkɪɾɪjɛ/</sub> | **venekiriye**<br><sub>ڤەنەکریە</sub><br><sub>/vɛnɛkɪɾɪjɛ/</sub> | **vekiribû**<br><sub>ڤەکربوو</sub><br><sub>/vɛkɪɾɪbuː/</sub> | **venekiribû**<br><sub>ڤەنەکربوو</sub><br><sub>/vɛnɛkɪɾɪbuː/</sub> |
+| 1pl | me | em | **vekirine**<br><sub>ڤەکرنە</sub><br><sub>/vɛkɪɾɪnɛ/</sub> | **venekirine**<br><sub>ڤەنەکرنە</sub><br><sub>/vɛnɛkɪɾɪnɛ/</sub> | **vekiribûn**<br><sub>ڤەکربوون</sub><br><sub>/vɛkɪɾɪbuːn/</sub> | **venekiribûn**<br><sub>ڤەنەکربوون</sub><br><sub>/vɛnɛkɪɾɪbuːn/</sub> |
+| 2pl | we | hûn | **vekirine**<br><sub>ڤەکرنە</sub><br><sub>/vɛkɪɾɪnɛ/</sub> | **venekirine**<br><sub>ڤەنەکرنە</sub><br><sub>/vɛnɛkɪɾɪnɛ/</sub> | **vekiribûn**<br><sub>ڤەکربوون</sub><br><sub>/vɛkɪɾɪbuːn/</sub> | **venekiribûn**<br><sub>ڤەنەکربوون</sub><br><sub>/vɛnɛkɪɾɪbuːn/</sub> |
+| 3pl | wan | ew | **vekirine**<br><sub>ڤەکرنە</sub><br><sub>/vɛkɪɾɪnɛ/</sub> | **venekirine**<br><sub>ڤەنەکرنە</sub><br><sub>/vɛnɛkɪɾɪnɛ/</sub> | **vekiribûn**<br><sub>ڤەکربوون</sub><br><sub>/vɛkɪɾɪbuːn/</sub> | **venekiribûn**<br><sub>ڤەنەکربوون</sub><br><sub>/vɛnɛkɪɾɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*vekirin* (ڤەکرن) “to open” — present stem **k**, past stem **kir**, transitive, preverb **ve**
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **vekiribim**<br><sub>ڤەکربم</sub><br><sub>/vɛkɪɾɪbɯm/</sub> |
+| 2sg | tu | **vekiribî**<br><sub>ڤەکربی</sub><br><sub>/vɛkɪɾɪbiː/</sub> |
+| 3sg | ew | **vekiribe**<br><sub>ڤەکربە</sub><br><sub>/vɛkɪɾɪbɛ/</sub> |
+| 1pl | em | **vekiribin**<br><sub>ڤەکربن</sub><br><sub>/vɛkɪɾɪbɯn/</sub> |
+| 2pl | hûn | **vekiribin**<br><sub>ڤەکربن</sub><br><sub>/vɛkɪɾɪbɯn/</sub> |
+| 3pl | ew | **vekiribin**<br><sub>ڤەکربن</sub><br><sub>/vɛkɪɾɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*vekirin* (ڤەکرن) “to open” — present stem **k**, past stem **kir**, transitive, preverb **ve**
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **venekiribim**<br><sub>ڤەنەکربم</sub><br><sub>/vɛnɛkɪɾɪbɯm/</sub> |
+| 2sg | tu | **venekiribî**<br><sub>ڤەنەکربی</sub><br><sub>/vɛnɛkɪɾɪbiː/</sub> |
+| 3sg | ew | **venekiribe**<br><sub>ڤەنەکربە</sub><br><sub>/vɛnɛkɪɾɪbɛ/</sub> |
+| 1pl | em | **venekiribin**<br><sub>ڤەنەکربن</sub><br><sub>/vɛnɛkɪɾɪbɯn/</sub> |
+| 2pl | hûn | **venekiribin**<br><sub>ڤەنەکربن</sub><br><sub>/vɛnɛkɪɾɪbɯn/</sub> |
+| 3pl | ew | **venekiribin**<br><sub>ڤەنەکربن</sub><br><sub>/vɛnɛkɪɾɪbɯn/</sub> |
 
 ## Imperative
 

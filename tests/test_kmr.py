@@ -100,6 +100,19 @@ def test_decline_forms():
     ("axaftin", ("present", "neg", "1sg"), "naxivim"),
     ("anîn", ("past", None, "2sg"), "aniyî"),
     ("şûştin", ("imperative", "neg", "pl"), "neşon"),
+    # Thackston, Kurmanji Kurdish: A Reference Grammar §20; Hînker 2 p. 54
+    ("hatin", ("present_perfect", None, "2sg"), "hatiye"),
+    ("çûn", ("present_perfect", None, "2sg"), "çûye"),
+    ("çûn", ("present_perfect", None, "2sg"), "çûyiye"),
+    ("hatin", ("present_perfect", "neg", "2sg"), "nehatiye"),
+    ("dîtin", ("present_perfect", "neg", "3sg"), "nedîtiye"),
+    # Hînker 2 p. 68 (nehatibûm ...), Thackston §21
+    ("hatin", ("past_perfect", "neg", "1sg"), "nehatibûm"),
+    # Thackston §22: past subjunctive, bi- optional
+    ("hatin", ("perfect_subj", None, "1sg"), "bihatibim"),
+    ("hatin", ("perfect_subj", None, "1sg"), "hatibim"),
+    ("dîtin", ("perfect_subj", None, "3sg"), "bidîtibe"),
+    ("hatin", ("perfect_subj", "neg", "2sg"), "nehatibî"),
 ])
 def test_verb_regressions(inf, cell, form):
     v = next(v for v in verbs.load_core_verbs() if v.infinitive == inf)
@@ -115,6 +128,20 @@ def test_istan_derivation():
     lex = SimpleLexicon()
     lex.add("kurd", "NOUN", "m")
     assert KmrAnalyzer(lex).best("Kurdistan").segmentation == "kurd+istan"
+
+
+@pytest.mark.parametrize("word,seg,pos", [
+    ("xwendingeh", "xwendin+geh", "NOUN"),  # place suffix -geh
+    ("çayxane", "çay+xane", "NOUN"),        # place suffix -xane
+    ("mêrane", "mêr+ane", "ADV"),           # adverbialiser -ane
+])
+def test_geh_xane_ane_derivations(word, seg, pos):
+    # Regression: these DERIVATIONS entries were trapped inside a trailing comment.
+    lex = SimpleLexicon()
+    for stem in ("xwendin", "çay", "mêr"):
+        lex.add(stem, "NOUN", "m")
+    best = KmrAnalyzer(lex).best(word)
+    assert (best.segmentation, best.pos) == (seg, pos)
 
 
 def test_brother_is_bira():
@@ -146,3 +173,85 @@ def test_comparative_after_t():
     lex = SimpleLexicon()
     lex.add("pêwist", "ADJ")
     assert KmrAnalyzer(lex).best("pêwistir").lemma == "pêwist"
+
+
+def test_present_perfect_2sg_is_not_iyi():
+    # Thackston §20: tu hatiye (= 3sg); hatiyî is not a perfect form
+    v = next(v for v in verbs.load_core_verbs() if v.infinitive == "hatin")
+    perf = {f.form for f in verbs.conjugate(v) if f.features.get("tense") == "present_perfect"}
+    assert "hatiyî" not in perf
+
+
+@pytest.mark.parametrize("sentence, agent, ok", [
+    ("Min ew nedîtiye.", "Min", True),                 # Thackston §20.1, negative perfect
+    ("Tu hatiye.", "Tu", True),                         # 2sg = 3sg perfect
+    ("Ez hatiye.", "Ez", False),
+    ("Gelo ew jî wek min winda bûye.", "ew", True),    # gelo is a particle, not an argument
+    ("Min ew bidîtibe.", "Min", True),                  # Thackston §22, ergative past subjunctive
+])
+def test_alignment_perfects_and_particles(sentence, agent, ok):
+    r = detect_alignment(sentence)
+    assert r.agent is not None and r.agent.token == agent
+    assert r.agreement_ok is ok
+
+
+@pytest.mark.parametrize("sentence, verb", [
+    ("Min gotim ku ez dê werim.", "gotim"),   # Thackston §18.5: "Min gotim ku…" (not min got)
+    ("Min dîtim ku ew hat.", "dîtim"),         # Thackston §18.5: "Min dîtim ku…"; main clause, not hat
+])
+def test_loss_of_ergativity_before_ku(sentence, verb):
+    r = detect_alignment(sentence)
+    assert r.verb == verb and r.agreement_ok is True
+    assert any("18.5" in n for n in r.notes)
+
+
+def test_oblique_patient_is_flagged():
+    r = detect_alignment("Min te dît.")
+    assert any("'te' is oblique" in n and "'tu'" in n for n in r.notes)
+    assert detect_alignment("Min gotim.").agreement_ok is None  # no ku-clause: no §18.5 licence
+
+
+def test_listed_derived_word_stays_whole():
+    # pirtûkxane is a listed word: pirtûkxane+ya, not pirtûk+xane+ya; an unlisted one still splits
+    lex = SimpleLexicon(freqs={"pirtûk": 900, "pirtûkxane": 400, "derman": 500})
+    lex.add("pirtûk", "NOUN")
+    lex.add("pirtûkxane", "NOUN", "f")
+    lex.add("derman", "NOUN")
+    a = KmrAnalyzer(lex)
+    assert a.best("pirtûkxaneya").segmentation == "pirtûkxane+ya"
+    assert a.best("dermanxaneyê").segmentation == "derman+xane+yê"
+    assert a.best("rihetir").pos == "ADJ"
+
+
+def test_second_person_copula_is_written_apart():
+    # Hînker 1 pp. 6, 14: "Tu ji ku derê yî?", "Tu Zozan î"
+    a = KmrAnalyzer(SimpleLexicon())
+    for w in ("î", "yî"):
+        best = a.best(w)
+        assert (best.pos, best.features.get("copula"), best.features.get("person")) == ("AUX", "yes", "2sg")
+
+
+def test_standin_is_a_core_verb():
+    # bistînim is bi- + stîn + -im of standin, not b- + istîn of the variant istandin
+    a = KmrAnalyzer(SimpleLexicon())
+    for w, mood in (("distînim", "indicative"), ("bistînim", "subjunctive"), ("nastîne", "indicative")):
+        best = a.best(w)
+        assert (best.lemma, best.pos, best.features.get("mood")) == ("standin", "VERB", mood)
+
+
+@pytest.mark.parametrize("sentence, agent, obj", [
+    ("Nermînê pirtûk xwend.", "Nermînê", "pirtûk"),   # a name the lexicon does not know, oblique -ê
+    ("Mirovî nan xwar.", "Mirovî", "nan"),             # oblique -î
+    ("Jinê ez dîtim.", "Jinê", "ez"),
+])
+def test_unknown_oblique_noun_is_the_agent(sentence, agent, obj):
+    r = detect_alignment(sentence)
+    assert r.alignment == "ergative"
+    assert (r.agent.token, r.object.token) == (agent, obj)
+
+
+@pytest.mark.parametrize("word, person", [("ezê", "1sg"), ("tuyê", "2sg"), ("emê", "1pl"), ("hûnê", "2pl")])
+def test_pronoun_with_future_e(word, person):
+    # Ibrahim Osman, Rêzimana Kurdî p. 102: "Ezê biçim deştê"; ê is the future, not the oblique ending
+    best = KmrAnalyzer(SimpleLexicon()).best(word)
+    assert (best.pos, best.features.get("person"), best.features.get("case"), best.features.get("tense")) == ("PRON", person, "dir", "fut")

@@ -28,7 +28,7 @@ Because *hatin* is intransitive, the passive is **never ergative**: the patient 
 | person | pronoun | Present | Simple past | Present perfect |
 |---|---|---|---|---|
 | 1sg | ez | **têm**<br><sub>تێم</sub> | **hatim**<br><sub>هاتم</sub> | **hatime**<br><sub>هاتمە</sub> |
-| 2sg | tu | **têyî**<br><sub>تێیی</sub> | **hatî**<br><sub>هاتی</sub> | **hatiyî**<br><sub>هاتیی</sub> |
+| 2sg | tu | **têyî**<br><sub>تێیی</sub> | **hatî**<br><sub>هاتی</sub> | **hatiye**<br><sub>هاتیە</sub> |
 | 3sg | ew | **tê**<br><sub>تێ</sub> | **hat**<br><sub>هات</sub> | **hatiye**<br><sub>هاتیە</sub> |
 | 1pl | em | **tên**<br><sub>تێن</sub> | **hatin**<br><sub>هاتن</sub> | **hatine**<br><sub>هاتنە</sub> |
 | 2pl | hûn | **tên**<br><sub>تێن</sub> | **hatin**<br><sub>هاتن</sub> | **hatine**<br><sub>هاتنە</sub> |

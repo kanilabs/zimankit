@@ -66,14 +66,40 @@
 
 *mirin* (مرن) “to die” — present stem **mir**, past stem **mir**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **mirime**<br><sub>مرمە</sub><br><sub>/mɪɾɪmɛ/</sub> | **miribûm**<br><sub>مربووم</sub><br><sub>/mɪɾɪbuːm/</sub> |
-| 2sg | tu | **miriyî**<br><sub>مریی</sub><br><sub>/mɪɾɪjiː/</sub> | **miribûyî**<br><sub>مربوویی</sub><br><sub>/mɪɾɪbuːjiː/</sub> |
-| 3sg | ew | **miriye**<br><sub>مریە</sub><br><sub>/mɪɾɪjɛ/</sub> | **miribû**<br><sub>مربوو</sub><br><sub>/mɪɾɪbuː/</sub> |
-| 1pl | em | **mirine**<br><sub>مرنە</sub><br><sub>/mɪɾɪnɛ/</sub> | **miribûn**<br><sub>مربوون</sub><br><sub>/mɪɾɪbuːn/</sub> |
-| 2pl | hûn | **mirine**<br><sub>مرنە</sub><br><sub>/mɪɾɪnɛ/</sub> | **miribûn**<br><sub>مربوون</sub><br><sub>/mɪɾɪbuːn/</sub> |
-| 3pl | ew | **mirine**<br><sub>مرنە</sub><br><sub>/mɪɾɪnɛ/</sub> | **miribûn**<br><sub>مربوون</sub><br><sub>/mɪɾɪbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **mirime**<br><sub>مرمە</sub><br><sub>/mɪɾɪmɛ/</sub> | **nemirime**<br><sub>نەمرمە</sub><br><sub>/nɛmɪɾɪmɛ/</sub> | **miribûm**<br><sub>مربووم</sub><br><sub>/mɪɾɪbuːm/</sub> | **nemiribûm**<br><sub>نەمربووم</sub><br><sub>/nɛmɪɾɪbuːm/</sub> |
+| 2sg | tu | **miriye**<br><sub>مریە</sub><br><sub>/mɪɾɪjɛ/</sub> | **nemiriye**<br><sub>نەمریە</sub><br><sub>/nɛmɪɾɪjɛ/</sub> | **miribûyî**<br><sub>مربوویی</sub><br><sub>/mɪɾɪbuːjiː/</sub> | **nemiribûyî**<br><sub>نەمربوویی</sub><br><sub>/nɛmɪɾɪbuːjiː/</sub> |
+| 3sg | ew | **miriye**<br><sub>مریە</sub><br><sub>/mɪɾɪjɛ/</sub> | **nemiriye**<br><sub>نەمریە</sub><br><sub>/nɛmɪɾɪjɛ/</sub> | **miribû**<br><sub>مربوو</sub><br><sub>/mɪɾɪbuː/</sub> | **nemiribû**<br><sub>نەمربوو</sub><br><sub>/nɛmɪɾɪbuː/</sub> |
+| 1pl | em | **mirine**<br><sub>مرنە</sub><br><sub>/mɪɾɪnɛ/</sub> | **nemirine**<br><sub>نەمرنە</sub><br><sub>/nɛmɪɾɪnɛ/</sub> | **miribûn**<br><sub>مربوون</sub><br><sub>/mɪɾɪbuːn/</sub> | **nemiribûn**<br><sub>نەمربوون</sub><br><sub>/nɛmɪɾɪbuːn/</sub> |
+| 2pl | hûn | **mirine**<br><sub>مرنە</sub><br><sub>/mɪɾɪnɛ/</sub> | **nemirine**<br><sub>نەمرنە</sub><br><sub>/nɛmɪɾɪnɛ/</sub> | **miribûn**<br><sub>مربوون</sub><br><sub>/mɪɾɪbuːn/</sub> | **nemiribûn**<br><sub>نەمربوون</sub><br><sub>/nɛmɪɾɪbuːn/</sub> |
+| 3pl | ew | **mirine**<br><sub>مرنە</sub><br><sub>/mɪɾɪnɛ/</sub> | **nemirine**<br><sub>نەمرنە</sub><br><sub>/nɛmɪɾɪnɛ/</sub> | **miribûn**<br><sub>مربوون</sub><br><sub>/mɪɾɪbuːn/</sub> | **nemiribûn**<br><sub>نەمربوون</sub><br><sub>/nɛmɪɾɪbuːn/</sub> |
+
+## Past subjunctive
+
+*mirin* (مرن) “to die” — present stem **mir**, past stem **mir**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bimiribim**<br><sub>بمربم</sub><br><sub>/bɪmɪɾɪbɯm/</sub> |
+| 2sg | tu | **bimiribî**<br><sub>بمربی</sub><br><sub>/bɪmɪɾɪbiː/</sub> |
+| 3sg | ew | **bimiribe**<br><sub>بمربە</sub><br><sub>/bɪmɪɾɪbɛ/</sub> |
+| 1pl | em | **bimiribin**<br><sub>بمربن</sub><br><sub>/bɪmɪɾɪbɯn/</sub> |
+| 2pl | hûn | **bimiribin**<br><sub>بمربن</sub><br><sub>/bɪmɪɾɪbɯn/</sub> |
+| 3pl | ew | **bimiribin**<br><sub>بمربن</sub><br><sub>/bɪmɪɾɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*mirin* (مرن) “to die” — present stem **mir**, past stem **mir**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nemiribim**<br><sub>نەمربم</sub><br><sub>/nɛmɪɾɪbɯm/</sub> |
+| 2sg | tu | **nemiribî**<br><sub>نەمربی</sub><br><sub>/nɛmɪɾɪbiː/</sub> |
+| 3sg | ew | **nemiribe**<br><sub>نەمربە</sub><br><sub>/nɛmɪɾɪbɛ/</sub> |
+| 1pl | em | **nemiribin**<br><sub>نەمربن</sub><br><sub>/nɛmɪɾɪbɯn/</sub> |
+| 2pl | hûn | **nemiribin**<br><sub>نەمربن</sub><br><sub>/nɛmɪɾɪbɯn/</sub> |
+| 3pl | ew | **nemiribin**<br><sub>نەمربن</sub><br><sub>/nɛmɪɾɪbɯn/</sub> |
 
 ## Imperative
 

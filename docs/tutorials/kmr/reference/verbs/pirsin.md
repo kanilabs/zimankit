@@ -70,16 +70,42 @@
 
 *pirsîn* (پرسین) “to ask” — present stem **pirs**, past stem **pirsî**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **pirsîme**<br><sub>پرسیمە</sub><br><sub>/pɪɾsiːmɛ/</sub> | **pirsîbûm**<br><sub>پرسیبووم</sub><br><sub>/pɪɾsiːbuːm/</sub> |
-| 2sg | te | tu | **pirsiyî**<br><sub>پرسیی</sub><br><sub>/pɪɾsɪjiː/</sub> | **pirsîbûyî**<br><sub>پرسیبوویی</sub><br><sub>/pɪɾsiːbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **pirsiye**<br><sub>پرسیە</sub><br><sub>/pɪɾsɪjɛ/</sub> | **pirsîbû**<br><sub>پرسیبوو</sub><br><sub>/pɪɾsiːbuː/</sub> |
-| 1pl | me | em | **pirsîne**<br><sub>پرسینە</sub><br><sub>/pɪɾsiːnɛ/</sub> | **pirsîbûn**<br><sub>پرسیبوون</sub><br><sub>/pɪɾsiːbuːn/</sub> |
-| 2pl | we | hûn | **pirsîne**<br><sub>پرسینە</sub><br><sub>/pɪɾsiːnɛ/</sub> | **pirsîbûn**<br><sub>پرسیبوون</sub><br><sub>/pɪɾsiːbuːn/</sub> |
-| 3pl | wan | ew | **pirsîne**<br><sub>پرسینە</sub><br><sub>/pɪɾsiːnɛ/</sub> | **pirsîbûn**<br><sub>پرسیبوون</sub><br><sub>/pɪɾsiːbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **pirsîme**<br><sub>پرسیمە</sub><br><sub>/pɪɾsiːmɛ/</sub> | **nepirsîme**<br><sub>نەپرسیمە</sub><br><sub>/nɛpɪɾsiːmɛ/</sub> | **pirsîbûm**<br><sub>پرسیبووم</sub><br><sub>/pɪɾsiːbuːm/</sub> | **nepirsîbûm**<br><sub>نەپرسیبووم</sub><br><sub>/nɛpɪɾsiːbuːm/</sub> |
+| 2sg | te | tu | **pirsiye**<br><sub>پرسیە</sub><br><sub>/pɪɾsɪjɛ/</sub> | **nepirsiye**<br><sub>نەپرسیە</sub><br><sub>/nɛpɪɾsɪjɛ/</sub> | **pirsîbûyî**<br><sub>پرسیبوویی</sub><br><sub>/pɪɾsiːbuːjiː/</sub> | **nepirsîbûyî**<br><sub>نەپرسیبوویی</sub><br><sub>/nɛpɪɾsiːbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **pirsiye**<br><sub>پرسیە</sub><br><sub>/pɪɾsɪjɛ/</sub> | **nepirsiye**<br><sub>نەپرسیە</sub><br><sub>/nɛpɪɾsɪjɛ/</sub> | **pirsîbû**<br><sub>پرسیبوو</sub><br><sub>/pɪɾsiːbuː/</sub> | **nepirsîbû**<br><sub>نەپرسیبوو</sub><br><sub>/nɛpɪɾsiːbuː/</sub> |
+| 1pl | me | em | **pirsîne**<br><sub>پرسینە</sub><br><sub>/pɪɾsiːnɛ/</sub> | **nepirsîne**<br><sub>نەپرسینە</sub><br><sub>/nɛpɪɾsiːnɛ/</sub> | **pirsîbûn**<br><sub>پرسیبوون</sub><br><sub>/pɪɾsiːbuːn/</sub> | **nepirsîbûn**<br><sub>نەپرسیبوون</sub><br><sub>/nɛpɪɾsiːbuːn/</sub> |
+| 2pl | we | hûn | **pirsîne**<br><sub>پرسینە</sub><br><sub>/pɪɾsiːnɛ/</sub> | **nepirsîne**<br><sub>نەپرسینە</sub><br><sub>/nɛpɪɾsiːnɛ/</sub> | **pirsîbûn**<br><sub>پرسیبوون</sub><br><sub>/pɪɾsiːbuːn/</sub> | **nepirsîbûn**<br><sub>نەپرسیبوون</sub><br><sub>/nɛpɪɾsiːbuːn/</sub> |
+| 3pl | wan | ew | **pirsîne**<br><sub>پرسینە</sub><br><sub>/pɪɾsiːnɛ/</sub> | **nepirsîne**<br><sub>نەپرسینە</sub><br><sub>/nɛpɪɾsiːnɛ/</sub> | **pirsîbûn**<br><sub>پرسیبوون</sub><br><sub>/pɪɾsiːbuːn/</sub> | **nepirsîbûn**<br><sub>نەپرسیبوون</sub><br><sub>/nɛpɪɾsiːbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*pirsîn* (پرسین) “to ask” — present stem **pirs**, past stem **pirsî**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bipirsîbim**<br><sub>بپرسیبم</sub><br><sub>/bɪpɪɾsiːbɯm/</sub> |
+| 2sg | tu | **bipirsîbî**<br><sub>بپرسیبی</sub><br><sub>/bɪpɪɾsiːbiː/</sub> |
+| 3sg | ew | **bipirsîbe**<br><sub>بپرسیبە</sub><br><sub>/bɪpɪɾsiːbɛ/</sub> |
+| 1pl | em | **bipirsîbin**<br><sub>بپرسیبن</sub><br><sub>/bɪpɪɾsiːbɯn/</sub> |
+| 2pl | hûn | **bipirsîbin**<br><sub>بپرسیبن</sub><br><sub>/bɪpɪɾsiːbɯn/</sub> |
+| 3pl | ew | **bipirsîbin**<br><sub>بپرسیبن</sub><br><sub>/bɪpɪɾsiːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*pirsîn* (پرسین) “to ask” — present stem **pirs**, past stem **pirsî**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nepirsîbim**<br><sub>نەپرسیبم</sub><br><sub>/nɛpɪɾsiːbɯm/</sub> |
+| 2sg | tu | **nepirsîbî**<br><sub>نەپرسیبی</sub><br><sub>/nɛpɪɾsiːbiː/</sub> |
+| 3sg | ew | **nepirsîbe**<br><sub>نەپرسیبە</sub><br><sub>/nɛpɪɾsiːbɛ/</sub> |
+| 1pl | em | **nepirsîbin**<br><sub>نەپرسیبن</sub><br><sub>/nɛpɪɾsiːbɯn/</sub> |
+| 2pl | hûn | **nepirsîbin**<br><sub>نەپرسیبن</sub><br><sub>/nɛpɪɾsiːbɯn/</sub> |
+| 3pl | ew | **nepirsîbin**<br><sub>نەپرسیبن</sub><br><sub>/nɛpɪɾsiːbɯn/</sub> |
 
 ## Imperative
 

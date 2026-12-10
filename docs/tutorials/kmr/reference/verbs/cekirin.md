@@ -71,16 +71,42 @@
 
 *çêkirin* (چێکرن) “to make, to build, to repair” — present stem **k**, past stem **kir**, transitive, preverb **çê**
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **çêkirime**<br><sub>چێکرمە</sub><br><sub>/tʃeːkɪɾɪmɛ/</sub> | **çêkiribûm**<br><sub>چێکربووم</sub><br><sub>/tʃeːkɪɾɪbuːm/</sub> |
-| 2sg | te | tu | **çêkiriyî**<br><sub>چێکریی</sub><br><sub>/tʃeːkɪɾɪjiː/</sub> | **çêkiribûyî**<br><sub>چێکربوویی</sub><br><sub>/tʃeːkɪɾɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **çêkiriye**<br><sub>چێکریە</sub><br><sub>/tʃeːkɪɾɪjɛ/</sub> | **çêkiribû**<br><sub>چێکربوو</sub><br><sub>/tʃeːkɪɾɪbuː/</sub> |
-| 1pl | me | em | **çêkirine**<br><sub>چێکرنە</sub><br><sub>/tʃeːkɪɾɪnɛ/</sub> | **çêkiribûn**<br><sub>چێکربوون</sub><br><sub>/tʃeːkɪɾɪbuːn/</sub> |
-| 2pl | we | hûn | **çêkirine**<br><sub>چێکرنە</sub><br><sub>/tʃeːkɪɾɪnɛ/</sub> | **çêkiribûn**<br><sub>چێکربوون</sub><br><sub>/tʃeːkɪɾɪbuːn/</sub> |
-| 3pl | wan | ew | **çêkirine**<br><sub>چێکرنە</sub><br><sub>/tʃeːkɪɾɪnɛ/</sub> | **çêkiribûn**<br><sub>چێکربوون</sub><br><sub>/tʃeːkɪɾɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **çêkirime**<br><sub>چێکرمە</sub><br><sub>/tʃeːkɪɾɪmɛ/</sub> | **çênekirime**<br><sub>چێنەکرمە</sub><br><sub>/tʃeːnɛkɪɾɪmɛ/</sub> | **çêkiribûm**<br><sub>چێکربووم</sub><br><sub>/tʃeːkɪɾɪbuːm/</sub> | **çênekiribûm**<br><sub>چێنەکربووم</sub><br><sub>/tʃeːnɛkɪɾɪbuːm/</sub> |
+| 2sg | te | tu | **çêkiriye**<br><sub>چێکریە</sub><br><sub>/tʃeːkɪɾɪjɛ/</sub> | **çênekiriye**<br><sub>چێنەکریە</sub><br><sub>/tʃeːnɛkɪɾɪjɛ/</sub> | **çêkiribûyî**<br><sub>چێکربوویی</sub><br><sub>/tʃeːkɪɾɪbuːjiː/</sub> | **çênekiribûyî**<br><sub>چێنەکربوویی</sub><br><sub>/tʃeːnɛkɪɾɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **çêkiriye**<br><sub>چێکریە</sub><br><sub>/tʃeːkɪɾɪjɛ/</sub> | **çênekiriye**<br><sub>چێنەکریە</sub><br><sub>/tʃeːnɛkɪɾɪjɛ/</sub> | **çêkiribû**<br><sub>چێکربوو</sub><br><sub>/tʃeːkɪɾɪbuː/</sub> | **çênekiribû**<br><sub>چێنەکربوو</sub><br><sub>/tʃeːnɛkɪɾɪbuː/</sub> |
+| 1pl | me | em | **çêkirine**<br><sub>چێکرنە</sub><br><sub>/tʃeːkɪɾɪnɛ/</sub> | **çênekirine**<br><sub>چێنەکرنە</sub><br><sub>/tʃeːnɛkɪɾɪnɛ/</sub> | **çêkiribûn**<br><sub>چێکربوون</sub><br><sub>/tʃeːkɪɾɪbuːn/</sub> | **çênekiribûn**<br><sub>چێنەکربوون</sub><br><sub>/tʃeːnɛkɪɾɪbuːn/</sub> |
+| 2pl | we | hûn | **çêkirine**<br><sub>چێکرنە</sub><br><sub>/tʃeːkɪɾɪnɛ/</sub> | **çênekirine**<br><sub>چێنەکرنە</sub><br><sub>/tʃeːnɛkɪɾɪnɛ/</sub> | **çêkiribûn**<br><sub>چێکربوون</sub><br><sub>/tʃeːkɪɾɪbuːn/</sub> | **çênekiribûn**<br><sub>چێنەکربوون</sub><br><sub>/tʃeːnɛkɪɾɪbuːn/</sub> |
+| 3pl | wan | ew | **çêkirine**<br><sub>چێکرنە</sub><br><sub>/tʃeːkɪɾɪnɛ/</sub> | **çênekirine**<br><sub>چێنەکرنە</sub><br><sub>/tʃeːnɛkɪɾɪnɛ/</sub> | **çêkiribûn**<br><sub>چێکربوون</sub><br><sub>/tʃeːkɪɾɪbuːn/</sub> | **çênekiribûn**<br><sub>چێنەکربوون</sub><br><sub>/tʃeːnɛkɪɾɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*çêkirin* (چێکرن) “to make, to build, to repair” — present stem **k**, past stem **kir**, transitive, preverb **çê**
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **çêkiribim**<br><sub>چێکربم</sub><br><sub>/tʃeːkɪɾɪbɯm/</sub> |
+| 2sg | tu | **çêkiribî**<br><sub>چێکربی</sub><br><sub>/tʃeːkɪɾɪbiː/</sub> |
+| 3sg | ew | **çêkiribe**<br><sub>چێکربە</sub><br><sub>/tʃeːkɪɾɪbɛ/</sub> |
+| 1pl | em | **çêkiribin**<br><sub>چێکربن</sub><br><sub>/tʃeːkɪɾɪbɯn/</sub> |
+| 2pl | hûn | **çêkiribin**<br><sub>چێکربن</sub><br><sub>/tʃeːkɪɾɪbɯn/</sub> |
+| 3pl | ew | **çêkiribin**<br><sub>چێکربن</sub><br><sub>/tʃeːkɪɾɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*çêkirin* (چێکرن) “to make, to build, to repair” — present stem **k**, past stem **kir**, transitive, preverb **çê**
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **çênekiribim**<br><sub>چێنەکربم</sub><br><sub>/tʃeːnɛkɪɾɪbɯm/</sub> |
+| 2sg | tu | **çênekiribî**<br><sub>چێنەکربی</sub><br><sub>/tʃeːnɛkɪɾɪbiː/</sub> |
+| 3sg | ew | **çênekiribe**<br><sub>چێنەکربە</sub><br><sub>/tʃeːnɛkɪɾɪbɛ/</sub> |
+| 1pl | em | **çênekiribin**<br><sub>چێنەکربن</sub><br><sub>/tʃeːnɛkɪɾɪbɯn/</sub> |
+| 2pl | hûn | **çênekiribin**<br><sub>چێنەکربن</sub><br><sub>/tʃeːnɛkɪɾɪbɯn/</sub> |
+| 3pl | ew | **çênekiribin**<br><sub>چێنەکربن</sub><br><sub>/tʃeːnɛkɪɾɪbɯn/</sub> |
 
 ## Imperative
 

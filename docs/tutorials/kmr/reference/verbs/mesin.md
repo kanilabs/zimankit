@@ -66,14 +66,40 @@
 
 *meşîn* (مەشین) “to walk” — present stem **meş**, past stem **meşî**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **meşîme**<br><sub>مەشیمە</sub><br><sub>/mɛʃiːmɛ/</sub> | **meşîbûm**<br><sub>مەشیبووم</sub><br><sub>/mɛʃiːbuːm/</sub> |
-| 2sg | tu | **meşiyî**<br><sub>مەشیی</sub><br><sub>/mɛʃɪjiː/</sub> | **meşîbûyî**<br><sub>مەشیبوویی</sub><br><sub>/mɛʃiːbuːjiː/</sub> |
-| 3sg | ew | **meşiye**<br><sub>مەشیە</sub><br><sub>/mɛʃɪjɛ/</sub> | **meşîbû**<br><sub>مەشیبوو</sub><br><sub>/mɛʃiːbuː/</sub> |
-| 1pl | em | **meşîne**<br><sub>مەشینە</sub><br><sub>/mɛʃiːnɛ/</sub> | **meşîbûn**<br><sub>مەشیبوون</sub><br><sub>/mɛʃiːbuːn/</sub> |
-| 2pl | hûn | **meşîne**<br><sub>مەشینە</sub><br><sub>/mɛʃiːnɛ/</sub> | **meşîbûn**<br><sub>مەشیبوون</sub><br><sub>/mɛʃiːbuːn/</sub> |
-| 3pl | ew | **meşîne**<br><sub>مەشینە</sub><br><sub>/mɛʃiːnɛ/</sub> | **meşîbûn**<br><sub>مەشیبوون</sub><br><sub>/mɛʃiːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **meşîme**<br><sub>مەشیمە</sub><br><sub>/mɛʃiːmɛ/</sub> | **nemeşîme**<br><sub>نەمەشیمە</sub><br><sub>/nɛmɛʃiːmɛ/</sub> | **meşîbûm**<br><sub>مەشیبووم</sub><br><sub>/mɛʃiːbuːm/</sub> | **nemeşîbûm**<br><sub>نەمەشیبووم</sub><br><sub>/nɛmɛʃiːbuːm/</sub> |
+| 2sg | tu | **meşiye**<br><sub>مەشیە</sub><br><sub>/mɛʃɪjɛ/</sub> | **nemeşiye**<br><sub>نەمەشیە</sub><br><sub>/nɛmɛʃɪjɛ/</sub> | **meşîbûyî**<br><sub>مەشیبوویی</sub><br><sub>/mɛʃiːbuːjiː/</sub> | **nemeşîbûyî**<br><sub>نەمەشیبوویی</sub><br><sub>/nɛmɛʃiːbuːjiː/</sub> |
+| 3sg | ew | **meşiye**<br><sub>مەشیە</sub><br><sub>/mɛʃɪjɛ/</sub> | **nemeşiye**<br><sub>نەمەشیە</sub><br><sub>/nɛmɛʃɪjɛ/</sub> | **meşîbû**<br><sub>مەشیبوو</sub><br><sub>/mɛʃiːbuː/</sub> | **nemeşîbû**<br><sub>نەمەشیبوو</sub><br><sub>/nɛmɛʃiːbuː/</sub> |
+| 1pl | em | **meşîne**<br><sub>مەشینە</sub><br><sub>/mɛʃiːnɛ/</sub> | **nemeşîne**<br><sub>نەمەشینە</sub><br><sub>/nɛmɛʃiːnɛ/</sub> | **meşîbûn**<br><sub>مەشیبوون</sub><br><sub>/mɛʃiːbuːn/</sub> | **nemeşîbûn**<br><sub>نەمەشیبوون</sub><br><sub>/nɛmɛʃiːbuːn/</sub> |
+| 2pl | hûn | **meşîne**<br><sub>مەشینە</sub><br><sub>/mɛʃiːnɛ/</sub> | **nemeşîne**<br><sub>نەمەشینە</sub><br><sub>/nɛmɛʃiːnɛ/</sub> | **meşîbûn**<br><sub>مەشیبوون</sub><br><sub>/mɛʃiːbuːn/</sub> | **nemeşîbûn**<br><sub>نەمەشیبوون</sub><br><sub>/nɛmɛʃiːbuːn/</sub> |
+| 3pl | ew | **meşîne**<br><sub>مەشینە</sub><br><sub>/mɛʃiːnɛ/</sub> | **nemeşîne**<br><sub>نەمەشینە</sub><br><sub>/nɛmɛʃiːnɛ/</sub> | **meşîbûn**<br><sub>مەشیبوون</sub><br><sub>/mɛʃiːbuːn/</sub> | **nemeşîbûn**<br><sub>نەمەشیبوون</sub><br><sub>/nɛmɛʃiːbuːn/</sub> |
+
+## Past subjunctive
+
+*meşîn* (مەشین) “to walk” — present stem **meş**, past stem **meşî**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bimeşîbim**<br><sub>بمەشیبم</sub><br><sub>/bɪmɛʃiːbɯm/</sub> |
+| 2sg | tu | **bimeşîbî**<br><sub>بمەشیبی</sub><br><sub>/bɪmɛʃiːbiː/</sub> |
+| 3sg | ew | **bimeşîbe**<br><sub>بمەشیبە</sub><br><sub>/bɪmɛʃiːbɛ/</sub> |
+| 1pl | em | **bimeşîbin**<br><sub>بمەشیبن</sub><br><sub>/bɪmɛʃiːbɯn/</sub> |
+| 2pl | hûn | **bimeşîbin**<br><sub>بمەشیبن</sub><br><sub>/bɪmɛʃiːbɯn/</sub> |
+| 3pl | ew | **bimeşîbin**<br><sub>بمەشیبن</sub><br><sub>/bɪmɛʃiːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*meşîn* (مەشین) “to walk” — present stem **meş**, past stem **meşî**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nemeşîbim**<br><sub>نەمەشیبم</sub><br><sub>/nɛmɛʃiːbɯm/</sub> |
+| 2sg | tu | **nemeşîbî**<br><sub>نەمەشیبی</sub><br><sub>/nɛmɛʃiːbiː/</sub> |
+| 3sg | ew | **nemeşîbe**<br><sub>نەمەشیبە</sub><br><sub>/nɛmɛʃiːbɛ/</sub> |
+| 1pl | em | **nemeşîbin**<br><sub>نەمەشیبن</sub><br><sub>/nɛmɛʃiːbɯn/</sub> |
+| 2pl | hûn | **nemeşîbin**<br><sub>نەمەشیبن</sub><br><sub>/nɛmɛʃiːbɯn/</sub> |
+| 3pl | ew | **nemeşîbin**<br><sub>نەمەشیبن</sub><br><sub>/nɛmɛʃiːbɯn/</sub> |
 
 ## Imperative
 

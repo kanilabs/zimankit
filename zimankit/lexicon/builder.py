@@ -281,7 +281,7 @@ def build(cfg: Config, lang: str) -> dict:
             e.sources |= dtags
 
     # verb index: core verbs + every verb lemma we know
-    known = {v.infinitive: v for v in core if not v.preverb}
+    known = {v.infinitive: v for v in core}  # preverb rows too: هەڵسانەوە is built on هەڵسان
     verbs = list(core)
     for w, e in lemmas.items():
         if "VERB" in e.pos and w not in known:
@@ -361,6 +361,13 @@ def build(cfg: Config, lang: str) -> dict:
                 return finite or len(last) >= 2 or last == "ی" or counts.get(x.lemma, 0) >= freq
 
             posless_inflected = next((x for x in alist or [] if plausible(x) and "vocative" not in x.features), None)
+        # an indefinite listed as a headword (کتێبێک, دارێک in the bilingual lists) is کتێب+ێک when the
+        # analyser ranks that reading first; lexicalised ones (کاتێک, کەمێک, ژیژێک) rank whole
+        if (posless_inflected is None and d.lang == "ckb" and w in lemmas and a is not None and a.lemma != w
+                and a.lemma in lemma_set and len(a.segments) == 2 and a.segments[-1][1] == "INDEF"
+                and a.segments[-1][0] in ("ێک", "یەک") and len(a.lemma) >= 3  # not ەک: دەستەک, شلەک
+                and w not in d.fw and not core_verb_reading):
+            posless_inflected = a
         if posless_inflected is not None:
             a = posless_inflected
             srcs |= lemmas[w].sources

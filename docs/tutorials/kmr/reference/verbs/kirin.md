@@ -70,16 +70,42 @@
 
 *kirîn* (کرین) “to buy” — present stem **kir**, past stem **kirî**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **kirîme**<br><sub>کریمە</sub><br><sub>/kɪɾiːmɛ/</sub> | **kirîbûm**<br><sub>کریبووم</sub><br><sub>/kɪɾiːbuːm/</sub> |
-| 2sg | te | tu | **kiriyî**<br><sub>کریی</sub><br><sub>/kɪɾɪjiː/</sub> | **kirîbûyî**<br><sub>کریبوویی</sub><br><sub>/kɪɾiːbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **kiriye**<br><sub>کریە</sub><br><sub>/kɪɾɪjɛ/</sub> | **kirîbû**<br><sub>کریبوو</sub><br><sub>/kɪɾiːbuː/</sub> |
-| 1pl | me | em | **kirîne**<br><sub>کرینە</sub><br><sub>/kɪɾiːnɛ/</sub> | **kirîbûn**<br><sub>کریبوون</sub><br><sub>/kɪɾiːbuːn/</sub> |
-| 2pl | we | hûn | **kirîne**<br><sub>کرینە</sub><br><sub>/kɪɾiːnɛ/</sub> | **kirîbûn**<br><sub>کریبوون</sub><br><sub>/kɪɾiːbuːn/</sub> |
-| 3pl | wan | ew | **kirîne**<br><sub>کرینە</sub><br><sub>/kɪɾiːnɛ/</sub> | **kirîbûn**<br><sub>کریبوون</sub><br><sub>/kɪɾiːbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **kirîme**<br><sub>کریمە</sub><br><sub>/kɪɾiːmɛ/</sub> | **nekirîme**<br><sub>نەکریمە</sub><br><sub>/nɛkɪɾiːmɛ/</sub> | **kirîbûm**<br><sub>کریبووم</sub><br><sub>/kɪɾiːbuːm/</sub> | **nekirîbûm**<br><sub>نەکریبووم</sub><br><sub>/nɛkɪɾiːbuːm/</sub> |
+| 2sg | te | tu | **kiriye**<br><sub>کریە</sub><br><sub>/kɪɾɪjɛ/</sub> | **nekiriye**<br><sub>نەکریە</sub><br><sub>/nɛkɪɾɪjɛ/</sub> | **kirîbûyî**<br><sub>کریبوویی</sub><br><sub>/kɪɾiːbuːjiː/</sub> | **nekirîbûyî**<br><sub>نەکریبوویی</sub><br><sub>/nɛkɪɾiːbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **kiriye**<br><sub>کریە</sub><br><sub>/kɪɾɪjɛ/</sub> | **nekiriye**<br><sub>نەکریە</sub><br><sub>/nɛkɪɾɪjɛ/</sub> | **kirîbû**<br><sub>کریبوو</sub><br><sub>/kɪɾiːbuː/</sub> | **nekirîbû**<br><sub>نەکریبوو</sub><br><sub>/nɛkɪɾiːbuː/</sub> |
+| 1pl | me | em | **kirîne**<br><sub>کرینە</sub><br><sub>/kɪɾiːnɛ/</sub> | **nekirîne**<br><sub>نەکرینە</sub><br><sub>/nɛkɪɾiːnɛ/</sub> | **kirîbûn**<br><sub>کریبوون</sub><br><sub>/kɪɾiːbuːn/</sub> | **nekirîbûn**<br><sub>نەکریبوون</sub><br><sub>/nɛkɪɾiːbuːn/</sub> |
+| 2pl | we | hûn | **kirîne**<br><sub>کرینە</sub><br><sub>/kɪɾiːnɛ/</sub> | **nekirîne**<br><sub>نەکرینە</sub><br><sub>/nɛkɪɾiːnɛ/</sub> | **kirîbûn**<br><sub>کریبوون</sub><br><sub>/kɪɾiːbuːn/</sub> | **nekirîbûn**<br><sub>نەکریبوون</sub><br><sub>/nɛkɪɾiːbuːn/</sub> |
+| 3pl | wan | ew | **kirîne**<br><sub>کرینە</sub><br><sub>/kɪɾiːnɛ/</sub> | **nekirîne**<br><sub>نەکرینە</sub><br><sub>/nɛkɪɾiːnɛ/</sub> | **kirîbûn**<br><sub>کریبوون</sub><br><sub>/kɪɾiːbuːn/</sub> | **nekirîbûn**<br><sub>نەکریبوون</sub><br><sub>/nɛkɪɾiːbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*kirîn* (کرین) “to buy” — present stem **kir**, past stem **kirî**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bikirîbim**<br><sub>بکریبم</sub><br><sub>/bɪkɪɾiːbɯm/</sub> |
+| 2sg | tu | **bikirîbî**<br><sub>بکریبی</sub><br><sub>/bɪkɪɾiːbiː/</sub> |
+| 3sg | ew | **bikirîbe**<br><sub>بکریبە</sub><br><sub>/bɪkɪɾiːbɛ/</sub> |
+| 1pl | em | **bikirîbin**<br><sub>بکریبن</sub><br><sub>/bɪkɪɾiːbɯn/</sub> |
+| 2pl | hûn | **bikirîbin**<br><sub>بکریبن</sub><br><sub>/bɪkɪɾiːbɯn/</sub> |
+| 3pl | ew | **bikirîbin**<br><sub>بکریبن</sub><br><sub>/bɪkɪɾiːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*kirîn* (کرین) “to buy” — present stem **kir**, past stem **kirî**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nekirîbim**<br><sub>نەکریبم</sub><br><sub>/nɛkɪɾiːbɯm/</sub> |
+| 2sg | tu | **nekirîbî**<br><sub>نەکریبی</sub><br><sub>/nɛkɪɾiːbiː/</sub> |
+| 3sg | ew | **nekirîbe**<br><sub>نەکریبە</sub><br><sub>/nɛkɪɾiːbɛ/</sub> |
+| 1pl | em | **nekirîbin**<br><sub>نەکریبن</sub><br><sub>/nɛkɪɾiːbɯn/</sub> |
+| 2pl | hûn | **nekirîbin**<br><sub>نەکریبن</sub><br><sub>/nɛkɪɾiːbɯn/</sub> |
+| 3pl | ew | **nekirîbin**<br><sub>نەکریبن</sub><br><sub>/nɛkɪɾiːbɯn/</sub> |
 
 ## Imperative
 

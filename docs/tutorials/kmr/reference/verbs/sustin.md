@@ -70,16 +70,42 @@
 
 *şûştin* (شووشتن) “to wash” — present stem **şo**, past stem **şûşt**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **şûştime**<br><sub>شووشتمە</sub><br><sub>/ʃuːʃtɪmɛ/</sub> | **şûştibûm**<br><sub>شووشتبووم</sub><br><sub>/ʃuːʃtɪbuːm/</sub> |
-| 2sg | te | tu | **şûştiyî**<br><sub>شووشتیی</sub><br><sub>/ʃuːʃtɪjiː/</sub> | **şûştibûyî**<br><sub>شووشتبوویی</sub><br><sub>/ʃuːʃtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **şûştiye**<br><sub>شووشتیە</sub><br><sub>/ʃuːʃtɪjɛ/</sub> | **şûştibû**<br><sub>شووشتبوو</sub><br><sub>/ʃuːʃtɪbuː/</sub> |
-| 1pl | me | em | **şûştine**<br><sub>شووشتنە</sub><br><sub>/ʃuːʃtɪnɛ/</sub> | **şûştibûn**<br><sub>شووشتبوون</sub><br><sub>/ʃuːʃtɪbuːn/</sub> |
-| 2pl | we | hûn | **şûştine**<br><sub>شووشتنە</sub><br><sub>/ʃuːʃtɪnɛ/</sub> | **şûştibûn**<br><sub>شووشتبوون</sub><br><sub>/ʃuːʃtɪbuːn/</sub> |
-| 3pl | wan | ew | **şûştine**<br><sub>شووشتنە</sub><br><sub>/ʃuːʃtɪnɛ/</sub> | **şûştibûn**<br><sub>شووشتبوون</sub><br><sub>/ʃuːʃtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **şûştime**<br><sub>شووشتمە</sub><br><sub>/ʃuːʃtɪmɛ/</sub> | **neşûştime**<br><sub>نەشووشتمە</sub><br><sub>/nɛʃuːʃtɪmɛ/</sub> | **şûştibûm**<br><sub>شووشتبووم</sub><br><sub>/ʃuːʃtɪbuːm/</sub> | **neşûştibûm**<br><sub>نەشووشتبووم</sub><br><sub>/nɛʃuːʃtɪbuːm/</sub> |
+| 2sg | te | tu | **şûştiye**<br><sub>شووشتیە</sub><br><sub>/ʃuːʃtɪjɛ/</sub> | **neşûştiye**<br><sub>نەشووشتیە</sub><br><sub>/nɛʃuːʃtɪjɛ/</sub> | **şûştibûyî**<br><sub>شووشتبوویی</sub><br><sub>/ʃuːʃtɪbuːjiː/</sub> | **neşûştibûyî**<br><sub>نەشووشتبوویی</sub><br><sub>/nɛʃuːʃtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **şûştiye**<br><sub>شووشتیە</sub><br><sub>/ʃuːʃtɪjɛ/</sub> | **neşûştiye**<br><sub>نەشووشتیە</sub><br><sub>/nɛʃuːʃtɪjɛ/</sub> | **şûştibû**<br><sub>شووشتبوو</sub><br><sub>/ʃuːʃtɪbuː/</sub> | **neşûştibû**<br><sub>نەشووشتبوو</sub><br><sub>/nɛʃuːʃtɪbuː/</sub> |
+| 1pl | me | em | **şûştine**<br><sub>شووشتنە</sub><br><sub>/ʃuːʃtɪnɛ/</sub> | **neşûştine**<br><sub>نەشووشتنە</sub><br><sub>/nɛʃuːʃtɪnɛ/</sub> | **şûştibûn**<br><sub>شووشتبوون</sub><br><sub>/ʃuːʃtɪbuːn/</sub> | **neşûştibûn**<br><sub>نەشووشتبوون</sub><br><sub>/nɛʃuːʃtɪbuːn/</sub> |
+| 2pl | we | hûn | **şûştine**<br><sub>شووشتنە</sub><br><sub>/ʃuːʃtɪnɛ/</sub> | **neşûştine**<br><sub>نەشووشتنە</sub><br><sub>/nɛʃuːʃtɪnɛ/</sub> | **şûştibûn**<br><sub>شووشتبوون</sub><br><sub>/ʃuːʃtɪbuːn/</sub> | **neşûştibûn**<br><sub>نەشووشتبوون</sub><br><sub>/nɛʃuːʃtɪbuːn/</sub> |
+| 3pl | wan | ew | **şûştine**<br><sub>شووشتنە</sub><br><sub>/ʃuːʃtɪnɛ/</sub> | **neşûştine**<br><sub>نەشووشتنە</sub><br><sub>/nɛʃuːʃtɪnɛ/</sub> | **şûştibûn**<br><sub>شووشتبوون</sub><br><sub>/ʃuːʃtɪbuːn/</sub> | **neşûştibûn**<br><sub>نەشووشتبوون</sub><br><sub>/nɛʃuːʃtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*şûştin* (شووشتن) “to wash” — present stem **şo**, past stem **şûşt**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bişûştibim**<br><sub>بشووشتبم</sub><br><sub>/bɪʃuːʃtɪbɯm/</sub> |
+| 2sg | tu | **bişûştibî**<br><sub>بشووشتبی</sub><br><sub>/bɪʃuːʃtɪbiː/</sub> |
+| 3sg | ew | **bişûştibe**<br><sub>بشووشتبە</sub><br><sub>/bɪʃuːʃtɪbɛ/</sub> |
+| 1pl | em | **bişûştibin**<br><sub>بشووشتبن</sub><br><sub>/bɪʃuːʃtɪbɯn/</sub> |
+| 2pl | hûn | **bişûştibin**<br><sub>بشووشتبن</sub><br><sub>/bɪʃuːʃtɪbɯn/</sub> |
+| 3pl | ew | **bişûştibin**<br><sub>بشووشتبن</sub><br><sub>/bɪʃuːʃtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*şûştin* (شووشتن) “to wash” — present stem **şo**, past stem **şûşt**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **neşûştibim**<br><sub>نەشووشتبم</sub><br><sub>/nɛʃuːʃtɪbɯm/</sub> |
+| 2sg | tu | **neşûştibî**<br><sub>نەشووشتبی</sub><br><sub>/nɛʃuːʃtɪbiː/</sub> |
+| 3sg | ew | **neşûştibe**<br><sub>نەشووشتبە</sub><br><sub>/nɛʃuːʃtɪbɛ/</sub> |
+| 1pl | em | **neşûştibin**<br><sub>نەشووشتبن</sub><br><sub>/nɛʃuːʃtɪbɯn/</sub> |
+| 2pl | hûn | **neşûştibin**<br><sub>نەشووشتبن</sub><br><sub>/nɛʃuːʃtɪbɯn/</sub> |
+| 3pl | ew | **neşûştibin**<br><sub>نەشووشتبن</sub><br><sub>/nɛʃuːʃtɪbɯn/</sub> |
 
 ## Imperative
 

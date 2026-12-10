@@ -6,78 +6,79 @@
 |---|---|
 | infinitive | **هەڵسان** (hellsan) /hæɫsaːn/ |
 | meaning | to get up, to rise |
-| present stem | **هەڵس** |
-| past stem | **هەڵسا** |
+| present stem | **س** |
+| past stem | **سا** |
 | transitivity | intransitive |
+| preverb | **هەڵ** |
 
 ## Present-stem forms
 
-*هەڵسان* (hellsan) “to get up, to rise” — present stem **هەڵس**, past stem **هەڵسا**, intransitive
+*هەڵسان* (hellsan) “to get up, to rise” — present stem **س**, past stem **سا**, intransitive, preverb **هەڵ**
 
 | person | pronoun | Present | Present negative |
 |---|---|---|---|
-| 1sg | من | **دەهەڵسم**<br><sub>dehellsim</sub><br><sub>/dæhæɫs(ɯ)m/</sub> | **ناهەڵسم**<br><sub>nahellsim</sub><br><sub>/naːhæɫs(ɯ)m/</sub> |
-| 2sg | تۆ | **دەهەڵسیت**<br><sub>dehellsît</sub><br><sub>/dæhæɫsiːt/</sub> | **ناهەڵسیت**<br><sub>nahellsît</sub><br><sub>/naːhæɫsiːt/</sub> |
-| 3sg | ئەو | **دەهەڵسێت**<br><sub>dehellsêt</sub><br><sub>/dæhæɫseːt/</sub> | **ناهەڵسێت**<br><sub>nahellsêt</sub><br><sub>/naːhæɫseːt/</sub> |
-| 1pl | ئێمە | **دەهەڵسین**<br><sub>dehellsîn</sub><br><sub>/dæhæɫsiːn/</sub> | **ناهەڵسین**<br><sub>nahellsîn</sub><br><sub>/naːhæɫsiːn/</sub> |
-| 2pl | ئێوە | **دەهەڵسن**<br><sub>dehellsin</sub><br><sub>/dæhæɫs(ɯ)n/</sub> | **ناهەڵسن**<br><sub>nahellsin</sub><br><sub>/naːhæɫs(ɯ)n/</sub> |
-| 3pl | ئەوان | **دەهەڵسن**<br><sub>dehellsin</sub><br><sub>/dæhæɫs(ɯ)n/</sub> | **ناهەڵسن**<br><sub>nahellsin</sub><br><sub>/naːhæɫs(ɯ)n/</sub> |
+| 1sg | من | **هەڵدەسم**<br><sub>helldesim</sub><br><sub>/hæɫdæs(ɯ)m/</sub> | **هەڵناسم**<br><sub>hellnasim</sub><br><sub>/hæɫnaːs(ɯ)m/</sub> |
+| 2sg | تۆ | **هەڵدەسیت**<br><sub>helldesît</sub><br><sub>/hæɫdæsiːt/</sub> | **هەڵناسیت**<br><sub>hellnasît</sub><br><sub>/hæɫnaːsiːt/</sub> |
+| 3sg | ئەو | **هەڵدەسێت**<br><sub>helldesêt</sub><br><sub>/hæɫdæseːt/</sub> | **هەڵناسێت**<br><sub>hellnasêt</sub><br><sub>/hæɫnaːseːt/</sub> |
+| 1pl | ئێمە | **هەڵدەسین**<br><sub>helldesîn</sub><br><sub>/hæɫdæsiːn/</sub> | **هەڵناسین**<br><sub>hellnasîn</sub><br><sub>/hæɫnaːsiːn/</sub> |
+| 2pl | ئێوە | **هەڵدەسن**<br><sub>helldesin</sub><br><sub>/hæɫdæs(ɯ)n/</sub> | **هەڵناسن**<br><sub>hellnasin</sub><br><sub>/hæɫnaːs(ɯ)n/</sub> |
+| 3pl | ئەوان | **هەڵدەسن**<br><sub>helldesin</sub><br><sub>/hæɫdæs(ɯ)n/</sub> | **هەڵناسن**<br><sub>hellnasin</sub><br><sub>/hæɫnaːs(ɯ)n/</sub> |
 
 ## Subjunctive
 
-*هەڵسان* (hellsan) “to get up, to rise” — present stem **هەڵس**, past stem **هەڵسا**, intransitive
+*هەڵسان* (hellsan) “to get up, to rise” — present stem **س**, past stem **سا**, intransitive, preverb **هەڵ**
 
 | person | pronoun | Subjunctive | Subjunctive negative |
 |---|---|---|---|
-| 1sg | من | **بهەڵسم**<br><sub>bihellsim</sub><br><sub>/b(ɯ)hæɫs(ɯ)m/</sub> | **نەهەڵسم**<br><sub>nehellsim</sub><br><sub>/næhæɫs(ɯ)m/</sub> |
-| 2sg | تۆ | **بهەڵسیت**<br><sub>bihellsît</sub><br><sub>/b(ɯ)hæɫsiːt/</sub> | **نەهەڵسیت**<br><sub>nehellsît</sub><br><sub>/næhæɫsiːt/</sub> |
-| 3sg | ئەو | **بهەڵسێت**<br><sub>bihellsêt</sub><br><sub>/b(ɯ)hæɫseːt/</sub> | **نەهەڵسێت**<br><sub>nehellsêt</sub><br><sub>/næhæɫseːt/</sub> |
-| 1pl | ئێمە | **بهەڵسین**<br><sub>bihellsîn</sub><br><sub>/b(ɯ)hæɫsiːn/</sub> | **نەهەڵسین**<br><sub>nehellsîn</sub><br><sub>/næhæɫsiːn/</sub> |
-| 2pl | ئێوە | **بهەڵسن**<br><sub>bihellsin</sub><br><sub>/b(ɯ)hæɫs(ɯ)n/</sub> | **نەهەڵسن**<br><sub>nehellsin</sub><br><sub>/næhæɫs(ɯ)n/</sub> |
-| 3pl | ئەوان | **بهەڵسن**<br><sub>bihellsin</sub><br><sub>/b(ɯ)hæɫs(ɯ)n/</sub> | **نەهەڵسن**<br><sub>nehellsin</sub><br><sub>/næhæɫs(ɯ)n/</sub> |
+| 1sg | من | **هەڵبسم**<br><sub>hellbisim</sub><br><sub>/hæɫb(ɯ)s(ɯ)m/</sub> | **هەڵنەسم**<br><sub>hellnesim</sub><br><sub>/hæɫnæs(ɯ)m/</sub> |
+| 2sg | تۆ | **هەڵبسیت**<br><sub>hellbisît</sub><br><sub>/hæɫb(ɯ)siːt/</sub> | **هەڵنەسیت**<br><sub>hellnesît</sub><br><sub>/hæɫnæsiːt/</sub> |
+| 3sg | ئەو | **هەڵبسێت**<br><sub>hellbisêt</sub><br><sub>/hæɫb(ɯ)seːt/</sub> | **هەڵنەسێت**<br><sub>hellnesêt</sub><br><sub>/hæɫnæseːt/</sub> |
+| 1pl | ئێمە | **هەڵبسین**<br><sub>hellbisîn</sub><br><sub>/hæɫb(ɯ)siːn/</sub> | **هەڵنەسین**<br><sub>hellnesîn</sub><br><sub>/hæɫnæsiːn/</sub> |
+| 2pl | ئێوە | **هەڵبسن**<br><sub>hellbisin</sub><br><sub>/hæɫb(ɯ)s(ɯ)n/</sub> | **هەڵنەسن**<br><sub>hellnesin</sub><br><sub>/hæɫnæs(ɯ)n/</sub> |
+| 3pl | ئەوان | **هەڵبسن**<br><sub>hellbisin</sub><br><sub>/hæɫb(ɯ)s(ɯ)n/</sub> | **هەڵنەسن**<br><sub>hellnesin</sub><br><sub>/hæɫnæs(ɯ)n/</sub> |
 
 ## Simple past
 
-*هەڵسان* (hellsan) “to get up, to rise” — present stem **هەڵس**, past stem **هەڵسا**, intransitive
+*هەڵسان* (hellsan) “to get up, to rise” — present stem **س**, past stem **سا**, intransitive, preverb **هەڵ**
 
 | person | pronoun | Simple past | Past negative |
 |---|---|---|---|
-| 1sg | من | **هەڵسام**<br><sub>hellsam</sub><br><sub>/hæɫsaːm/</sub> | **نەهەڵسام**<br><sub>nehellsam</sub><br><sub>/næhæɫsaːm/</sub> |
-| 2sg | تۆ | **هەڵسایت**<br><sub>hellsayt</sub><br><sub>/hæɫsaːjt/</sub> | **نەهەڵسایت**<br><sub>nehellsayt</sub><br><sub>/næhæɫsaːjt/</sub> |
-| 3sg | ئەو | **هەڵسا**<br><sub>hellsa</sub><br><sub>/hæɫsaː/</sub> | **نەهەڵسا**<br><sub>nehellsa</sub><br><sub>/næhæɫsaː/</sub> |
-| 1pl | ئێمە | **هەڵساین**<br><sub>hellsayn</sub><br><sub>/hæɫsaːjn/</sub> | **نەهەڵساین**<br><sub>nehellsayn</sub><br><sub>/næhæɫsaːjn/</sub> |
-| 2pl | ئێوە | **هەڵسان**<br><sub>hellsan</sub><br><sub>/hæɫsaːn/</sub> | **نەهەڵسان**<br><sub>nehellsan</sub><br><sub>/næhæɫsaːn/</sub> |
-| 3pl | ئەوان | **هەڵسان**<br><sub>hellsan</sub><br><sub>/hæɫsaːn/</sub> | **نەهەڵسان**<br><sub>nehellsan</sub><br><sub>/næhæɫsaːn/</sub> |
+| 1sg | من | **هەڵسام**<br><sub>hellsam</sub><br><sub>/hæɫsaːm/</sub> | **هەڵنەسام**<br><sub>hellnesam</sub><br><sub>/hæɫnæsaːm/</sub> |
+| 2sg | تۆ | **هەڵسایت**<br><sub>hellsayt</sub><br><sub>/hæɫsaːjt/</sub> | **هەڵنەسایت**<br><sub>hellnesayt</sub><br><sub>/hæɫnæsaːjt/</sub> |
+| 3sg | ئەو | **هەڵسا**<br><sub>hellsa</sub><br><sub>/hæɫsaː/</sub> | **هەڵنەسا**<br><sub>hellnesa</sub><br><sub>/hæɫnæsaː/</sub> |
+| 1pl | ئێمە | **هەڵساین**<br><sub>hellsayn</sub><br><sub>/hæɫsaːjn/</sub> | **هەڵنەساین**<br><sub>hellnesayn</sub><br><sub>/hæɫnæsaːjn/</sub> |
+| 2pl | ئێوە | **هەڵسان**<br><sub>hellsan</sub><br><sub>/hæɫsaːn/</sub> | **هەڵنەسان**<br><sub>hellnesan</sub><br><sub>/hæɫnæsaːn/</sub> |
+| 3pl | ئەوان | **هەڵسان**<br><sub>hellsan</sub><br><sub>/hæɫsaːn/</sub> | **هەڵنەسان**<br><sub>hellnesan</sub><br><sub>/hæɫnæsaːn/</sub> |
 
 ## Past progressive
 
-*هەڵسان* (hellsan) “to get up, to rise” — present stem **هەڵس**, past stem **هەڵسا**, intransitive
+*هەڵسان* (hellsan) “to get up, to rise” — present stem **س**, past stem **سا**, intransitive, preverb **هەڵ**
 
 | person | pronoun | Past progressive | Past progressive negative |
 |---|---|---|---|
-| 1sg | من | **دەهەڵسام**<br><sub>dehellsam</sub><br><sub>/dæhæɫsaːm/</sub> | **نەدەهەڵسام**<br><sub>nedehellsam</sub><br><sub>/nædæhæɫsaːm/</sub> |
-| 2sg | تۆ | **دەهەڵسایت**<br><sub>dehellsayt</sub><br><sub>/dæhæɫsaːjt/</sub> | **نەدەهەڵسایت**<br><sub>nedehellsayt</sub><br><sub>/nædæhæɫsaːjt/</sub> |
-| 3sg | ئەو | **دەهەڵسا**<br><sub>dehellsa</sub><br><sub>/dæhæɫsaː/</sub> | **نەدەهەڵسا**<br><sub>nedehellsa</sub><br><sub>/nædæhæɫsaː/</sub> |
-| 1pl | ئێمە | **دەهەڵساین**<br><sub>dehellsayn</sub><br><sub>/dæhæɫsaːjn/</sub> | **نەدەهەڵساین**<br><sub>nedehellsayn</sub><br><sub>/nædæhæɫsaːjn/</sub> |
-| 2pl | ئێوە | **دەهەڵسان**<br><sub>dehellsan</sub><br><sub>/dæhæɫsaːn/</sub> | **نەدەهەڵسان**<br><sub>nedehellsan</sub><br><sub>/nædæhæɫsaːn/</sub> |
-| 3pl | ئەوان | **دەهەڵسان**<br><sub>dehellsan</sub><br><sub>/dæhæɫsaːn/</sub> | **نەدەهەڵسان**<br><sub>nedehellsan</sub><br><sub>/nædæhæɫsaːn/</sub> |
+| 1sg | من | **هەڵدەسام**<br><sub>helldesam</sub><br><sub>/hæɫdæsaːm/</sub> | **هەڵنەدەسام**<br><sub>hellnedesam</sub><br><sub>/hæɫnædæsaːm/</sub> |
+| 2sg | تۆ | **هەڵدەسایت**<br><sub>helldesayt</sub><br><sub>/hæɫdæsaːjt/</sub> | **هەڵنەدەسایت**<br><sub>hellnedesayt</sub><br><sub>/hæɫnædæsaːjt/</sub> |
+| 3sg | ئەو | **هەڵدەسا**<br><sub>helldesa</sub><br><sub>/hæɫdæsaː/</sub> | **هەڵنەدەسا**<br><sub>hellnedesa</sub><br><sub>/hæɫnædæsaː/</sub> |
+| 1pl | ئێمە | **هەڵدەساین**<br><sub>helldesayn</sub><br><sub>/hæɫdæsaːjn/</sub> | **هەڵنەدەساین**<br><sub>hellnedesayn</sub><br><sub>/hæɫnædæsaːjn/</sub> |
+| 2pl | ئێوە | **هەڵدەسان**<br><sub>helldesan</sub><br><sub>/hæɫdæsaːn/</sub> | **هەڵنەدەسان**<br><sub>hellnedesan</sub><br><sub>/hæɫnædæsaːn/</sub> |
+| 3pl | ئەوان | **هەڵدەسان**<br><sub>helldesan</sub><br><sub>/hæɫdæsaːn/</sub> | **هەڵنەدەسان**<br><sub>hellnedesan</sub><br><sub>/hæɫnædæsaːn/</sub> |
 
 ## Perfect tenses
 
-*هەڵسان* (hellsan) “to get up, to rise” — present stem **هەڵس**, past stem **هەڵسا**, intransitive
+*هەڵسان* (hellsan) “to get up, to rise” — present stem **س**, past stem **سا**, intransitive, preverb **هەڵ**
 
 | person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
 |---|---|---|---|---|---|
-| 1sg | من | **هەڵساومە**<br><sub>hellsawme</sub><br><sub>/hæɫsaːwmæ/</sub> | **نەهەڵساومە**<br><sub>nehellsawme</sub><br><sub>/næhæɫsaːwmæ/</sub> | **هەڵسابووم**<br><sub>hellsabûm</sub><br><sub>/hæɫsaːbuːm/</sub> | **نەهەڵسابووم**<br><sub>nehellsabûm</sub><br><sub>/næhæɫsaːbuːm/</sub> |
-| 2sg | تۆ | **هەڵساویتە**<br><sub>hellsawîte</sub><br><sub>/hæɫsaːwiːtæ/</sub> | **نەهەڵساویتە**<br><sub>nehellsawîte</sub><br><sub>/næhæɫsaːwiːtæ/</sub> | **هەڵسابوویت**<br><sub>hellsabûyt</sub><br><sub>/hæɫsaːbuːjt/</sub> | **نەهەڵسابوویت**<br><sub>nehellsabûyt</sub><br><sub>/næhæɫsaːbuːjt/</sub> |
-| 3sg | ئەو | **هەڵساوە**<br><sub>hellsawe</sub><br><sub>/hæɫsaːwæ/</sub> | **نەهەڵساوە**<br><sub>nehellsawe</sub><br><sub>/næhæɫsaːwæ/</sub> | **هەڵسابوو**<br><sub>hellsabû</sub><br><sub>/hæɫsaːbuː/</sub> | **نەهەڵسابوو**<br><sub>nehellsabû</sub><br><sub>/næhæɫsaːbuː/</sub> |
-| 1pl | ئێمە | **هەڵساوینە**<br><sub>hellsawîne</sub><br><sub>/hæɫsaːwiːnæ/</sub> | **نەهەڵساوینە**<br><sub>nehellsawîne</sub><br><sub>/næhæɫsaːwiːnæ/</sub> | **هەڵسابووین**<br><sub>hellsabûyn</sub><br><sub>/hæɫsaːbuːjn/</sub> | **نەهەڵسابووین**<br><sub>nehellsabûyn</sub><br><sub>/næhæɫsaːbuːjn/</sub> |
-| 2pl | ئێوە | **هەڵساونە**<br><sub>hellsawne</sub><br><sub>/hæɫsaːwnæ/</sub> | **نەهەڵساونە**<br><sub>nehellsawne</sub><br><sub>/næhæɫsaːwnæ/</sub> | **هەڵسابوون**<br><sub>hellsabûn</sub><br><sub>/hæɫsaːbuːn/</sub> | **نەهەڵسابوون**<br><sub>nehellsabûn</sub><br><sub>/næhæɫsaːbuːn/</sub> |
-| 3pl | ئەوان | **هەڵساونە**<br><sub>hellsawne</sub><br><sub>/hæɫsaːwnæ/</sub> | **نەهەڵساونە**<br><sub>nehellsawne</sub><br><sub>/næhæɫsaːwnæ/</sub> | **هەڵسابوون**<br><sub>hellsabûn</sub><br><sub>/hæɫsaːbuːn/</sub> | **نەهەڵسابوون**<br><sub>nehellsabûn</sub><br><sub>/næhæɫsaːbuːn/</sub> |
+| 1sg | من | **هەڵساومە**<br><sub>hellsawme</sub><br><sub>/hæɫsaːwmæ/</sub> | **هەڵنەساومە**<br><sub>hellnesawme</sub><br><sub>/hæɫnæsaːwmæ/</sub> | **هەڵسابووم**<br><sub>hellsabûm</sub><br><sub>/hæɫsaːbuːm/</sub> | **هەڵنەسابووم**<br><sub>hellnesabûm</sub><br><sub>/hæɫnæsaːbuːm/</sub> |
+| 2sg | تۆ | **هەڵساویتە**<br><sub>hellsawîte</sub><br><sub>/hæɫsaːwiːtæ/</sub> | **هەڵنەساویتە**<br><sub>hellnesawîte</sub><br><sub>/hæɫnæsaːwiːtæ/</sub> | **هەڵسابوویت**<br><sub>hellsabûyt</sub><br><sub>/hæɫsaːbuːjt/</sub> | **هەڵنەسابوویت**<br><sub>hellnesabûyt</sub><br><sub>/hæɫnæsaːbuːjt/</sub> |
+| 3sg | ئەو | **هەڵساوە**<br><sub>hellsawe</sub><br><sub>/hæɫsaːwæ/</sub> | **هەڵنەساوە**<br><sub>hellnesawe</sub><br><sub>/hæɫnæsaːwæ/</sub> | **هەڵسابوو**<br><sub>hellsabû</sub><br><sub>/hæɫsaːbuː/</sub> | **هەڵنەسابوو**<br><sub>hellnesabû</sub><br><sub>/hæɫnæsaːbuː/</sub> |
+| 1pl | ئێمە | **هەڵساوینە**<br><sub>hellsawîne</sub><br><sub>/hæɫsaːwiːnæ/</sub> | **هەڵنەساوینە**<br><sub>hellnesawîne</sub><br><sub>/hæɫnæsaːwiːnæ/</sub> | **هەڵسابووین**<br><sub>hellsabûyn</sub><br><sub>/hæɫsaːbuːjn/</sub> | **هەڵنەسابووین**<br><sub>hellnesabûyn</sub><br><sub>/hæɫnæsaːbuːjn/</sub> |
+| 2pl | ئێوە | **هەڵساونە**<br><sub>hellsawne</sub><br><sub>/hæɫsaːwnæ/</sub> | **هەڵنەساونە**<br><sub>hellnesawne</sub><br><sub>/hæɫnæsaːwnæ/</sub> | **هەڵسابوون**<br><sub>hellsabûn</sub><br><sub>/hæɫsaːbuːn/</sub> | **هەڵنەسابوون**<br><sub>hellnesabûn</sub><br><sub>/hæɫnæsaːbuːn/</sub> |
+| 3pl | ئەوان | **هەڵساونە**<br><sub>hellsawne</sub><br><sub>/hæɫsaːwnæ/</sub> | **هەڵنەساونە**<br><sub>hellnesawne</sub><br><sub>/hæɫnæsaːwnæ/</sub> | **هەڵسابوون**<br><sub>hellsabûn</sub><br><sub>/hæɫsaːbuːn/</sub> | **هەڵنەسابوون**<br><sub>hellnesabûn</sub><br><sub>/hæɫnæsaːbuːn/</sub> |
 
 ## Past subjunctive
 
-*هەڵسان* (hellsan) “to get up, to rise” — present stem **هەڵس**, past stem **هەڵسا**, intransitive
+*هەڵسان* (hellsan) “to get up, to rise” — present stem **س**, past stem **سا**, intransitive, preverb **هەڵ**
 
 | person | pronoun | Past subjunctive | Perfect subjunctive | Past perfect subjunctive |
 |---|---|---|---|---|
@@ -90,25 +91,25 @@
 
 ## Past subjunctive negative
 
-*هەڵسان* (hellsan) “to get up, to rise” — present stem **هەڵس**, past stem **هەڵسا**, intransitive
+*هەڵسان* (hellsan) “to get up, to rise” — present stem **س**, past stem **سا**, intransitive, preverb **هەڵ**
 
 | person | pronoun | Past subjunctive negative | Perfect subjunctive negative | Past perfect subjunctive negative |
 |---|---|---|---|---|
-| 1sg | من | **نەهەڵسابام**<br><sub>nehellsabam</sub><br><sub>/næhæɫsaːbaːm/</sub> | **نەهەڵسابێتم**<br><sub>nehellsabêtim</sub><br><sub>/næhæɫsaːbeːt(ɯ)m/</sub> | **نەهەڵسابووبام**<br><sub>nehellsabûbam</sub><br><sub>/næhæɫsaːbuːbaːm/</sub> |
-| 2sg | تۆ | **نەهەڵسابایت**<br><sub>nehellsabayt</sub><br><sub>/næhæɫsaːbaːjt/</sub> | **نەهەڵسابێتیت**<br><sub>nehellsabêtît</sub><br><sub>/næhæɫsaːbeːtiːt/</sub> | **نەهەڵسابووبایت**<br><sub>nehellsabûbayt</sub><br><sub>/næhæɫsaːbuːbaːjt/</sub> |
-| 3sg | ئەو | **نەهەڵسابا**<br><sub>nehellsaba</sub><br><sub>/næhæɫsaːbaː/</sub> | **نەهەڵسابێت**<br><sub>nehellsabêt</sub><br><sub>/næhæɫsaːbeːt/</sub> | **نەهەڵسابووبا**<br><sub>nehellsabûba</sub><br><sub>/næhæɫsaːbuːbaː/</sub> |
-| 1pl | ئێمە | **نەهەڵساباین**<br><sub>nehellsabayn</sub><br><sub>/næhæɫsaːbaːjn/</sub> | **نەهەڵسابێتین**<br><sub>nehellsabêtîn</sub><br><sub>/næhæɫsaːbeːtiːn/</sub> | **نەهەڵسابووباین**<br><sub>nehellsabûbayn</sub><br><sub>/næhæɫsaːbuːbaːjn/</sub> |
-| 2pl | ئێوە | **نەهەڵسابان**<br><sub>nehellsaban</sub><br><sub>/næhæɫsaːbaːn/</sub> | **نەهەڵسابێتن**<br><sub>nehellsabêtin</sub><br><sub>/næhæɫsaːbeːt(ɯ)n/</sub> | **نەهەڵسابووبان**<br><sub>nehellsabûban</sub><br><sub>/næhæɫsaːbuːbaːn/</sub> |
-| 3pl | ئەوان | **نەهەڵسابان**<br><sub>nehellsaban</sub><br><sub>/næhæɫsaːbaːn/</sub> | **نەهەڵسابێتن**<br><sub>nehellsabêtin</sub><br><sub>/næhæɫsaːbeːt(ɯ)n/</sub> | **نەهەڵسابووبان**<br><sub>nehellsabûban</sub><br><sub>/næhæɫsaːbuːbaːn/</sub> |
+| 1sg | من | **هەڵنەسابام**<br><sub>hellnesabam</sub><br><sub>/hæɫnæsaːbaːm/</sub> | **هەڵنەسابێتم**<br><sub>hellnesabêtim</sub><br><sub>/hæɫnæsaːbeːt(ɯ)m/</sub> | **هەڵنەسابووبام**<br><sub>hellnesabûbam</sub><br><sub>/hæɫnæsaːbuːbaːm/</sub> |
+| 2sg | تۆ | **هەڵنەسابایت**<br><sub>hellnesabayt</sub><br><sub>/hæɫnæsaːbaːjt/</sub> | **هەڵنەسابێتیت**<br><sub>hellnesabêtît</sub><br><sub>/hæɫnæsaːbeːtiːt/</sub> | **هەڵنەسابووبایت**<br><sub>hellnesabûbayt</sub><br><sub>/hæɫnæsaːbuːbaːjt/</sub> |
+| 3sg | ئەو | **هەڵنەسابا**<br><sub>hellnesaba</sub><br><sub>/hæɫnæsaːbaː/</sub> | **هەڵنەسابێت**<br><sub>hellnesabêt</sub><br><sub>/hæɫnæsaːbeːt/</sub> | **هەڵنەسابووبا**<br><sub>hellnesabûba</sub><br><sub>/hæɫnæsaːbuːbaː/</sub> |
+| 1pl | ئێمە | **هەڵنەساباین**<br><sub>hellnesabayn</sub><br><sub>/hæɫnæsaːbaːjn/</sub> | **هەڵنەسابێتین**<br><sub>hellnesabêtîn</sub><br><sub>/hæɫnæsaːbeːtiːn/</sub> | **هەڵنەسابووباین**<br><sub>hellnesabûbayn</sub><br><sub>/hæɫnæsaːbuːbaːjn/</sub> |
+| 2pl | ئێوە | **هەڵنەسابان**<br><sub>hellnesaban</sub><br><sub>/hæɫnæsaːbaːn/</sub> | **هەڵنەسابێتن**<br><sub>hellnesabêtin</sub><br><sub>/hæɫnæsaːbeːt(ɯ)n/</sub> | **هەڵنەسابووبان**<br><sub>hellnesabûban</sub><br><sub>/hæɫnæsaːbuːbaːn/</sub> |
+| 3pl | ئەوان | **هەڵنەسابان**<br><sub>hellnesaban</sub><br><sub>/hæɫnæsaːbaːn/</sub> | **هەڵنەسابێتن**<br><sub>hellnesabêtin</sub><br><sub>/hæɫnæsaːbeːt(ɯ)n/</sub> | **هەڵنەسابووبان**<br><sub>hellnesabûban</sub><br><sub>/hæɫnæsaːbuːbaːn/</sub> |
 
 ## Imperative
 
-*هەڵسان* (hellsan) “to get up, to rise” — present stem **هەڵس**, past stem **هەڵسا**, intransitive
+*هەڵسان* (hellsan) “to get up, to rise” — present stem **س**, past stem **سا**, intransitive, preverb **هەڵ**
 
 | person | pronoun | Imperative | Prohibitive |
 |---|---|---|---|
-| 2sg | تۆ | **بهەڵسە**<br><sub>bihellse</sub><br><sub>/b(ɯ)hæɫsæ/</sub> | **مەهەڵسە**<br><sub>mehellse</sub><br><sub>/mæhæɫsæ/</sub> |
-| 2pl | ئێوە | **بهەڵسن**<br><sub>bihellsin</sub><br><sub>/b(ɯ)hæɫs(ɯ)n/</sub> | **مەهەڵسن**<br><sub>mehellsin</sub><br><sub>/mæhæɫs(ɯ)n/</sub> |
+| 2sg | تۆ | **هەڵبسە**<br><sub>hellbise</sub><br><sub>/hæɫb(ɯ)sæ/</sub> | **هەڵمەسە**<br><sub>hellmese</sub><br><sub>/hæɫmæsæ/</sub> |
+| 2pl | ئێوە | **هەڵبسن**<br><sub>hellbisin</sub><br><sub>/hæɫb(ɯ)s(ɯ)n/</sub> | **هەڵمەسن**<br><sub>hellmesin</sub><br><sub>/hæɫmæs(ɯ)n/</sub> |
 
 ## Other forms
 

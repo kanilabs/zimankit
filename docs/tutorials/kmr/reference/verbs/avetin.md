@@ -70,16 +70,42 @@
 
 *avêtin* (ئاڤێتن) “to throw” — present stem **avêj**, past stem **avêt**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **avêtime**<br><sub>ئاڤێتمە</sub><br><sub>/aːveːtɪmɛ/</sub> | **avêtibûm**<br><sub>ئاڤێتبووم</sub><br><sub>/aːveːtɪbuːm/</sub> |
-| 2sg | te | tu | **avêtiyî**<br><sub>ئاڤێتیی</sub><br><sub>/aːveːtɪjiː/</sub> | **avêtibûyî**<br><sub>ئاڤێتبوویی</sub><br><sub>/aːveːtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **avêtiye**<br><sub>ئاڤێتیە</sub><br><sub>/aːveːtɪjɛ/</sub> | **avêtibû**<br><sub>ئاڤێتبوو</sub><br><sub>/aːveːtɪbuː/</sub> |
-| 1pl | me | em | **avêtine**<br><sub>ئاڤێتنە</sub><br><sub>/aːveːtɪnɛ/</sub> | **avêtibûn**<br><sub>ئاڤێتبوون</sub><br><sub>/aːveːtɪbuːn/</sub> |
-| 2pl | we | hûn | **avêtine**<br><sub>ئاڤێتنە</sub><br><sub>/aːveːtɪnɛ/</sub> | **avêtibûn**<br><sub>ئاڤێتبوون</sub><br><sub>/aːveːtɪbuːn/</sub> |
-| 3pl | wan | ew | **avêtine**<br><sub>ئاڤێتنە</sub><br><sub>/aːveːtɪnɛ/</sub> | **avêtibûn**<br><sub>ئاڤێتبوون</sub><br><sub>/aːveːtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **avêtime**<br><sub>ئاڤێتمە</sub><br><sub>/aːveːtɪmɛ/</sub> | **neavêtime**<br><sub>نەئاڤێتمە</sub><br><sub>/nɛaːveːtɪmɛ/</sub> | **avêtibûm**<br><sub>ئاڤێتبووم</sub><br><sub>/aːveːtɪbuːm/</sub> | **neavêtibûm**<br><sub>نەئاڤێتبووم</sub><br><sub>/nɛaːveːtɪbuːm/</sub> |
+| 2sg | te | tu | **avêtiye**<br><sub>ئاڤێتیە</sub><br><sub>/aːveːtɪjɛ/</sub> | **neavêtiye**<br><sub>نەئاڤێتیە</sub><br><sub>/nɛaːveːtɪjɛ/</sub> | **avêtibûyî**<br><sub>ئاڤێتبوویی</sub><br><sub>/aːveːtɪbuːjiː/</sub> | **neavêtibûyî**<br><sub>نەئاڤێتبوویی</sub><br><sub>/nɛaːveːtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **avêtiye**<br><sub>ئاڤێتیە</sub><br><sub>/aːveːtɪjɛ/</sub> | **neavêtiye**<br><sub>نەئاڤێتیە</sub><br><sub>/nɛaːveːtɪjɛ/</sub> | **avêtibû**<br><sub>ئاڤێتبوو</sub><br><sub>/aːveːtɪbuː/</sub> | **neavêtibû**<br><sub>نەئاڤێتبوو</sub><br><sub>/nɛaːveːtɪbuː/</sub> |
+| 1pl | me | em | **avêtine**<br><sub>ئاڤێتنە</sub><br><sub>/aːveːtɪnɛ/</sub> | **neavêtine**<br><sub>نەئاڤێتنە</sub><br><sub>/nɛaːveːtɪnɛ/</sub> | **avêtibûn**<br><sub>ئاڤێتبوون</sub><br><sub>/aːveːtɪbuːn/</sub> | **neavêtibûn**<br><sub>نەئاڤێتبوون</sub><br><sub>/nɛaːveːtɪbuːn/</sub> |
+| 2pl | we | hûn | **avêtine**<br><sub>ئاڤێتنە</sub><br><sub>/aːveːtɪnɛ/</sub> | **neavêtine**<br><sub>نەئاڤێتنە</sub><br><sub>/nɛaːveːtɪnɛ/</sub> | **avêtibûn**<br><sub>ئاڤێتبوون</sub><br><sub>/aːveːtɪbuːn/</sub> | **neavêtibûn**<br><sub>نەئاڤێتبوون</sub><br><sub>/nɛaːveːtɪbuːn/</sub> |
+| 3pl | wan | ew | **avêtine**<br><sub>ئاڤێتنە</sub><br><sub>/aːveːtɪnɛ/</sub> | **neavêtine**<br><sub>نەئاڤێتنە</sub><br><sub>/nɛaːveːtɪnɛ/</sub> | **avêtibûn**<br><sub>ئاڤێتبوون</sub><br><sub>/aːveːtɪbuːn/</sub> | **neavêtibûn**<br><sub>نەئاڤێتبوون</sub><br><sub>/nɛaːveːtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*avêtin* (ئاڤێتن) “to throw” — present stem **avêj**, past stem **avêt**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **biavêtibim**<br><sub>بئاڤێتبم</sub><br><sub>/bɪaːveːtɪbɯm/</sub> |
+| 2sg | tu | **biavêtibî**<br><sub>بئاڤێتبی</sub><br><sub>/bɪaːveːtɪbiː/</sub> |
+| 3sg | ew | **biavêtibe**<br><sub>بئاڤێتبە</sub><br><sub>/bɪaːveːtɪbɛ/</sub> |
+| 1pl | em | **biavêtibin**<br><sub>بئاڤێتبن</sub><br><sub>/bɪaːveːtɪbɯn/</sub> |
+| 2pl | hûn | **biavêtibin**<br><sub>بئاڤێتبن</sub><br><sub>/bɪaːveːtɪbɯn/</sub> |
+| 3pl | ew | **biavêtibin**<br><sub>بئاڤێتبن</sub><br><sub>/bɪaːveːtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*avêtin* (ئاڤێتن) “to throw” — present stem **avêj**, past stem **avêt**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **neavêtibim**<br><sub>نەئاڤێتبم</sub><br><sub>/nɛaːveːtɪbɯm/</sub> |
+| 2sg | tu | **neavêtibî**<br><sub>نەئاڤێتبی</sub><br><sub>/nɛaːveːtɪbiː/</sub> |
+| 3sg | ew | **neavêtibe**<br><sub>نەئاڤێتبە</sub><br><sub>/nɛaːveːtɪbɛ/</sub> |
+| 1pl | em | **neavêtibin**<br><sub>نەئاڤێتبن</sub><br><sub>/nɛaːveːtɪbɯn/</sub> |
+| 2pl | hûn | **neavêtibin**<br><sub>نەئاڤێتبن</sub><br><sub>/nɛaːveːtɪbɯn/</sub> |
+| 3pl | ew | **neavêtibin**<br><sub>نەئاڤێتبن</sub><br><sub>/nɛaːveːtɪbɯn/</sub> |
 
 ## Imperative
 

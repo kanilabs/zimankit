@@ -70,16 +70,42 @@
 
 *guhertin* (گوهەرتن) “to change” — present stem **guher**, past stem **guhert**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **guhertime**<br><sub>گوهەرتمە</sub><br><sub>/ɡʊhɛɾtɪmɛ/</sub> | **guhertibûm**<br><sub>گوهەرتبووم</sub><br><sub>/ɡʊhɛɾtɪbuːm/</sub> |
-| 2sg | te | tu | **guhertiyî**<br><sub>گوهەرتیی</sub><br><sub>/ɡʊhɛɾtɪjiː/</sub> | **guhertibûyî**<br><sub>گوهەرتبوویی</sub><br><sub>/ɡʊhɛɾtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **guhertiye**<br><sub>گوهەرتیە</sub><br><sub>/ɡʊhɛɾtɪjɛ/</sub> | **guhertibû**<br><sub>گوهەرتبوو</sub><br><sub>/ɡʊhɛɾtɪbuː/</sub> |
-| 1pl | me | em | **guhertine**<br><sub>گوهەرتنە</sub><br><sub>/ɡʊhɛɾtɪnɛ/</sub> | **guhertibûn**<br><sub>گوهەرتبوون</sub><br><sub>/ɡʊhɛɾtɪbuːn/</sub> |
-| 2pl | we | hûn | **guhertine**<br><sub>گوهەرتنە</sub><br><sub>/ɡʊhɛɾtɪnɛ/</sub> | **guhertibûn**<br><sub>گوهەرتبوون</sub><br><sub>/ɡʊhɛɾtɪbuːn/</sub> |
-| 3pl | wan | ew | **guhertine**<br><sub>گوهەرتنە</sub><br><sub>/ɡʊhɛɾtɪnɛ/</sub> | **guhertibûn**<br><sub>گوهەرتبوون</sub><br><sub>/ɡʊhɛɾtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **guhertime**<br><sub>گوهەرتمە</sub><br><sub>/ɡʊhɛɾtɪmɛ/</sub> | **neguhertime**<br><sub>نەگوهەرتمە</sub><br><sub>/nɛɡʊhɛɾtɪmɛ/</sub> | **guhertibûm**<br><sub>گوهەرتبووم</sub><br><sub>/ɡʊhɛɾtɪbuːm/</sub> | **neguhertibûm**<br><sub>نەگوهەرتبووم</sub><br><sub>/nɛɡʊhɛɾtɪbuːm/</sub> |
+| 2sg | te | tu | **guhertiye**<br><sub>گوهەرتیە</sub><br><sub>/ɡʊhɛɾtɪjɛ/</sub> | **neguhertiye**<br><sub>نەگوهەرتیە</sub><br><sub>/nɛɡʊhɛɾtɪjɛ/</sub> | **guhertibûyî**<br><sub>گوهەرتبوویی</sub><br><sub>/ɡʊhɛɾtɪbuːjiː/</sub> | **neguhertibûyî**<br><sub>نەگوهەرتبوویی</sub><br><sub>/nɛɡʊhɛɾtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **guhertiye**<br><sub>گوهەرتیە</sub><br><sub>/ɡʊhɛɾtɪjɛ/</sub> | **neguhertiye**<br><sub>نەگوهەرتیە</sub><br><sub>/nɛɡʊhɛɾtɪjɛ/</sub> | **guhertibû**<br><sub>گوهەرتبوو</sub><br><sub>/ɡʊhɛɾtɪbuː/</sub> | **neguhertibû**<br><sub>نەگوهەرتبوو</sub><br><sub>/nɛɡʊhɛɾtɪbuː/</sub> |
+| 1pl | me | em | **guhertine**<br><sub>گوهەرتنە</sub><br><sub>/ɡʊhɛɾtɪnɛ/</sub> | **neguhertine**<br><sub>نەگوهەرتنە</sub><br><sub>/nɛɡʊhɛɾtɪnɛ/</sub> | **guhertibûn**<br><sub>گوهەرتبوون</sub><br><sub>/ɡʊhɛɾtɪbuːn/</sub> | **neguhertibûn**<br><sub>نەگوهەرتبوون</sub><br><sub>/nɛɡʊhɛɾtɪbuːn/</sub> |
+| 2pl | we | hûn | **guhertine**<br><sub>گوهەرتنە</sub><br><sub>/ɡʊhɛɾtɪnɛ/</sub> | **neguhertine**<br><sub>نەگوهەرتنە</sub><br><sub>/nɛɡʊhɛɾtɪnɛ/</sub> | **guhertibûn**<br><sub>گوهەرتبوون</sub><br><sub>/ɡʊhɛɾtɪbuːn/</sub> | **neguhertibûn**<br><sub>نەگوهەرتبوون</sub><br><sub>/nɛɡʊhɛɾtɪbuːn/</sub> |
+| 3pl | wan | ew | **guhertine**<br><sub>گوهەرتنە</sub><br><sub>/ɡʊhɛɾtɪnɛ/</sub> | **neguhertine**<br><sub>نەگوهەرتنە</sub><br><sub>/nɛɡʊhɛɾtɪnɛ/</sub> | **guhertibûn**<br><sub>گوهەرتبوون</sub><br><sub>/ɡʊhɛɾtɪbuːn/</sub> | **neguhertibûn**<br><sub>نەگوهەرتبوون</sub><br><sub>/nɛɡʊhɛɾtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*guhertin* (گوهەرتن) “to change” — present stem **guher**, past stem **guhert**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **biguhertibim**<br><sub>بگوهەرتبم</sub><br><sub>/bɪɡʊhɛɾtɪbɯm/</sub> |
+| 2sg | tu | **biguhertibî**<br><sub>بگوهەرتبی</sub><br><sub>/bɪɡʊhɛɾtɪbiː/</sub> |
+| 3sg | ew | **biguhertibe**<br><sub>بگوهەرتبە</sub><br><sub>/bɪɡʊhɛɾtɪbɛ/</sub> |
+| 1pl | em | **biguhertibin**<br><sub>بگوهەرتبن</sub><br><sub>/bɪɡʊhɛɾtɪbɯn/</sub> |
+| 2pl | hûn | **biguhertibin**<br><sub>بگوهەرتبن</sub><br><sub>/bɪɡʊhɛɾtɪbɯn/</sub> |
+| 3pl | ew | **biguhertibin**<br><sub>بگوهەرتبن</sub><br><sub>/bɪɡʊhɛɾtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*guhertin* (گوهەرتن) “to change” — present stem **guher**, past stem **guhert**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **neguhertibim**<br><sub>نەگوهەرتبم</sub><br><sub>/nɛɡʊhɛɾtɪbɯm/</sub> |
+| 2sg | tu | **neguhertibî**<br><sub>نەگوهەرتبی</sub><br><sub>/nɛɡʊhɛɾtɪbiː/</sub> |
+| 3sg | ew | **neguhertibe**<br><sub>نەگوهەرتبە</sub><br><sub>/nɛɡʊhɛɾtɪbɛ/</sub> |
+| 1pl | em | **neguhertibin**<br><sub>نەگوهەرتبن</sub><br><sub>/nɛɡʊhɛɾtɪbɯn/</sub> |
+| 2pl | hûn | **neguhertibin**<br><sub>نەگوهەرتبن</sub><br><sub>/nɛɡʊhɛɾtɪbɯn/</sub> |
+| 3pl | ew | **neguhertibin**<br><sub>نەگوهەرتبن</sub><br><sub>/nɛɡʊhɛɾtɪbɯn/</sub> |
 
 ## Imperative
 

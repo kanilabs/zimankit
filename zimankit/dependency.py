@@ -21,7 +21,6 @@ import re
 from dataclasses import asdict, dataclass, field
 
 from .shared_utils.schema import Analysis
-from .shared_utils.text_helpers import detect_script
 from .shared_utils.tokenizer import tokenize
 
 NOMINAL = {"NOUN", "PROPN", "PRON", "ADJ", "NUM"}
@@ -248,7 +247,9 @@ def _explain_position(w: Word, words: list[Word], lang: str) -> str:
 
 
 def parse(sentence: str, lang: str | None = None) -> Parse:
-    lang = lang or ("ckb" if detect_script(sentence) == "arabic" else "kmr")
+    from . import _lang
+
+    lang = _lang(sentence, lang)
     an = _ANALYZERS.setdefault(lang, _analyzer(lang))
     toks = tokenize(sentence)
     cands = [an.analyze(t.text) if t.kind != "punct" else [] for t in toks]
@@ -332,8 +333,50 @@ def _case(w: Word) -> str:
     return "obl" if w.features.get("case") == "obl" else "dir"
 
 
+def _kmr_alignment(p: Parse) -> None:
+    """Run the split-ergativity check first and give its agent and object their case, so a noun the
+    lexicon does not know (Nermînê pirtûk xwend) or an infinitive-like verb (Min cil şûştin) is read
+    the same way by the parse as by the check."""
+    from .skills_kmr.syntax import detect_alignment
+
+    al = detect_alignment(p.sentence)
+    p.alignment = al.to_dict()
+    content = [w for w in p.tokens if w.upos != "PUNCT"]
+
+    def word(arg):
+        if arg is None or arg.index >= len(content) or content[arg.index].text.lower() != arg.token.lower():
+            return None
+        return content[arg.index]
+
+    verb = next((w for w in content if al.verb and w.text.lower() == al.verb.lower()), None)
+    if verb is None or verb.upos != "VERB":
+        return
+    if al.transitive is not None:
+        verb.features["transitivity"] = "transitive" if al.transitive else "intransitive"
+    if al.alignment:
+        verb.features["alignment"] = al.alignment
+    if al.verb_person and "person" not in verb.features:
+        verb.features["person"] = al.verb_person
+    if al.alignment != "ergative":
+        return
+    args = [(word(al.agent), "obl"), (word(al.object), "dir")]
+    heads = {id(w) for w, _ in args if w is not None} | {id(verb)}
+    for w, case in args:
+        if w is None or w.upos not in ("NOUN", "PROPN", "PRON"):
+            continue
+        i = content.index(w)
+        if i and content[i - 1].features.get("ezafe"):
+            continue  # a possessor or modifier after ezafe, not an argument
+        w.features["case"] = case
+        # -ê read as ezafe before the other argument or the verb is the oblique ending
+        if i + 1 < len(content) and id(content[i + 1]) in heads:
+            w.features.pop("ezafe", None)
+
+
 def _attach(p: Parse) -> None:
     ws, lang = p.tokens, p.lang
+    if lang == "kmr" and any(w.upos == "VERB" for w in ws):
+        _kmr_alignment(p)
     n = len(ws)
     verbs = [w for w in ws if w.upos == "VERB"]
     finite = [w for w in verbs if "person" in w.features or "agent" in w.features or "tense" in w.features] or verbs
@@ -440,10 +483,6 @@ def _attach(p: Parse) -> None:
             link(nxt, w, rel)
 
     # core arguments, clause by clause
-    if lang == "kmr" and root.upos == "VERB":
-        from .skills_kmr.syntax import detect_alignment
-
-        p.alignment = detect_alignment(p.sentence).to_dict()
     clause_verbs = [x for x in finite if x.deprel in ("root", "conj") or x.id in opened]
     for v in (clause_verbs if root.upos == "VERB" else [root]):
         args = [w for w in ws if w.id not in attached and w.upos in NOMINAL and w.id < v.id and clause_head(w) is v]

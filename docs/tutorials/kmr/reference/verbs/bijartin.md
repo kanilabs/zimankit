@@ -70,16 +70,42 @@
 
 *bijartin* (بژارتن) “to choose” — present stem **bijêr**, past stem **bijart**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **bijartime**<br><sub>بژارتمە</sub><br><sub>/bɪʒaːɾtɪmɛ/</sub> | **bijartibûm**<br><sub>بژارتبووم</sub><br><sub>/bɪʒaːɾtɪbuːm/</sub> |
-| 2sg | te | tu | **bijartiyî**<br><sub>بژارتیی</sub><br><sub>/bɪʒaːɾtɪjiː/</sub> | **bijartibûyî**<br><sub>بژارتبوویی</sub><br><sub>/bɪʒaːɾtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **bijartiye**<br><sub>بژارتیە</sub><br><sub>/bɪʒaːɾtɪjɛ/</sub> | **bijartibû**<br><sub>بژارتبوو</sub><br><sub>/bɪʒaːɾtɪbuː/</sub> |
-| 1pl | me | em | **bijartine**<br><sub>بژارتنە</sub><br><sub>/bɪʒaːɾtɪnɛ/</sub> | **bijartibûn**<br><sub>بژارتبوون</sub><br><sub>/bɪʒaːɾtɪbuːn/</sub> |
-| 2pl | we | hûn | **bijartine**<br><sub>بژارتنە</sub><br><sub>/bɪʒaːɾtɪnɛ/</sub> | **bijartibûn**<br><sub>بژارتبوون</sub><br><sub>/bɪʒaːɾtɪbuːn/</sub> |
-| 3pl | wan | ew | **bijartine**<br><sub>بژارتنە</sub><br><sub>/bɪʒaːɾtɪnɛ/</sub> | **bijartibûn**<br><sub>بژارتبوون</sub><br><sub>/bɪʒaːɾtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **bijartime**<br><sub>بژارتمە</sub><br><sub>/bɪʒaːɾtɪmɛ/</sub> | **nebijartime**<br><sub>نەبژارتمە</sub><br><sub>/nɛbɪʒaːɾtɪmɛ/</sub> | **bijartibûm**<br><sub>بژارتبووم</sub><br><sub>/bɪʒaːɾtɪbuːm/</sub> | **nebijartibûm**<br><sub>نەبژارتبووم</sub><br><sub>/nɛbɪʒaːɾtɪbuːm/</sub> |
+| 2sg | te | tu | **bijartiye**<br><sub>بژارتیە</sub><br><sub>/bɪʒaːɾtɪjɛ/</sub> | **nebijartiye**<br><sub>نەبژارتیە</sub><br><sub>/nɛbɪʒaːɾtɪjɛ/</sub> | **bijartibûyî**<br><sub>بژارتبوویی</sub><br><sub>/bɪʒaːɾtɪbuːjiː/</sub> | **nebijartibûyî**<br><sub>نەبژارتبوویی</sub><br><sub>/nɛbɪʒaːɾtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **bijartiye**<br><sub>بژارتیە</sub><br><sub>/bɪʒaːɾtɪjɛ/</sub> | **nebijartiye**<br><sub>نەبژارتیە</sub><br><sub>/nɛbɪʒaːɾtɪjɛ/</sub> | **bijartibû**<br><sub>بژارتبوو</sub><br><sub>/bɪʒaːɾtɪbuː/</sub> | **nebijartibû**<br><sub>نەبژارتبوو</sub><br><sub>/nɛbɪʒaːɾtɪbuː/</sub> |
+| 1pl | me | em | **bijartine**<br><sub>بژارتنە</sub><br><sub>/bɪʒaːɾtɪnɛ/</sub> | **nebijartine**<br><sub>نەبژارتنە</sub><br><sub>/nɛbɪʒaːɾtɪnɛ/</sub> | **bijartibûn**<br><sub>بژارتبوون</sub><br><sub>/bɪʒaːɾtɪbuːn/</sub> | **nebijartibûn**<br><sub>نەبژارتبوون</sub><br><sub>/nɛbɪʒaːɾtɪbuːn/</sub> |
+| 2pl | we | hûn | **bijartine**<br><sub>بژارتنە</sub><br><sub>/bɪʒaːɾtɪnɛ/</sub> | **nebijartine**<br><sub>نەبژارتنە</sub><br><sub>/nɛbɪʒaːɾtɪnɛ/</sub> | **bijartibûn**<br><sub>بژارتبوون</sub><br><sub>/bɪʒaːɾtɪbuːn/</sub> | **nebijartibûn**<br><sub>نەبژارتبوون</sub><br><sub>/nɛbɪʒaːɾtɪbuːn/</sub> |
+| 3pl | wan | ew | **bijartine**<br><sub>بژارتنە</sub><br><sub>/bɪʒaːɾtɪnɛ/</sub> | **nebijartine**<br><sub>نەبژارتنە</sub><br><sub>/nɛbɪʒaːɾtɪnɛ/</sub> | **bijartibûn**<br><sub>بژارتبوون</sub><br><sub>/bɪʒaːɾtɪbuːn/</sub> | **nebijartibûn**<br><sub>نەبژارتبوون</sub><br><sub>/nɛbɪʒaːɾtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*bijartin* (بژارتن) “to choose” — present stem **bijêr**, past stem **bijart**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bibijartibim**<br><sub>ببژارتبم</sub><br><sub>/bɪbɪʒaːɾtɪbɯm/</sub> |
+| 2sg | tu | **bibijartibî**<br><sub>ببژارتبی</sub><br><sub>/bɪbɪʒaːɾtɪbiː/</sub> |
+| 3sg | ew | **bibijartibe**<br><sub>ببژارتبە</sub><br><sub>/bɪbɪʒaːɾtɪbɛ/</sub> |
+| 1pl | em | **bibijartibin**<br><sub>ببژارتبن</sub><br><sub>/bɪbɪʒaːɾtɪbɯn/</sub> |
+| 2pl | hûn | **bibijartibin**<br><sub>ببژارتبن</sub><br><sub>/bɪbɪʒaːɾtɪbɯn/</sub> |
+| 3pl | ew | **bibijartibin**<br><sub>ببژارتبن</sub><br><sub>/bɪbɪʒaːɾtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*bijartin* (بژارتن) “to choose” — present stem **bijêr**, past stem **bijart**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nebijartibim**<br><sub>نەبژارتبم</sub><br><sub>/nɛbɪʒaːɾtɪbɯm/</sub> |
+| 2sg | tu | **nebijartibî**<br><sub>نەبژارتبی</sub><br><sub>/nɛbɪʒaːɾtɪbiː/</sub> |
+| 3sg | ew | **nebijartibe**<br><sub>نەبژارتبە</sub><br><sub>/nɛbɪʒaːɾtɪbɛ/</sub> |
+| 1pl | em | **nebijartibin**<br><sub>نەبژارتبن</sub><br><sub>/nɛbɪʒaːɾtɪbɯn/</sub> |
+| 2pl | hûn | **nebijartibin**<br><sub>نەبژارتبن</sub><br><sub>/nɛbɪʒaːɾtɪbɯn/</sub> |
+| 3pl | ew | **nebijartibin**<br><sub>نەبژارتبن</sub><br><sub>/nɛbɪʒaːɾtɪbɯn/</sub> |
 
 ## Imperative
 

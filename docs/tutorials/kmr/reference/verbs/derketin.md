@@ -67,14 +67,40 @@
 
 *derketin* (دەرکەتن) “to go out, to come out” — present stem **kev**, past stem **ket**, intransitive, preverb **der**
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **derketime**<br><sub>دەرکەتمە</sub><br><sub>/dɛɾkɛtɪmɛ/</sub> | **derketibûm**<br><sub>دەرکەتبووم</sub><br><sub>/dɛɾkɛtɪbuːm/</sub> |
-| 2sg | tu | **derketiyî**<br><sub>دەرکەتیی</sub><br><sub>/dɛɾkɛtɪjiː/</sub> | **derketibûyî**<br><sub>دەرکەتبوویی</sub><br><sub>/dɛɾkɛtɪbuːjiː/</sub> |
-| 3sg | ew | **derketiye**<br><sub>دەرکەتیە</sub><br><sub>/dɛɾkɛtɪjɛ/</sub> | **derketibû**<br><sub>دەرکەتبوو</sub><br><sub>/dɛɾkɛtɪbuː/</sub> |
-| 1pl | em | **derketine**<br><sub>دەرکەتنە</sub><br><sub>/dɛɾkɛtɪnɛ/</sub> | **derketibûn**<br><sub>دەرکەتبوون</sub><br><sub>/dɛɾkɛtɪbuːn/</sub> |
-| 2pl | hûn | **derketine**<br><sub>دەرکەتنە</sub><br><sub>/dɛɾkɛtɪnɛ/</sub> | **derketibûn**<br><sub>دەرکەتبوون</sub><br><sub>/dɛɾkɛtɪbuːn/</sub> |
-| 3pl | ew | **derketine**<br><sub>دەرکەتنە</sub><br><sub>/dɛɾkɛtɪnɛ/</sub> | **derketibûn**<br><sub>دەرکەتبوون</sub><br><sub>/dɛɾkɛtɪbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **derketime**<br><sub>دەرکەتمە</sub><br><sub>/dɛɾkɛtɪmɛ/</sub> | **derneketime**<br><sub>دەرنەکەتمە</sub><br><sub>/dɛɾnɛkɛtɪmɛ/</sub> | **derketibûm**<br><sub>دەرکەتبووم</sub><br><sub>/dɛɾkɛtɪbuːm/</sub> | **derneketibûm**<br><sub>دەرنەکەتبووم</sub><br><sub>/dɛɾnɛkɛtɪbuːm/</sub> |
+| 2sg | tu | **derketiye**<br><sub>دەرکەتیە</sub><br><sub>/dɛɾkɛtɪjɛ/</sub> | **derneketiye**<br><sub>دەرنەکەتیە</sub><br><sub>/dɛɾnɛkɛtɪjɛ/</sub> | **derketibûyî**<br><sub>دەرکەتبوویی</sub><br><sub>/dɛɾkɛtɪbuːjiː/</sub> | **derneketibûyî**<br><sub>دەرنەکەتبوویی</sub><br><sub>/dɛɾnɛkɛtɪbuːjiː/</sub> |
+| 3sg | ew | **derketiye**<br><sub>دەرکەتیە</sub><br><sub>/dɛɾkɛtɪjɛ/</sub> | **derneketiye**<br><sub>دەرنەکەتیە</sub><br><sub>/dɛɾnɛkɛtɪjɛ/</sub> | **derketibû**<br><sub>دەرکەتبوو</sub><br><sub>/dɛɾkɛtɪbuː/</sub> | **derneketibû**<br><sub>دەرنەکەتبوو</sub><br><sub>/dɛɾnɛkɛtɪbuː/</sub> |
+| 1pl | em | **derketine**<br><sub>دەرکەتنە</sub><br><sub>/dɛɾkɛtɪnɛ/</sub> | **derneketine**<br><sub>دەرنەکەتنە</sub><br><sub>/dɛɾnɛkɛtɪnɛ/</sub> | **derketibûn**<br><sub>دەرکەتبوون</sub><br><sub>/dɛɾkɛtɪbuːn/</sub> | **derneketibûn**<br><sub>دەرنەکەتبوون</sub><br><sub>/dɛɾnɛkɛtɪbuːn/</sub> |
+| 2pl | hûn | **derketine**<br><sub>دەرکەتنە</sub><br><sub>/dɛɾkɛtɪnɛ/</sub> | **derneketine**<br><sub>دەرنەکەتنە</sub><br><sub>/dɛɾnɛkɛtɪnɛ/</sub> | **derketibûn**<br><sub>دەرکەتبوون</sub><br><sub>/dɛɾkɛtɪbuːn/</sub> | **derneketibûn**<br><sub>دەرنەکەتبوون</sub><br><sub>/dɛɾnɛkɛtɪbuːn/</sub> |
+| 3pl | ew | **derketine**<br><sub>دەرکەتنە</sub><br><sub>/dɛɾkɛtɪnɛ/</sub> | **derneketine**<br><sub>دەرنەکەتنە</sub><br><sub>/dɛɾnɛkɛtɪnɛ/</sub> | **derketibûn**<br><sub>دەرکەتبوون</sub><br><sub>/dɛɾkɛtɪbuːn/</sub> | **derneketibûn**<br><sub>دەرنەکەتبوون</sub><br><sub>/dɛɾnɛkɛtɪbuːn/</sub> |
+
+## Past subjunctive
+
+*derketin* (دەرکەتن) “to go out, to come out” — present stem **kev**, past stem **ket**, intransitive, preverb **der**
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **derketibim**<br><sub>دەرکەتبم</sub><br><sub>/dɛɾkɛtɪbɯm/</sub> |
+| 2sg | tu | **derketibî**<br><sub>دەرکەتبی</sub><br><sub>/dɛɾkɛtɪbiː/</sub> |
+| 3sg | ew | **derketibe**<br><sub>دەرکەتبە</sub><br><sub>/dɛɾkɛtɪbɛ/</sub> |
+| 1pl | em | **derketibin**<br><sub>دەرکەتبن</sub><br><sub>/dɛɾkɛtɪbɯn/</sub> |
+| 2pl | hûn | **derketibin**<br><sub>دەرکەتبن</sub><br><sub>/dɛɾkɛtɪbɯn/</sub> |
+| 3pl | ew | **derketibin**<br><sub>دەرکەتبن</sub><br><sub>/dɛɾkɛtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*derketin* (دەرکەتن) “to go out, to come out” — present stem **kev**, past stem **ket**, intransitive, preverb **der**
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **derneketibim**<br><sub>دەرنەکەتبم</sub><br><sub>/dɛɾnɛkɛtɪbɯm/</sub> |
+| 2sg | tu | **derneketibî**<br><sub>دەرنەکەتبی</sub><br><sub>/dɛɾnɛkɛtɪbiː/</sub> |
+| 3sg | ew | **derneketibe**<br><sub>دەرنەکەتبە</sub><br><sub>/dɛɾnɛkɛtɪbɛ/</sub> |
+| 1pl | em | **derneketibin**<br><sub>دەرنەکەتبن</sub><br><sub>/dɛɾnɛkɛtɪbɯn/</sub> |
+| 2pl | hûn | **derneketibin**<br><sub>دەرنەکەتبن</sub><br><sub>/dɛɾnɛkɛtɪbɯn/</sub> |
+| 3pl | ew | **derneketibin**<br><sub>دەرنەکەتبن</sub><br><sub>/dɛɾnɛkɛtɪbɯn/</sub> |
 
 ## Imperative
 

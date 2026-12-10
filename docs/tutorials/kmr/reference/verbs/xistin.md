@@ -70,16 +70,42 @@
 
 *xistin* (خستن) “to drop, to make fall, to put” — present stem **x**, past stem **xist**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **xistime**<br><sub>خستمە</sub><br><sub>/xɪstɪmɛ/</sub> | **xistibûm**<br><sub>خستبووم</sub><br><sub>/xɪstɪbuːm/</sub> |
-| 2sg | te | tu | **xistiyî**<br><sub>خستیی</sub><br><sub>/xɪstɪjiː/</sub> | **xistibûyî**<br><sub>خستبوویی</sub><br><sub>/xɪstɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **xistiye**<br><sub>خستیە</sub><br><sub>/xɪstɪjɛ/</sub> | **xistibû**<br><sub>خستبوو</sub><br><sub>/xɪstɪbuː/</sub> |
-| 1pl | me | em | **xistine**<br><sub>خستنە</sub><br><sub>/xɪstɪnɛ/</sub> | **xistibûn**<br><sub>خستبوون</sub><br><sub>/xɪstɪbuːn/</sub> |
-| 2pl | we | hûn | **xistine**<br><sub>خستنە</sub><br><sub>/xɪstɪnɛ/</sub> | **xistibûn**<br><sub>خستبوون</sub><br><sub>/xɪstɪbuːn/</sub> |
-| 3pl | wan | ew | **xistine**<br><sub>خستنە</sub><br><sub>/xɪstɪnɛ/</sub> | **xistibûn**<br><sub>خستبوون</sub><br><sub>/xɪstɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **xistime**<br><sub>خستمە</sub><br><sub>/xɪstɪmɛ/</sub> | **nexistime**<br><sub>نەخستمە</sub><br><sub>/nɛxɪstɪmɛ/</sub> | **xistibûm**<br><sub>خستبووم</sub><br><sub>/xɪstɪbuːm/</sub> | **nexistibûm**<br><sub>نەخستبووم</sub><br><sub>/nɛxɪstɪbuːm/</sub> |
+| 2sg | te | tu | **xistiye**<br><sub>خستیە</sub><br><sub>/xɪstɪjɛ/</sub> | **nexistiye**<br><sub>نەخستیە</sub><br><sub>/nɛxɪstɪjɛ/</sub> | **xistibûyî**<br><sub>خستبوویی</sub><br><sub>/xɪstɪbuːjiː/</sub> | **nexistibûyî**<br><sub>نەخستبوویی</sub><br><sub>/nɛxɪstɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **xistiye**<br><sub>خستیە</sub><br><sub>/xɪstɪjɛ/</sub> | **nexistiye**<br><sub>نەخستیە</sub><br><sub>/nɛxɪstɪjɛ/</sub> | **xistibû**<br><sub>خستبوو</sub><br><sub>/xɪstɪbuː/</sub> | **nexistibû**<br><sub>نەخستبوو</sub><br><sub>/nɛxɪstɪbuː/</sub> |
+| 1pl | me | em | **xistine**<br><sub>خستنە</sub><br><sub>/xɪstɪnɛ/</sub> | **nexistine**<br><sub>نەخستنە</sub><br><sub>/nɛxɪstɪnɛ/</sub> | **xistibûn**<br><sub>خستبوون</sub><br><sub>/xɪstɪbuːn/</sub> | **nexistibûn**<br><sub>نەخستبوون</sub><br><sub>/nɛxɪstɪbuːn/</sub> |
+| 2pl | we | hûn | **xistine**<br><sub>خستنە</sub><br><sub>/xɪstɪnɛ/</sub> | **nexistine**<br><sub>نەخستنە</sub><br><sub>/nɛxɪstɪnɛ/</sub> | **xistibûn**<br><sub>خستبوون</sub><br><sub>/xɪstɪbuːn/</sub> | **nexistibûn**<br><sub>نەخستبوون</sub><br><sub>/nɛxɪstɪbuːn/</sub> |
+| 3pl | wan | ew | **xistine**<br><sub>خستنە</sub><br><sub>/xɪstɪnɛ/</sub> | **nexistine**<br><sub>نەخستنە</sub><br><sub>/nɛxɪstɪnɛ/</sub> | **xistibûn**<br><sub>خستبوون</sub><br><sub>/xɪstɪbuːn/</sub> | **nexistibûn**<br><sub>نەخستبوون</sub><br><sub>/nɛxɪstɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*xistin* (خستن) “to drop, to make fall, to put” — present stem **x**, past stem **xist**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bixistibim**<br><sub>بخستبم</sub><br><sub>/bɪxɪstɪbɯm/</sub> |
+| 2sg | tu | **bixistibî**<br><sub>بخستبی</sub><br><sub>/bɪxɪstɪbiː/</sub> |
+| 3sg | ew | **bixistibe**<br><sub>بخستبە</sub><br><sub>/bɪxɪstɪbɛ/</sub> |
+| 1pl | em | **bixistibin**<br><sub>بخستبن</sub><br><sub>/bɪxɪstɪbɯn/</sub> |
+| 2pl | hûn | **bixistibin**<br><sub>بخستبن</sub><br><sub>/bɪxɪstɪbɯn/</sub> |
+| 3pl | ew | **bixistibin**<br><sub>بخستبن</sub><br><sub>/bɪxɪstɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*xistin* (خستن) “to drop, to make fall, to put” — present stem **x**, past stem **xist**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nexistibim**<br><sub>نەخستبم</sub><br><sub>/nɛxɪstɪbɯm/</sub> |
+| 2sg | tu | **nexistibî**<br><sub>نەخستبی</sub><br><sub>/nɛxɪstɪbiː/</sub> |
+| 3sg | ew | **nexistibe**<br><sub>نەخستبە</sub><br><sub>/nɛxɪstɪbɛ/</sub> |
+| 1pl | em | **nexistibin**<br><sub>نەخستبن</sub><br><sub>/nɛxɪstɪbɯn/</sub> |
+| 2pl | hûn | **nexistibin**<br><sub>نەخستبن</sub><br><sub>/nɛxɪstɪbɯn/</sub> |
+| 3pl | ew | **nexistibin**<br><sub>نەخستبن</sub><br><sub>/nɛxɪstɪbɯn/</sub> |
 
 ## Imperative
 

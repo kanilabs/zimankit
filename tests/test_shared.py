@@ -64,3 +64,10 @@ def test_invisible_html_entities_are_decoded():
     assert ckb_normalize("ره&zwnj;زبه&#8204;ر").replace(chr(0x200C), "") == "ڕەزبەر"
     assert normalize_text("a&nbsp;b&#x200c;c") == "a bc"
     assert "&amp;" in normalize_text("a &amp; b") and "&#65;" in normalize_text("&#65;")
+
+
+def test_text_without_letters_goes_by_its_digits():
+    import zimankit
+    assert zimankit.normalize("١٢٪") == zimankit.normalize("١٢٪", lang="ckb")
+    assert zimankit.normalize("12%") == zimankit.normalize("12%", lang="kmr")
+    assert zimankit.parse("١٢٪").lang == "ckb"

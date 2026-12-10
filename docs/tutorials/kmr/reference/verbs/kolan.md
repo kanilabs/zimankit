@@ -70,16 +70,42 @@
 
 *kolan* (کۆلان) “to dig” — present stem **kol**, past stem **kola**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **kolame**<br><sub>کۆلامە</sub><br><sub>/koːlaːmɛ/</sub> | **kolabûm**<br><sub>کۆلابووم</sub><br><sub>/koːlaːbuːm/</sub> |
-| 2sg | te | tu | **kolayî**<br><sub>کۆلایی</sub><br><sub>/koːlaːjiː/</sub> | **kolabûyî**<br><sub>کۆلابوویی</sub><br><sub>/koːlaːbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **kolaye**<br><sub>کۆلایە</sub><br><sub>/koːlaːjɛ/</sub> | **kolabû**<br><sub>کۆلابوو</sub><br><sub>/koːlaːbuː/</sub> |
-| 1pl | me | em | **kolane**<br><sub>کۆلانە</sub><br><sub>/koːlaːnɛ/</sub> | **kolabûn**<br><sub>کۆلابوون</sub><br><sub>/koːlaːbuːn/</sub> |
-| 2pl | we | hûn | **kolane**<br><sub>کۆلانە</sub><br><sub>/koːlaːnɛ/</sub> | **kolabûn**<br><sub>کۆلابوون</sub><br><sub>/koːlaːbuːn/</sub> |
-| 3pl | wan | ew | **kolane**<br><sub>کۆلانە</sub><br><sub>/koːlaːnɛ/</sub> | **kolabûn**<br><sub>کۆلابوون</sub><br><sub>/koːlaːbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **kolame**<br><sub>کۆلامە</sub><br><sub>/koːlaːmɛ/</sub> | **nekolame**<br><sub>نەکۆلامە</sub><br><sub>/nɛkoːlaːmɛ/</sub> | **kolabûm**<br><sub>کۆلابووم</sub><br><sub>/koːlaːbuːm/</sub> | **nekolabûm**<br><sub>نەکۆلابووم</sub><br><sub>/nɛkoːlaːbuːm/</sub> |
+| 2sg | te | tu | **kolaye**<br><sub>کۆلایە</sub><br><sub>/koːlaːjɛ/</sub> | **nekolaye**<br><sub>نەکۆلایە</sub><br><sub>/nɛkoːlaːjɛ/</sub> | **kolabûyî**<br><sub>کۆلابوویی</sub><br><sub>/koːlaːbuːjiː/</sub> | **nekolabûyî**<br><sub>نەکۆلابوویی</sub><br><sub>/nɛkoːlaːbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **kolaye**<br><sub>کۆلایە</sub><br><sub>/koːlaːjɛ/</sub> | **nekolaye**<br><sub>نەکۆلایە</sub><br><sub>/nɛkoːlaːjɛ/</sub> | **kolabû**<br><sub>کۆلابوو</sub><br><sub>/koːlaːbuː/</sub> | **nekolabû**<br><sub>نەکۆلابوو</sub><br><sub>/nɛkoːlaːbuː/</sub> |
+| 1pl | me | em | **kolane**<br><sub>کۆلانە</sub><br><sub>/koːlaːnɛ/</sub> | **nekolane**<br><sub>نەکۆلانە</sub><br><sub>/nɛkoːlaːnɛ/</sub> | **kolabûn**<br><sub>کۆلابوون</sub><br><sub>/koːlaːbuːn/</sub> | **nekolabûn**<br><sub>نەکۆلابوون</sub><br><sub>/nɛkoːlaːbuːn/</sub> |
+| 2pl | we | hûn | **kolane**<br><sub>کۆلانە</sub><br><sub>/koːlaːnɛ/</sub> | **nekolane**<br><sub>نەکۆلانە</sub><br><sub>/nɛkoːlaːnɛ/</sub> | **kolabûn**<br><sub>کۆلابوون</sub><br><sub>/koːlaːbuːn/</sub> | **nekolabûn**<br><sub>نەکۆلابوون</sub><br><sub>/nɛkoːlaːbuːn/</sub> |
+| 3pl | wan | ew | **kolane**<br><sub>کۆلانە</sub><br><sub>/koːlaːnɛ/</sub> | **nekolane**<br><sub>نەکۆلانە</sub><br><sub>/nɛkoːlaːnɛ/</sub> | **kolabûn**<br><sub>کۆلابوون</sub><br><sub>/koːlaːbuːn/</sub> | **nekolabûn**<br><sub>نەکۆلابوون</sub><br><sub>/nɛkoːlaːbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*kolan* (کۆلان) “to dig” — present stem **kol**, past stem **kola**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bikolabim**<br><sub>بکۆلابم</sub><br><sub>/bɪkoːlaːbɯm/</sub> |
+| 2sg | tu | **bikolabî**<br><sub>بکۆلابی</sub><br><sub>/bɪkoːlaːbiː/</sub> |
+| 3sg | ew | **bikolabe**<br><sub>بکۆلابە</sub><br><sub>/bɪkoːlaːbɛ/</sub> |
+| 1pl | em | **bikolabin**<br><sub>بکۆلابن</sub><br><sub>/bɪkoːlaːbɯn/</sub> |
+| 2pl | hûn | **bikolabin**<br><sub>بکۆلابن</sub><br><sub>/bɪkoːlaːbɯn/</sub> |
+| 3pl | ew | **bikolabin**<br><sub>بکۆلابن</sub><br><sub>/bɪkoːlaːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*kolan* (کۆلان) “to dig” — present stem **kol**, past stem **kola**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nekolabim**<br><sub>نەکۆلابم</sub><br><sub>/nɛkoːlaːbɯm/</sub> |
+| 2sg | tu | **nekolabî**<br><sub>نەکۆلابی</sub><br><sub>/nɛkoːlaːbiː/</sub> |
+| 3sg | ew | **nekolabe**<br><sub>نەکۆلابە</sub><br><sub>/nɛkoːlaːbɛ/</sub> |
+| 1pl | em | **nekolabin**<br><sub>نەکۆلابن</sub><br><sub>/nɛkoːlaːbɯn/</sub> |
+| 2pl | hûn | **nekolabin**<br><sub>نەکۆلابن</sub><br><sub>/nɛkoːlaːbɯn/</sub> |
+| 3pl | ew | **nekolabin**<br><sub>نەکۆلابن</sub><br><sub>/nɛkoːlaːbɯn/</sub> |
 
 ## Imperative
 

@@ -66,14 +66,40 @@
 
 *şewitîn* (شەوتین) “to burn (intr.)” — present stem **şewit**, past stem **şewitî**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **şewitîme**<br><sub>شەوتیمە</sub><br><sub>/ʃɛwɪtiːmɛ/</sub> | **şewitîbûm**<br><sub>شەوتیبووم</sub><br><sub>/ʃɛwɪtiːbuːm/</sub> |
-| 2sg | tu | **şewitiyî**<br><sub>شەوتیی</sub><br><sub>/ʃɛwɪtɪjiː/</sub> | **şewitîbûyî**<br><sub>شەوتیبوویی</sub><br><sub>/ʃɛwɪtiːbuːjiː/</sub> |
-| 3sg | ew | **şewitiye**<br><sub>شەوتیە</sub><br><sub>/ʃɛwɪtɪjɛ/</sub> | **şewitîbû**<br><sub>شەوتیبوو</sub><br><sub>/ʃɛwɪtiːbuː/</sub> |
-| 1pl | em | **şewitîne**<br><sub>شەوتینە</sub><br><sub>/ʃɛwɪtiːnɛ/</sub> | **şewitîbûn**<br><sub>شەوتیبوون</sub><br><sub>/ʃɛwɪtiːbuːn/</sub> |
-| 2pl | hûn | **şewitîne**<br><sub>شەوتینە</sub><br><sub>/ʃɛwɪtiːnɛ/</sub> | **şewitîbûn**<br><sub>شەوتیبوون</sub><br><sub>/ʃɛwɪtiːbuːn/</sub> |
-| 3pl | ew | **şewitîne**<br><sub>شەوتینە</sub><br><sub>/ʃɛwɪtiːnɛ/</sub> | **şewitîbûn**<br><sub>شەوتیبوون</sub><br><sub>/ʃɛwɪtiːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **şewitîme**<br><sub>شەوتیمە</sub><br><sub>/ʃɛwɪtiːmɛ/</sub> | **neşewitîme**<br><sub>نەشەوتیمە</sub><br><sub>/nɛʃɛwɪtiːmɛ/</sub> | **şewitîbûm**<br><sub>شەوتیبووم</sub><br><sub>/ʃɛwɪtiːbuːm/</sub> | **neşewitîbûm**<br><sub>نەشەوتیبووم</sub><br><sub>/nɛʃɛwɪtiːbuːm/</sub> |
+| 2sg | tu | **şewitiye**<br><sub>شەوتیە</sub><br><sub>/ʃɛwɪtɪjɛ/</sub> | **neşewitiye**<br><sub>نەشەوتیە</sub><br><sub>/nɛʃɛwɪtɪjɛ/</sub> | **şewitîbûyî**<br><sub>شەوتیبوویی</sub><br><sub>/ʃɛwɪtiːbuːjiː/</sub> | **neşewitîbûyî**<br><sub>نەشەوتیبوویی</sub><br><sub>/nɛʃɛwɪtiːbuːjiː/</sub> |
+| 3sg | ew | **şewitiye**<br><sub>شەوتیە</sub><br><sub>/ʃɛwɪtɪjɛ/</sub> | **neşewitiye**<br><sub>نەشەوتیە</sub><br><sub>/nɛʃɛwɪtɪjɛ/</sub> | **şewitîbû**<br><sub>شەوتیبوو</sub><br><sub>/ʃɛwɪtiːbuː/</sub> | **neşewitîbû**<br><sub>نەشەوتیبوو</sub><br><sub>/nɛʃɛwɪtiːbuː/</sub> |
+| 1pl | em | **şewitîne**<br><sub>شەوتینە</sub><br><sub>/ʃɛwɪtiːnɛ/</sub> | **neşewitîne**<br><sub>نەشەوتینە</sub><br><sub>/nɛʃɛwɪtiːnɛ/</sub> | **şewitîbûn**<br><sub>شەوتیبوون</sub><br><sub>/ʃɛwɪtiːbuːn/</sub> | **neşewitîbûn**<br><sub>نەشەوتیبوون</sub><br><sub>/nɛʃɛwɪtiːbuːn/</sub> |
+| 2pl | hûn | **şewitîne**<br><sub>شەوتینە</sub><br><sub>/ʃɛwɪtiːnɛ/</sub> | **neşewitîne**<br><sub>نەشەوتینە</sub><br><sub>/nɛʃɛwɪtiːnɛ/</sub> | **şewitîbûn**<br><sub>شەوتیبوون</sub><br><sub>/ʃɛwɪtiːbuːn/</sub> | **neşewitîbûn**<br><sub>نەشەوتیبوون</sub><br><sub>/nɛʃɛwɪtiːbuːn/</sub> |
+| 3pl | ew | **şewitîne**<br><sub>شەوتینە</sub><br><sub>/ʃɛwɪtiːnɛ/</sub> | **neşewitîne**<br><sub>نەشەوتینە</sub><br><sub>/nɛʃɛwɪtiːnɛ/</sub> | **şewitîbûn**<br><sub>شەوتیبوون</sub><br><sub>/ʃɛwɪtiːbuːn/</sub> | **neşewitîbûn**<br><sub>نەشەوتیبوون</sub><br><sub>/nɛʃɛwɪtiːbuːn/</sub> |
+
+## Past subjunctive
+
+*şewitîn* (شەوتین) “to burn (intr.)” — present stem **şewit**, past stem **şewitî**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bişewitîbim**<br><sub>بشەوتیبم</sub><br><sub>/bɪʃɛwɪtiːbɯm/</sub> |
+| 2sg | tu | **bişewitîbî**<br><sub>بشەوتیبی</sub><br><sub>/bɪʃɛwɪtiːbiː/</sub> |
+| 3sg | ew | **bişewitîbe**<br><sub>بشەوتیبە</sub><br><sub>/bɪʃɛwɪtiːbɛ/</sub> |
+| 1pl | em | **bişewitîbin**<br><sub>بشەوتیبن</sub><br><sub>/bɪʃɛwɪtiːbɯn/</sub> |
+| 2pl | hûn | **bişewitîbin**<br><sub>بشەوتیبن</sub><br><sub>/bɪʃɛwɪtiːbɯn/</sub> |
+| 3pl | ew | **bişewitîbin**<br><sub>بشەوتیبن</sub><br><sub>/bɪʃɛwɪtiːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*şewitîn* (شەوتین) “to burn (intr.)” — present stem **şewit**, past stem **şewitî**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **neşewitîbim**<br><sub>نەشەوتیبم</sub><br><sub>/nɛʃɛwɪtiːbɯm/</sub> |
+| 2sg | tu | **neşewitîbî**<br><sub>نەشەوتیبی</sub><br><sub>/nɛʃɛwɪtiːbiː/</sub> |
+| 3sg | ew | **neşewitîbe**<br><sub>نەشەوتیبە</sub><br><sub>/nɛʃɛwɪtiːbɛ/</sub> |
+| 1pl | em | **neşewitîbin**<br><sub>نەشەوتیبن</sub><br><sub>/nɛʃɛwɪtiːbɯn/</sub> |
+| 2pl | hûn | **neşewitîbin**<br><sub>نەشەوتیبن</sub><br><sub>/nɛʃɛwɪtiːbɯn/</sub> |
+| 3pl | ew | **neşewitîbin**<br><sub>نەشەوتیبن</sub><br><sub>/nɛʃɛwɪtiːbɯn/</sub> |
 
 ## Imperative
 

@@ -29,7 +29,8 @@ from zimankit.shared_utils.schema import SimpleLexicon
 3. After vowel-final stems the suffix takes y: mamosteyê, deriyê.
 4. Lexicon gender tag 'm' in Kurdish sources means mê = FEMININE; 'n' = nêr = masculine.
 5. After a stem in t, -tir is written with one t: pêwist → pêwistir, rast → rastir.
-6. Load output/kmr/lemmas_kmr.csv (gender column) into SimpleLexicon for best results.
+6. A derived word listed in the lexicon stays whole (pirtûkxane+ya); -stan/-geh/-xane make nouns, -tir/-tirîn adjectives.
+7. Load output/kmr/lemmas_kmr.csv (gender column) into SimpleLexicon for best results.
 
 ## Checklist
 

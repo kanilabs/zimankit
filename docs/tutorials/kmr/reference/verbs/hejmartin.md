@@ -70,16 +70,42 @@
 
 *hejmartin* (هەژمارتن) “to count” — present stem **hejmêr**, past stem **hejmart**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **hejmartime**<br><sub>هەژمارتمە</sub><br><sub>/hɛʒmaːɾtɪmɛ/</sub> | **hejmartibûm**<br><sub>هەژمارتبووم</sub><br><sub>/hɛʒmaːɾtɪbuːm/</sub> |
-| 2sg | te | tu | **hejmartiyî**<br><sub>هەژمارتیی</sub><br><sub>/hɛʒmaːɾtɪjiː/</sub> | **hejmartibûyî**<br><sub>هەژمارتبوویی</sub><br><sub>/hɛʒmaːɾtɪbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **hejmartiye**<br><sub>هەژمارتیە</sub><br><sub>/hɛʒmaːɾtɪjɛ/</sub> | **hejmartibû**<br><sub>هەژمارتبوو</sub><br><sub>/hɛʒmaːɾtɪbuː/</sub> |
-| 1pl | me | em | **hejmartine**<br><sub>هەژمارتنە</sub><br><sub>/hɛʒmaːɾtɪnɛ/</sub> | **hejmartibûn**<br><sub>هەژمارتبوون</sub><br><sub>/hɛʒmaːɾtɪbuːn/</sub> |
-| 2pl | we | hûn | **hejmartine**<br><sub>هەژمارتنە</sub><br><sub>/hɛʒmaːɾtɪnɛ/</sub> | **hejmartibûn**<br><sub>هەژمارتبوون</sub><br><sub>/hɛʒmaːɾtɪbuːn/</sub> |
-| 3pl | wan | ew | **hejmartine**<br><sub>هەژمارتنە</sub><br><sub>/hɛʒmaːɾtɪnɛ/</sub> | **hejmartibûn**<br><sub>هەژمارتبوون</sub><br><sub>/hɛʒmaːɾtɪbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **hejmartime**<br><sub>هەژمارتمە</sub><br><sub>/hɛʒmaːɾtɪmɛ/</sub> | **nehejmartime**<br><sub>نەهەژمارتمە</sub><br><sub>/nɛhɛʒmaːɾtɪmɛ/</sub> | **hejmartibûm**<br><sub>هەژمارتبووم</sub><br><sub>/hɛʒmaːɾtɪbuːm/</sub> | **nehejmartibûm**<br><sub>نەهەژمارتبووم</sub><br><sub>/nɛhɛʒmaːɾtɪbuːm/</sub> |
+| 2sg | te | tu | **hejmartiye**<br><sub>هەژمارتیە</sub><br><sub>/hɛʒmaːɾtɪjɛ/</sub> | **nehejmartiye**<br><sub>نەهەژمارتیە</sub><br><sub>/nɛhɛʒmaːɾtɪjɛ/</sub> | **hejmartibûyî**<br><sub>هەژمارتبوویی</sub><br><sub>/hɛʒmaːɾtɪbuːjiː/</sub> | **nehejmartibûyî**<br><sub>نەهەژمارتبوویی</sub><br><sub>/nɛhɛʒmaːɾtɪbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **hejmartiye**<br><sub>هەژمارتیە</sub><br><sub>/hɛʒmaːɾtɪjɛ/</sub> | **nehejmartiye**<br><sub>نەهەژمارتیە</sub><br><sub>/nɛhɛʒmaːɾtɪjɛ/</sub> | **hejmartibû**<br><sub>هەژمارتبوو</sub><br><sub>/hɛʒmaːɾtɪbuː/</sub> | **nehejmartibû**<br><sub>نەهەژمارتبوو</sub><br><sub>/nɛhɛʒmaːɾtɪbuː/</sub> |
+| 1pl | me | em | **hejmartine**<br><sub>هەژمارتنە</sub><br><sub>/hɛʒmaːɾtɪnɛ/</sub> | **nehejmartine**<br><sub>نەهەژمارتنە</sub><br><sub>/nɛhɛʒmaːɾtɪnɛ/</sub> | **hejmartibûn**<br><sub>هەژمارتبوون</sub><br><sub>/hɛʒmaːɾtɪbuːn/</sub> | **nehejmartibûn**<br><sub>نەهەژمارتبوون</sub><br><sub>/nɛhɛʒmaːɾtɪbuːn/</sub> |
+| 2pl | we | hûn | **hejmartine**<br><sub>هەژمارتنە</sub><br><sub>/hɛʒmaːɾtɪnɛ/</sub> | **nehejmartine**<br><sub>نەهەژمارتنە</sub><br><sub>/nɛhɛʒmaːɾtɪnɛ/</sub> | **hejmartibûn**<br><sub>هەژمارتبوون</sub><br><sub>/hɛʒmaːɾtɪbuːn/</sub> | **nehejmartibûn**<br><sub>نەهەژمارتبوون</sub><br><sub>/nɛhɛʒmaːɾtɪbuːn/</sub> |
+| 3pl | wan | ew | **hejmartine**<br><sub>هەژمارتنە</sub><br><sub>/hɛʒmaːɾtɪnɛ/</sub> | **nehejmartine**<br><sub>نەهەژمارتنە</sub><br><sub>/nɛhɛʒmaːɾtɪnɛ/</sub> | **hejmartibûn**<br><sub>هەژمارتبوون</sub><br><sub>/hɛʒmaːɾtɪbuːn/</sub> | **nehejmartibûn**<br><sub>نەهەژمارتبوون</sub><br><sub>/nɛhɛʒmaːɾtɪbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*hejmartin* (هەژمارتن) “to count” — present stem **hejmêr**, past stem **hejmart**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bihejmartibim**<br><sub>بهەژمارتبم</sub><br><sub>/bɪhɛʒmaːɾtɪbɯm/</sub> |
+| 2sg | tu | **bihejmartibî**<br><sub>بهەژمارتبی</sub><br><sub>/bɪhɛʒmaːɾtɪbiː/</sub> |
+| 3sg | ew | **bihejmartibe**<br><sub>بهەژمارتبە</sub><br><sub>/bɪhɛʒmaːɾtɪbɛ/</sub> |
+| 1pl | em | **bihejmartibin**<br><sub>بهەژمارتبن</sub><br><sub>/bɪhɛʒmaːɾtɪbɯn/</sub> |
+| 2pl | hûn | **bihejmartibin**<br><sub>بهەژمارتبن</sub><br><sub>/bɪhɛʒmaːɾtɪbɯn/</sub> |
+| 3pl | ew | **bihejmartibin**<br><sub>بهەژمارتبن</sub><br><sub>/bɪhɛʒmaːɾtɪbɯn/</sub> |
+
+## Past subjunctive negative
+
+*hejmartin* (هەژمارتن) “to count” — present stem **hejmêr**, past stem **hejmart**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nehejmartibim**<br><sub>نەهەژمارتبم</sub><br><sub>/nɛhɛʒmaːɾtɪbɯm/</sub> |
+| 2sg | tu | **nehejmartibî**<br><sub>نەهەژمارتبی</sub><br><sub>/nɛhɛʒmaːɾtɪbiː/</sub> |
+| 3sg | ew | **nehejmartibe**<br><sub>نەهەژمارتبە</sub><br><sub>/nɛhɛʒmaːɾtɪbɛ/</sub> |
+| 1pl | em | **nehejmartibin**<br><sub>نەهەژمارتبن</sub><br><sub>/nɛhɛʒmaːɾtɪbɯn/</sub> |
+| 2pl | hûn | **nehejmartibin**<br><sub>نەهەژمارتبن</sub><br><sub>/nɛhɛʒmaːɾtɪbɯn/</sub> |
+| 3pl | ew | **nehejmartibin**<br><sub>نەهەژمارتبن</sub><br><sub>/nɛhɛʒmaːɾtɪbɯn/</sub> |
 
 ## Imperative
 

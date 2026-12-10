@@ -68,7 +68,7 @@ Jinê nan çêkir. | The woman made bread. (correct)
 | *Min tu dîtim.* | (wrong) agreement with the agent | ergative | Min (obl) | tu (dir) | object (1sg) | ✘ verb ending marks 1sg but object 'tu' is 2sg |
 | *Min hatim.* | (wrong) oblique subject of an intransitive verb | accusative | — | — | subject (1sg) | ✘ subject not overt; verb ending marks 1sg |
 | *Min sêv xwarin.* | I ate the apples. (correct) | ergative | Min (obl) | sêv (dir) | object (pl) | ✘ verb ending marks pl but object 'sêv' is 3sg |
-| *Jinê nan çêkir.* | The woman made bread. (correct) | ergative | — | Jinê (dir) | object (3sg) | ✔ |
+| *Jinê nan çêkir.* | The woman made bread. (correct) | ergative | Jinê (obl) | nan (dir) | object (3sg) | ✔ |
 <!-- /gen -->
 
 Read the last rows critically, because they show where the current checker is still weak:

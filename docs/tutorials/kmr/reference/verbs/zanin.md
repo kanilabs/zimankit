@@ -70,16 +70,42 @@
 
 *zanîn* (زانین) “to know” — present stem **zan**, past stem **zanî**, transitive
 
-| person | agent (oblique) | object (direct) | Present perfect | Past perfect |
-|---|---|---|---|---|
-| 1sg | min | ez | **zanîme**<br><sub>زانیمە</sub><br><sub>/zaːniːmɛ/</sub> | **zanîbûm**<br><sub>زانیبووم</sub><br><sub>/zaːniːbuːm/</sub> |
-| 2sg | te | tu | **zaniyî**<br><sub>زانیی</sub><br><sub>/zaːnɪjiː/</sub> | **zanîbûyî**<br><sub>زانیبوویی</sub><br><sub>/zaːniːbuːjiː/</sub> |
-| 3sg | wî / wê | ew | **zaniye**<br><sub>زانیە</sub><br><sub>/zaːnɪjɛ/</sub> | **zanîbû**<br><sub>زانیبوو</sub><br><sub>/zaːniːbuː/</sub> |
-| 1pl | me | em | **zanîne**<br><sub>زانینە</sub><br><sub>/zaːniːnɛ/</sub> | **zanîbûn**<br><sub>زانیبوون</sub><br><sub>/zaːniːbuːn/</sub> |
-| 2pl | we | hûn | **zanîne**<br><sub>زانینە</sub><br><sub>/zaːniːnɛ/</sub> | **zanîbûn**<br><sub>زانیبوون</sub><br><sub>/zaːniːbuːn/</sub> |
-| 3pl | wan | ew | **zanîne**<br><sub>زانینە</sub><br><sub>/zaːniːnɛ/</sub> | **zanîbûn**<br><sub>زانیبوون</sub><br><sub>/zaːniːbuːn/</sub> |
+| person | agent (oblique) | object (direct) | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|---|
+| 1sg | min | ez | **zanîme**<br><sub>زانیمە</sub><br><sub>/zaːniːmɛ/</sub> | **nezanîme**<br><sub>نەزانیمە</sub><br><sub>/nɛzaːniːmɛ/</sub> | **zanîbûm**<br><sub>زانیبووم</sub><br><sub>/zaːniːbuːm/</sub> | **nezanîbûm**<br><sub>نەزانیبووم</sub><br><sub>/nɛzaːniːbuːm/</sub> |
+| 2sg | te | tu | **zaniye**<br><sub>زانیە</sub><br><sub>/zaːnɪjɛ/</sub> | **nezaniye**<br><sub>نەزانیە</sub><br><sub>/nɛzaːnɪjɛ/</sub> | **zanîbûyî**<br><sub>زانیبوویی</sub><br><sub>/zaːniːbuːjiː/</sub> | **nezanîbûyî**<br><sub>نەزانیبوویی</sub><br><sub>/nɛzaːniːbuːjiː/</sub> |
+| 3sg | wî / wê | ew | **zaniye**<br><sub>زانیە</sub><br><sub>/zaːnɪjɛ/</sub> | **nezaniye**<br><sub>نەزانیە</sub><br><sub>/nɛzaːnɪjɛ/</sub> | **zanîbû**<br><sub>زانیبوو</sub><br><sub>/zaːniːbuː/</sub> | **nezanîbû**<br><sub>نەزانیبوو</sub><br><sub>/nɛzaːniːbuː/</sub> |
+| 1pl | me | em | **zanîne**<br><sub>زانینە</sub><br><sub>/zaːniːnɛ/</sub> | **nezanîne**<br><sub>نەزانینە</sub><br><sub>/nɛzaːniːnɛ/</sub> | **zanîbûn**<br><sub>زانیبوون</sub><br><sub>/zaːniːbuːn/</sub> | **nezanîbûn**<br><sub>نەزانیبوون</sub><br><sub>/nɛzaːniːbuːn/</sub> |
+| 2pl | we | hûn | **zanîne**<br><sub>زانینە</sub><br><sub>/zaːniːnɛ/</sub> | **nezanîne**<br><sub>نەزانینە</sub><br><sub>/nɛzaːniːnɛ/</sub> | **zanîbûn**<br><sub>زانیبوون</sub><br><sub>/zaːniːbuːn/</sub> | **nezanîbûn**<br><sub>نەزانیبوون</sub><br><sub>/nɛzaːniːbuːn/</sub> |
+| 3pl | wan | ew | **zanîne**<br><sub>زانینە</sub><br><sub>/zaːniːnɛ/</sub> | **nezanîne**<br><sub>نەزانینە</sub><br><sub>/nɛzaːniːnɛ/</sub> | **zanîbûn**<br><sub>زانیبوون</sub><br><sub>/zaːniːbuːn/</sub> | **nezanîbûn**<br><sub>نەزانیبوون</sub><br><sub>/nɛzaːniːbuːn/</sub> |
 
 > Past tenses of a transitive verb are **ergative**: the agent is oblique and the verb agrees with the **object** (the *object* column), e.g. *min tu dîtî* “I saw you”.
+
+## Past subjunctive
+
+*zanîn* (زانین) “to know” — present stem **zan**, past stem **zanî**, transitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bizanîbim**<br><sub>بزانیبم</sub><br><sub>/bɪzaːniːbɯm/</sub> |
+| 2sg | tu | **bizanîbî**<br><sub>بزانیبی</sub><br><sub>/bɪzaːniːbiː/</sub> |
+| 3sg | ew | **bizanîbe**<br><sub>بزانیبە</sub><br><sub>/bɪzaːniːbɛ/</sub> |
+| 1pl | em | **bizanîbin**<br><sub>بزانیبن</sub><br><sub>/bɪzaːniːbɯn/</sub> |
+| 2pl | hûn | **bizanîbin**<br><sub>بزانیبن</sub><br><sub>/bɪzaːniːbɯn/</sub> |
+| 3pl | ew | **bizanîbin**<br><sub>بزانیبن</sub><br><sub>/bɪzaːniːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*zanîn* (زانین) “to know” — present stem **zan**, past stem **zanî**, transitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nezanîbim**<br><sub>نەزانیبم</sub><br><sub>/nɛzaːniːbɯm/</sub> |
+| 2sg | tu | **nezanîbî**<br><sub>نەزانیبی</sub><br><sub>/nɛzaːniːbiː/</sub> |
+| 3sg | ew | **nezanîbe**<br><sub>نەزانیبە</sub><br><sub>/nɛzaːniːbɛ/</sub> |
+| 1pl | em | **nezanîbin**<br><sub>نەزانیبن</sub><br><sub>/nɛzaːniːbɯn/</sub> |
+| 2pl | hûn | **nezanîbin**<br><sub>نەزانیبن</sub><br><sub>/nɛzaːniːbɯn/</sub> |
+| 3pl | ew | **nezanîbin**<br><sub>نەزانیبن</sub><br><sub>/nɛzaːniːbɯn/</sub> |
 
 ## Imperative
 

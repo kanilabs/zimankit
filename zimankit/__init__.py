@@ -10,14 +10,20 @@ Quick API::
 
 from __future__ import annotations
 
-__version__ = "0.5.1"
+__version__ = "0.6.0"
 
 from .shared_utils.lid import identify
 from .shared_utils.text_helpers import detect_script
 
 
 def _lang(text: str, lang: str | None) -> str:
-    return lang or ("ckb" if detect_script(text) == "arabic" else "kmr")
+    if lang:
+        return lang
+    script = detect_script(text)
+    # text with no letters (١٢٪, ٣٠/٤) goes by its digits and signs: Arabic-script ones are Sorani
+    if script == "arabic" or (script == "none" and any("؀" <= c <= "ۿ" for c in text)):
+        return "ckb"
+    return "kmr"
 
 
 def normalize(text: str, lang: str | None = None) -> str:

@@ -66,14 +66,40 @@
 
 *hejîn* (هەژین) “to shake, to tremble” — present stem **hej**, past stem **hejî**, intransitive
 
-| person | pronoun | Present perfect | Past perfect |
-|---|---|---|---|
-| 1sg | ez | **hejîme**<br><sub>هەژیمە</sub><br><sub>/hɛʒiːmɛ/</sub> | **hejîbûm**<br><sub>هەژیبووم</sub><br><sub>/hɛʒiːbuːm/</sub> |
-| 2sg | tu | **hejiyî**<br><sub>هەژیی</sub><br><sub>/hɛʒɪjiː/</sub> | **hejîbûyî**<br><sub>هەژیبوویی</sub><br><sub>/hɛʒiːbuːjiː/</sub> |
-| 3sg | ew | **hejiye**<br><sub>هەژیە</sub><br><sub>/hɛʒɪjɛ/</sub> | **hejîbû**<br><sub>هەژیبوو</sub><br><sub>/hɛʒiːbuː/</sub> |
-| 1pl | em | **hejîne**<br><sub>هەژینە</sub><br><sub>/hɛʒiːnɛ/</sub> | **hejîbûn**<br><sub>هەژیبوون</sub><br><sub>/hɛʒiːbuːn/</sub> |
-| 2pl | hûn | **hejîne**<br><sub>هەژینە</sub><br><sub>/hɛʒiːnɛ/</sub> | **hejîbûn**<br><sub>هەژیبوون</sub><br><sub>/hɛʒiːbuːn/</sub> |
-| 3pl | ew | **hejîne**<br><sub>هەژینە</sub><br><sub>/hɛʒiːnɛ/</sub> | **hejîbûn**<br><sub>هەژیبوون</sub><br><sub>/hɛʒiːbuːn/</sub> |
+| person | pronoun | Present perfect | Perfect negative | Past perfect | Past perfect negative |
+|---|---|---|---|---|---|
+| 1sg | ez | **hejîme**<br><sub>هەژیمە</sub><br><sub>/hɛʒiːmɛ/</sub> | **nehejîme**<br><sub>نەهەژیمە</sub><br><sub>/nɛhɛʒiːmɛ/</sub> | **hejîbûm**<br><sub>هەژیبووم</sub><br><sub>/hɛʒiːbuːm/</sub> | **nehejîbûm**<br><sub>نەهەژیبووم</sub><br><sub>/nɛhɛʒiːbuːm/</sub> |
+| 2sg | tu | **hejiye**<br><sub>هەژیە</sub><br><sub>/hɛʒɪjɛ/</sub> | **nehejiye**<br><sub>نەهەژیە</sub><br><sub>/nɛhɛʒɪjɛ/</sub> | **hejîbûyî**<br><sub>هەژیبوویی</sub><br><sub>/hɛʒiːbuːjiː/</sub> | **nehejîbûyî**<br><sub>نەهەژیبوویی</sub><br><sub>/nɛhɛʒiːbuːjiː/</sub> |
+| 3sg | ew | **hejiye**<br><sub>هەژیە</sub><br><sub>/hɛʒɪjɛ/</sub> | **nehejiye**<br><sub>نەهەژیە</sub><br><sub>/nɛhɛʒɪjɛ/</sub> | **hejîbû**<br><sub>هەژیبوو</sub><br><sub>/hɛʒiːbuː/</sub> | **nehejîbû**<br><sub>نەهەژیبوو</sub><br><sub>/nɛhɛʒiːbuː/</sub> |
+| 1pl | em | **hejîne**<br><sub>هەژینە</sub><br><sub>/hɛʒiːnɛ/</sub> | **nehejîne**<br><sub>نەهەژینە</sub><br><sub>/nɛhɛʒiːnɛ/</sub> | **hejîbûn**<br><sub>هەژیبوون</sub><br><sub>/hɛʒiːbuːn/</sub> | **nehejîbûn**<br><sub>نەهەژیبوون</sub><br><sub>/nɛhɛʒiːbuːn/</sub> |
+| 2pl | hûn | **hejîne**<br><sub>هەژینە</sub><br><sub>/hɛʒiːnɛ/</sub> | **nehejîne**<br><sub>نەهەژینە</sub><br><sub>/nɛhɛʒiːnɛ/</sub> | **hejîbûn**<br><sub>هەژیبوون</sub><br><sub>/hɛʒiːbuːn/</sub> | **nehejîbûn**<br><sub>نەهەژیبوون</sub><br><sub>/nɛhɛʒiːbuːn/</sub> |
+| 3pl | ew | **hejîne**<br><sub>هەژینە</sub><br><sub>/hɛʒiːnɛ/</sub> | **nehejîne**<br><sub>نەهەژینە</sub><br><sub>/nɛhɛʒiːnɛ/</sub> | **hejîbûn**<br><sub>هەژیبوون</sub><br><sub>/hɛʒiːbuːn/</sub> | **nehejîbûn**<br><sub>نەهەژیبوون</sub><br><sub>/nɛhɛʒiːbuːn/</sub> |
+
+## Past subjunctive
+
+*hejîn* (هەژین) “to shake, to tremble” — present stem **hej**, past stem **hejî**, intransitive
+
+| person | pronoun | Past subjunctive |
+|---|---|---|
+| 1sg | ez | **bihejîbim**<br><sub>بهەژیبم</sub><br><sub>/bɪhɛʒiːbɯm/</sub> |
+| 2sg | tu | **bihejîbî**<br><sub>بهەژیبی</sub><br><sub>/bɪhɛʒiːbiː/</sub> |
+| 3sg | ew | **bihejîbe**<br><sub>بهەژیبە</sub><br><sub>/bɪhɛʒiːbɛ/</sub> |
+| 1pl | em | **bihejîbin**<br><sub>بهەژیبن</sub><br><sub>/bɪhɛʒiːbɯn/</sub> |
+| 2pl | hûn | **bihejîbin**<br><sub>بهەژیبن</sub><br><sub>/bɪhɛʒiːbɯn/</sub> |
+| 3pl | ew | **bihejîbin**<br><sub>بهەژیبن</sub><br><sub>/bɪhɛʒiːbɯn/</sub> |
+
+## Past subjunctive negative
+
+*hejîn* (هەژین) “to shake, to tremble” — present stem **hej**, past stem **hejî**, intransitive
+
+| person | pronoun | Past subjunctive negative |
+|---|---|---|
+| 1sg | ez | **nehejîbim**<br><sub>نەهەژیبم</sub><br><sub>/nɛhɛʒiːbɯm/</sub> |
+| 2sg | tu | **nehejîbî**<br><sub>نەهەژیبی</sub><br><sub>/nɛhɛʒiːbiː/</sub> |
+| 3sg | ew | **nehejîbe**<br><sub>نەهەژیبە</sub><br><sub>/nɛhɛʒiːbɛ/</sub> |
+| 1pl | em | **nehejîbin**<br><sub>نەهەژیبن</sub><br><sub>/nɛhɛʒiːbɯn/</sub> |
+| 2pl | hûn | **nehejîbin**<br><sub>نەهەژیبن</sub><br><sub>/nɛhɛʒiːbɯn/</sub> |
+| 3pl | ew | **nehejîbin**<br><sub>نەهەژیبن</sub><br><sub>/nɛhɛʒiːbɯn/</sub> |
 
 ## Imperative
 
