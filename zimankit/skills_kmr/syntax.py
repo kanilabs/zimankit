@@ -124,6 +124,15 @@ def detect_alignment(sentence: str, analyzer: KmrAnalyzer | None = None) -> Alig
             args.append(Argument(toks[i], i, case, person))
     obl = [a for a in args if a.case == "obl"]
     direct = [a for a in args if a.case == "dir"]
+    if rec.alignment == "ergative" and not obl and len(direct) >= 2:
+        # a name or noun the lexicon does not know reads whole (Nermînê, mirovî); before another
+        # direct argument, its oblique reading is the agent: "Nermînê pirtûk xwend"
+        first = direct[0]
+        if first.token.lower() not in DIRECT_PRONOUNS:
+            ob = next((a for a in an.analyze(first.token) if a.features.get("case") == "obl"), None)
+            if ob is not None:
+                first.case, first.person = "obl", "pl" if ob.features.get("number") == "pl" else "3sg"
+                obl, direct = [first], direct[1:]
     if rec.alignment == "ergative":
         rec.agent = obl[0] if obl else None
         rec.object = direct[0] if direct else None

@@ -4,14 +4,19 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
-Checked against a corpus of Kurdish grammar PDFs (textbooks, reference grammars and spelling guides) converted to text with KurdPDF. The sources are listed in [chapter 21](docs/21-references.md#grammar-pdfs-checked-in-the-060-audit).
+## [0.6.0] - 2026-12-10
+
+Checked against a corpus of Kurdish grammar PDFs (textbooks, reference grammars and spelling guides) converted to text with KurdPDF 0.3.0, with Tesseract OCR for the scanned ones. KurdPDF 0.3.0 also made the books in legacy fonts and those with shifted glyphs readable, and they were checked too. The sources are listed in [chapter 21](docs/21-references.md#grammar-pdfs-checked-in-the-060-audit).
 
 ### Added
 
 - **Kurmanji past subjunctive** (`tense="perfect_subj"`): `bihatibim`, `biçûbim`, `hatibim`, `nehatibim`. Verbs with a preverb drop bi- ([chapter 14](docs/14-kmr-verbs-ergativity.md)).
 - **Kurmanji negative perfects**: `nehatiye`, `nehatibû`.
 - **Central Kurdish verbs** from Wirya Omer Amin's tables: هەڵستان, پشکووتن, چێشتن, کرۆشتن, لێستن, هەڵکردن, هەڵکشان.
-- **Kurmanji function word**: `gelo` (question particle).
+- **Kurmanji function words**: `gelo` (question particle), and the 2sg copula `î`/`yî` written apart ("Tu ji ku derê yî?", "Tu Zozan î", *Hînker 1* pp. 6, 14).
+- **Kurmanji pronoun + future ê** written as one word: `ezê`, `tuyê`, `ewê`, `emê`, `hûnê` ("Ezê biçim deştê", Ibrahim Osman p. 102). These were read as oblique pronouns.
+- **Kurmanji verb** `standin` (to take, to buy): `bistînim` is `bi-` + `stîn` + `-im`, not `b-` + `istîn` of the variant `istandin`.
+- Tested on Python 3.14; the GitHub Actions are on their current major versions.
 
 ### Fixed
 
@@ -22,12 +27,16 @@ Checked against a corpus of Kurdish grammar PDFs (textbooks, reference grammars 
   - A past transitive verb followed by ku that agrees with the agent is accepted, with a note (Thackston §18.5).
   - A second oblique pronoun where a direct one is expected (`min te dît` → `tu`) gets a note.
   - Person agreement accepts every reading of an ambiguous verb form.
+  - A name or noun the lexicon does not know, in the oblique (`Nermînê`, `Mirovî`), is the agent of a past transitive verb before another argument: "Nermînê pirtûk xwend" (Rojava *Ziman 6*, p. 122).
+  - The dependency parser follows the ergativity check: in "Nermînê pirtûk xwend" and "Min cil şûştin" the agent is `nsubj` and the object `obj`.
+- **Language detection**: text with no letters goes by its digits, so `١٢٪` is normalised as Central Kurdish.
 - **Central Kurdish**:
   - هەڵسان has the stems سا/س with the preverb هەڵ.
   - A verb row keeps its declared preverb when the base verb is not listed.
   - `مامۆستایەکە` is read with the definite یەکە rather than یەک + ە, also when corpora list the ezafe form (`نامەی`) as a word: `نامەیەکە` is `نامە+یەکە`.
   - Verbs built on a core verb with a preverb keep it: `هەڵسانەوە` is intransitive, like `هەڵسان`, and `لێوەرگرتن` is `لێوەر` + `گرتن`.
 - **Lexicon build**: perfect forms of Kurmanji verbs are tagged 3sg (the 2sg reading is still given by the analyser), and negative perfects (`nekiriye`, `negirtibûn`) now have their verb as the lemma.
+- **Central Kurdish lexicon**: an indefinite listed as a headword by the bilingual lists (`کتێبێک`, `وتارێک`) is filed under its noun (`کتێب`), so about 200 such lemmas are gone. Lexicalised words such as `کاتێک`, `کەمێک` and `ژیژێک` stay whole.
 
 ## [0.5.1] - 2026-11-21
 
@@ -160,7 +169,8 @@ The first release.
 - **Releases**: wheel, sdist, a Debian package and source archives, built by `scripts/build_release.sh` and published by GitHub Actions when a version tag is pushed. Continuous integration runs the tests on Python 3.11 to 3.13.
 - **Website**: <https://kanilabs.github.io/zimankit/> has the guide, the story of the logo, the brand kit and a live playground that runs zimankit in the browser.
 
-[Unreleased]: https://github.com/kanilabs/zimankit/compare/v0.5.1...develop
+[Unreleased]: https://github.com/kanilabs/zimankit/compare/v0.6.0...develop
+[0.6.0]: https://github.com/kanilabs/zimankit/compare/v0.5.1...v0.6.0
 [0.5.1]: https://github.com/kanilabs/zimankit/compare/v0.5.0...v0.5.1
 [0.5.0]: https://github.com/kanilabs/zimankit/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/kanilabs/zimankit/compare/v0.3.1...v0.4.0

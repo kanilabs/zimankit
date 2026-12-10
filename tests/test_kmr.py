@@ -221,3 +221,37 @@ def test_listed_derived_word_stays_whole():
     assert a.best("pirtûkxaneya").segmentation == "pirtûkxane+ya"
     assert a.best("dermanxaneyê").segmentation == "derman+xane+yê"
     assert a.best("rihetir").pos == "ADJ"
+
+
+def test_second_person_copula_is_written_apart():
+    # Hînker 1 pp. 6, 14: "Tu ji ku derê yî?", "Tu Zozan î"
+    a = KmrAnalyzer(SimpleLexicon())
+    for w in ("î", "yî"):
+        best = a.best(w)
+        assert (best.pos, best.features.get("copula"), best.features.get("person")) == ("AUX", "yes", "2sg")
+
+
+def test_standin_is_a_core_verb():
+    # bistînim is bi- + stîn + -im of standin, not b- + istîn of the variant istandin
+    a = KmrAnalyzer(SimpleLexicon())
+    for w, mood in (("distînim", "indicative"), ("bistînim", "subjunctive"), ("nastîne", "indicative")):
+        best = a.best(w)
+        assert (best.lemma, best.pos, best.features.get("mood")) == ("standin", "VERB", mood)
+
+
+@pytest.mark.parametrize("sentence, agent, obj", [
+    ("Nermînê pirtûk xwend.", "Nermînê", "pirtûk"),   # a name the lexicon does not know, oblique -ê
+    ("Mirovî nan xwar.", "Mirovî", "nan"),             # oblique -î
+    ("Jinê ez dîtim.", "Jinê", "ez"),
+])
+def test_unknown_oblique_noun_is_the_agent(sentence, agent, obj):
+    r = detect_alignment(sentence)
+    assert r.alignment == "ergative"
+    assert (r.agent.token, r.object.token) == (agent, obj)
+
+
+@pytest.mark.parametrize("word, person", [("ezê", "1sg"), ("tuyê", "2sg"), ("emê", "1pl"), ("hûnê", "2pl")])
+def test_pronoun_with_future_e(word, person):
+    # Ibrahim Osman, Rêzimana Kurdî p. 102: "Ezê biçim deştê"; ê is the future, not the oblique ending
+    best = KmrAnalyzer(SimpleLexicon()).best(word)
+    assert (best.pos, best.features.get("person"), best.features.get("case"), best.features.get("tense")) == ("PRON", person, "dir", "fut")

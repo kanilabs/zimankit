@@ -27,7 +27,7 @@ $ zimankit parse "Min pirtûka nû li dibistanê xwend."
 7	.	.	PUNCT	6	punct
 ```
 
-The columns are position, word, dictionary form, word class, head (0 for the root) and relation. Use `--lang ckb` or `--lang kmr` to override the language, which is otherwise detected from the script. `--json` prints everything below.
+The columns are position, word, dictionary form, word class, head (0 for the root) and relation. Use `--lang ckb` or `--lang kmr` to override the language, which is otherwise detected from the script (text with no letters, such as `١٢٪`, goes by its digits). `--json` prints everything below.
 
 ## Python
 
