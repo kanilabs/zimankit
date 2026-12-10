@@ -70,3 +70,4 @@ def test_text_without_letters_goes_by_its_digits():
     import zimankit
     assert zimankit.normalize("١٢٪") == zimankit.normalize("١٢٪", lang="ckb")
     assert zimankit.normalize("12%") == zimankit.normalize("12%", lang="kmr")
+    assert zimankit.parse("١٢٪").lang == "ckb"

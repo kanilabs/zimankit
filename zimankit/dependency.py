@@ -21,7 +21,6 @@ import re
 from dataclasses import asdict, dataclass, field
 
 from .shared_utils.schema import Analysis
-from .shared_utils.text_helpers import detect_script
 from .shared_utils.tokenizer import tokenize
 
 NOMINAL = {"NOUN", "PROPN", "PRON", "ADJ", "NUM"}
@@ -248,7 +247,9 @@ def _explain_position(w: Word, words: list[Word], lang: str) -> str:
 
 
 def parse(sentence: str, lang: str | None = None) -> Parse:
-    lang = lang or ("ckb" if detect_script(sentence) == "arabic" else "kmr")
+    from . import _lang
+
+    lang = _lang(sentence, lang)
     an = _ANALYZERS.setdefault(lang, _analyzer(lang))
     toks = tokenize(sentence)
     cands = [an.analyze(t.text) if t.kind != "punct" else [] for t in toks]
