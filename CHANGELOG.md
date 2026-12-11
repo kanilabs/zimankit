@@ -4,6 +4,20 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+### Added
+
+- **Sorani agent clitics in the parser**: before a past transitive verb, the clitic that closes the first phrase of the verb phrase is marked as the agent, with `clitic=agent`, its person in `enclitic`, and the gloss `A.1SG`, `A.3SG`…: `نان+م خوارد`, `کوڕەکە کتێبێکی نوێ+ی خوێندەوە`, `کتێب+ەکان+یان`, `هەڵ+م گرت`. An ezafe ی before it is only the ezafe (`STEM+INDEF+EZ`). A prepositional phrase before the object and an overt subject are skipped ([chapter 22](docs/22-sentence-structure.md)).
+- **Sorani compound verbs** with کردن: a bare noun before the verb is `compound:lv` (کاری لێکدراو): `کار دەکەم`, `کارم کرد`. `ئەو کارە دەکەم` keeps کارە as the object.
+- **Sorani adjectives without a lexicon**: about 40 common adjectives and the degree endings -تر/-ترین give `ADJ` and `amod` after the ezafe (`پیاوێکی باش`, `کتێبێکی گەورەتر`). Other words stay `nmod`, so `پیاوێکی هەولێر` is not read as an adjective.
+
+### Fixed
+
+- **Sorani place nouns** in خانە and ستان stay whole: `قوتابخانە` was `قوتابخ+انە` (plural); it is now `قوتاب+خانە` (`STEM+PLACE`), with the whole word as its lemma. Also `نەخۆشخانەکە`, `کتێبخانە`, `کارخانە`, `کوردستان` ([chapter 9](docs/09-ckb-morphology.md#without-a-lexicon)).
+- **Sorani stems in ی** (`قوتابی`, `ماسی`, `چای`…) are no longer split as stem + ezafe: `قوتابی هات`.
+- **Sorani ezafe reading before a verb**: a word is not given the ezafe because the next word could also be read as a noun (`قوتابی هات`).
+- **Sorani subject person**: a noun is not the subject of a first or second person verb (`ئەو کارە دەکەم`).
+- **Website**: a word with an agent clitic links to the ergativity and clitic-placement lessons rather than possessives, and compound verb parts link to the compound verb lesson.
+
 ## [0.6.0] - 2026-12-10
 
 Checked against a corpus of Kurdish grammar PDFs (textbooks, reference grammars and spelling guides) converted to text with KurdPDF 0.3.0, with Tesseract OCR for the scanned ones. KurdPDF 0.3.0 also made the books in legacy fonts and those with shifted glyphs readable, and they were checked too. The sources are listed in [chapter 21](docs/21-references.md#grammar-pdfs-checked-in-the-060-audit).

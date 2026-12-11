@@ -63,7 +63,7 @@ w.explanation               # all of it as one text
 | `obj` | object | what the action is done to | Min **pirtûk** xwend |
 | `obl` | oblique | a place, time, goal or other circumstance | li **dibistanê** |
 | `case` | adposition | a preposition or postposition that marks its noun | **li** dibistanê |
-| `amod` | adjective modifier | a known adjective joined by ezafe | |
+| `amod` | adjective modifier | a known adjective joined by ezafe | کتێبێکی **نوێ** |
 | `nmod` | noun modifier | a word joined by ezafe: an attribute or a possessor | pirtûka **nû** |
 | `nmod:poss` | possessor | a pronoun joined by ezafe | jina **min** |
 | `det` | determiner | a demonstrative or similar word | **ئەو** پیاوە |
@@ -79,6 +79,7 @@ w.explanation               # all of it as one text
 | `ccomp` | object clause | a Sorani clause after a verb of saying, knowing or deciding | زانیم کە **هات** |
 | `acl:relcl` | relative clause | a Sorani clause that describes the noun before it | پیاوەکەی کە نانی **خوارد** |
 | `compound:prt` | verb part | the first part of a Sorani verb written apart | **هەڵم** گرت |
+| `compound:lv` | compound verb part (کاری لێکدراو) | the bare noun of a Sorani compound verb with کردن | **کار** دەکەم |
 | `dep` | other | a word the rules could not classify | |
 
 ## How the rules work
@@ -92,19 +93,21 @@ w.explanation               # all of it as one text
    - **Kurmanji, past transitive (ergative):** the oblique word is the subject and the direct word is the object. See [chapter 14](14-kmr-verbs-ergativity.md).
    - **Kurmanji, otherwise:** the direct word is the subject, and with a transitive verb the next word is the object.
    - **Sorani, present:** the first word is the subject, and with a transitive verb the second is the object.
-   - **Sorani, past transitive with a bare verb:** the last nominal carries the agent clitic and is the object (*نانم خوارد*). On a compound verb that word is really the verb's first part (*چارەسەرم کرد*); this is still labelled `obj` for now.
+   - **Sorani, present:** a noun is third person, so it is not the subject of a first or second person verb (*ئەو کارە دەکەم*: کارە is the object).
+   - **Sorani, past transitive with a bare verb:** the agent clitic closes the first phrase of the verb phrase, and that phrase is the object (*نانم خوارد*, *کوڕەکە کتێبێکی نوێی خوێندەوە*). The clitic gets `clitic=agent`, its person in `enclitic`, and the gloss `A.1SG`, `A.3SG`…; an ezafe ی before it is only the ezafe (`enclitic=ezafe`). A prepositional phrase before the object does not take it (*کوڕەکە لە قوتابخانە کتێبەکەی خوێندەوە*), and an overt subject is skipped. On the first part of a split verb the clitic is marked the same way (*هەڵ+م گرت*).
+   - **Sorani compound verbs:** a bare noun right before کردن, with or without the agent clitic, is `compound:lv` (*کار دەکەم*, *کارم کرد*). A noun with a determiner or a definite ending stays the object (*ئەو کارە دەکەم*). دان and بوون are not treated as light verbs, because their bare nouns are often objects or predicates (*پارە دەدەم*, *مامۆستا بوو*).
 7. **Attach the rest.** Other nominals become `obl`, including those after the verb (*Ez diçim malê*). Adverbs, conjunctions and subordinators attach to their clause's verb.
 
 For Kurmanji, the agreement check is the same as `zimankit ergativity`. A plural verb with coordinated arguments (*Ez û tu diçin*) is not reported as an error.
 
 ## Limits
 
-- **Unknown words.** The morphology does not know every word, so an unknown verb can be read as a noun, and adjectives often have the word class `NOUN`. That is why a modifier like *nû* is labelled `nmod` and not `amod`.
+- **Unknown words.** The parser runs without the lexicon, so an unknown verb can be read as a noun, and adjectives often have the word class `NOUN`. That is why a modifier like *nû* is labelled `nmod` and not `amod`. For Sorani a short list of common adjectives (باش, نوێ, گەورە…) and the degree endings -تر/-ترین make `amod`; any other word after the ezafe stays `nmod`, so a place name is not taken for an adjective (پیاوێکی **هەولێر**). See [chapter 9](09-ckb-morphology.md#without-a-lexicon).
 - **Several clauses.** Coordinated verbs are handled. Sorani clauses opened by a subordinator are classified, but a relative clause with no کە (پیاوەکەی دوێنێ دیتت) is not recognised. Kurmanji subordinate clauses (*ku*) are attached without being classified, and `notes` says so.
 - **Free word order.** A Sorani subject pronoun is found by its person, wherever it stands (نان من دەخۆم). With nouns only, the rule relies on order, so an object placed before the subject is read wrongly unless other marks decide it.
 - **Dropped subjects.** Kurdish often leaves out the subject. The verb ending and the Sorani person clitics show it, but no word is added to the structure.
 
-- **Sorani gaps.** The parser knows the core verbs only, so a compound verb outside that list (تێک دەچم) is read word by word, and the noun of `دەستم لێ دا` is labelled `obj`. A definite adjective phrase is recognised only without a transitive verb (پیاوە باشەکە هات), because before one it could be a subject and an object (قوتابخانە کتێبەکەی نارد). `notes` gives Sorani agreement warnings: no agent in a past transitive (من نان خوارد), a clitic on an intransitive (هاتمان), a pronoun that disagrees with the verb (من دەچیت), and a plural verb after a singular definite subject (پیاوەکە دەچن), which is worded as usage because no grammar checked states a rule. See [chapter 23](23-ckb-written-standard.md#not-implemented-yet).
+- **Sorani gaps.** The parser knows the core verbs only, so a compound verb outside that list (تێک دەچم) is read word by word, and the noun of `دەستم لێ دا` is labelled `obj`. Only کردن is a light verb for `compound:lv`. A definite adjective phrase is recognised only without a transitive verb (پیاوە باشەکە هات), because before one it could be a subject and an object (قوتابخانە کتێبەکەی نارد). `notes` gives Sorani agreement warnings: no agent in a past transitive (من نان خوارد), a clitic on an intransitive (هاتمان), a pronoun that disagrees with the verb (من دەچیت), and a plural verb after a singular definite subject (پیاوەکە دەچن), which is worded as usage because no grammar checked states a rule. See [chapter 23](23-ckb-written-standard.md#not-implemented-yet).
 
 If a simple sentence gets a wrong structure, please [open an issue](https://github.com/kanilabs/zimankit/issues) with the sentence.
 

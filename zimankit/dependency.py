@@ -22,6 +22,7 @@ from dataclasses import asdict, dataclass, field
 
 from .shared_utils.schema import Analysis
 from .shared_utils.tokenizer import tokenize
+from .skills_ckb.verbs import SET2
 
 NOMINAL = {"NOUN", "PROPN", "PRON", "ADJ", "NUM"}
 DERIVATION = {"PLACE", "ABST", "ABST|ADJZ", "ADJZ", "POSSR", "AGENT", "DIM", "NISBA", "ADVZ"}
@@ -50,11 +51,12 @@ RELATIONS = {
     "ccomp": ("object clause", "a clause that says what was said, known or decided"),
     "acl:relcl": ("relative clause", "a clause that describes the noun before it"),
     "compound:prt": ("verb part", "the first part of a verb written as separate words, such as a preverb"),
+    "compound:lv": ("compound verb part", "the noun of a compound verb with a light verb, such as کار in کار کردن"),
     "dep": ("other", "a word whose relation the rules could not classify; attached to the verb"),
 }
 KURDISH_TERMS = {  # standard grammar terms: (Kurmanji, Sorani)
     "nsubj": ("kirde", "بکەر"), "obj": ("bireser", "بەرکار"), "case": ("daçek", "ئامرازی پەیوەندی"),
-    "nsubj:pass": ("", "جێگری بکەر"),
+    "nsubj:pass": ("", "جێگری بکەر"), "compound:lv": ("", "کاری لێکدراو"),
     "NOUN": ("navdêr", "ناو"), "PROPN": ("navdêr", "ناو"), "ADJ": ("rengdêr", "ئاوەڵناو"), "PRON": ("cînav", "جێناو"),
     "ADV": ("hoker", "ئاوەڵکار"), "VERB": ("lêker", "کردار"), "NUM": ("hejmar", "ژمارە"),
 }
@@ -137,7 +139,7 @@ def _choose(cands: list[Analysis], nxt: list[Analysis] | None, after_prep: bool,
     else:
         if after_prep:  # بە شەقامدا: the frame's second half
             found = simplest(lambda a: a.features.get("postposition"))
-        if not found and nxt_pos & NOMINAL:
+        if not found and nxt_pos & NOMINAL and nxt[0].pos != "VERB":  # قوتابی هات: هات is a verb, not a modifier
             found = simplest(lambda a: "ezafe" in a.features.get("enclitic", ""))
     return found or best
 
@@ -183,11 +185,87 @@ def _join_split_verbs(words: list[Word], an) -> None:
         n, form = found
         for w in words[i : i + n - 1]:
             w.upos, w.features = "PART", {"verb_part": "yes"}
+        agent = form.features.get("agent")
+        clitic = SET2.get(agent) if isinstance(agent, str) else None
+        host = next((w for w in words[i : i + n - 1] if clitic and w.text.endswith(clitic) and len(w.text) > len(clitic)), None)
+        if host is not None:  # هەڵ+م گرت: the agent clitic on the preverb
+            host.segmentation, host.gloss = f"{host.text[: -len(clitic)]}+{clitic}", f"PVB+A.{agent.upper()}"
+            host.features = {"verb_part": "yes", "enclitic": agent, "clitic": "agent"}
         last = words[i + n - 1]
         last.lemma, last.upos = form.lemma, "VERB"
         last.features = {k: str(x) for k, x in form.features.items() if k != "pos"}
         last.features["transitivity"] = "transitive" if an.verbs.verbs[form.lemma].transitive else "intransitive"
         i += n
+
+
+_AGENT_ENDINGS = {"یان": "3pl", "مان": "1pl", "تان": "2pl", "م": "1sg", "ت": "2sg", "ی": "3sg"}  # longest first
+
+
+def _external_agent(v: Word) -> bool:
+    f = v.features
+    return (v.upos == "VERB" and f.get("agent") == "external" and f.get("transitivity") == "transitive"
+            and f.get("tense") == "past" and not f.get("voice"))
+
+
+def _agent_clitics(words: list[Word], an) -> None:
+    """Sorani past transitive: the agent clitic closes the first phrase of the verb phrase.
+
+    نانم خوارد, ئەوم بینی, کوڕەکە کتێبێکی نوێی خوێندەوە: the clitic sits on the last word of the object
+    phrase, and an ezafe ی before it is only the ezafe.  An overt subject comes first, so when the clause
+    has more than one candidate the clause-initial one is skipped.
+    """
+    start = 0
+    for vi, v in enumerate(words):
+        if v.upos in ("PUNCT", "CCONJ", "SCONJ") or (v.upos == "VERB" and not _external_agent(v)):
+            start = vi + 1
+            continue
+        if v.upos != "VERB":
+            continue
+        clause, start = words[start:vi], vi + 1
+        hosts = []
+        for j, h in enumerate(clause):
+            nxt = clause[j + 1] if j + 1 < len(clause) else v
+            if h.upos in NOMINAL and nxt.upos not in NOMINAL and h.features.get("verb_part") is None:
+                a = _agent_reading(h, an)
+                if a is not None:
+                    hosts.append((j, a))
+        if len(hosts) > 1 and hosts[0][0] == 0:
+            hosts = hosts[1:]
+        if hosts:
+            j, (a, end, person) = hosts[0]
+            _set_agent(clause[j], clause[j - 1] if j else None, a, end, person)
+
+
+LIGHT_VERBS = {"کردن"}  # کار کردن, باس کردن; not دان or بوون, whose bare nouns are often objects or predicates
+
+
+def _light_verb_noun(w: Word, nxt: Word | None, lang: str) -> bool:
+    """کار دەکەم, کارم کرد: a bare noun right before a light verb is part of a compound verb (ئەو کارە دەکەم: an object)."""
+    if lang != "ckb" or nxt is None or nxt.upos != "VERB" or nxt.lemma not in LIGHT_VERBS or w.upos != "NOUN":
+        return False
+    extra = {k for k in w.features if k not in ("enclitic", "clitic")}
+    return not extra and (w.segmentation == w.text or w.features.get("clitic") == "agent")
+
+
+def _agent_reading(h: Word, an):
+    for end, person in _AGENT_ENDINGS.items():
+        if h.text.endswith(end) and len(h.text) > len(end) + 1:
+            for a in an.analyze(h.text):
+                if a.segments and a.segments[-1][0] == end and a.features.get("enclitic", "").split("|")[0] == person:
+                    return a, end, person
+            return None  # the longest ending decides: کتێبیان is never کتێبیا+ن
+    return None
+
+
+def _set_agent(h: Word, prev: Word | None, a: Analysis, end: str, person: str) -> None:
+    after_ezafe = prev is not None and "ezafe" in prev.features.get("enclitic", "")
+    h.lemma, h.segmentation = a.lemma, a.segmentation
+    h.upos = a.pos if a.pos in NOMINAL else h.upos  # پێی لێ هەڵگرت: پێ stays the noun "foot"
+    h.gloss = a.gloss.rsplit("+", 1)[0] + f"+A.{person.upper()}"
+    h.features = {**a.features, "enclitic": person, "clitic": "agent"}
+    if after_ezafe:
+        prev.features = {**prev.features, "enclitic": "ezafe"}
+        prev.gloss = prev.gloss.replace("3SG/EZ", "EZ")
 
 
 def _sorani_clitics(words: list[Word], an) -> None:
@@ -217,6 +295,7 @@ def _sorani_clitics(words: list[Word], an) -> None:
         if _definite_ezafe(words, i):
             words[i].features = {**words[i].features, "ezafe": "e"}
             words[i + 1].upos = "ADJ"
+    _agent_clitics(words, an)
     if any(w.upos == "VERB" for w in words):
         return
     last = next((w for w in reversed(words) if w.upos != "PUNCT"), None)
@@ -312,6 +391,9 @@ def _detail(w: Word, p: Parse) -> str:
             out += " In this ergative clause the object is in the direct case, and the verb agrees with it."
     if w.features.get("ezafe") or "ezafe" in w.features.get("enclitic", ""):
         out += " It ends in the ezafe, which joins it to the modifier after it."
+    if w.features.get("clitic") == "agent":
+        out += (f" The ending -{w.segmentation.rsplit('+', 1)[-1]} is the agent clitic ({w.features['enclitic']}) of the past"
+                " transitive verb: it marks who did the action, on the first phrase of the verb phrase (⁨نانم خوارد⁩: I ate bread).")
     if w.deprel == "root" and w.upos == "VERB" and p.alignment:
         al = p.alignment
         if al.get("alignment") == "ergative":
@@ -452,6 +534,8 @@ def _attach(p: Parse) -> None:
             continue
         if w.features.get("verb_part"):
             link(w, next(x for x in ws[i + 1 :] if x.upos == "VERB"), "compound:prt")
+        elif _light_verb_noun(w, ws[i + 1] if i + 1 < n else None, lang):
+            link(w, ws[i + 1], "compound:lv")
         elif w.upos == "PUNCT":
             link(w, root, "punct")
         elif w.upos == "ADP" and w.features.get("adptype") == "prep":
@@ -507,7 +591,9 @@ def _attach(p: Parse) -> None:
                 person = v.features.get("person", "")
                 late = [w for w in ws if w.id > v.id and w.id not in attached and w.upos == "PRON" and person and w.features.get("person", "-") in person]
                 args = args + late[:1]
-                subj = next((w for w in args if w.upos == "PRON" and person and w.features.get("person", "-") in person), args[0] if args else None)
+                third = not person or "3" in person  # ئەو کارە دەکەم: a noun is third person, so not the subject of دەکەم
+                fallback = args[0] if args and (third or args[0].upos == "PRON") else None
+                subj = next((w for w in args if w.upos == "PRON" and person and w.features.get("person", "-") in person), fallback)
                 obj = next((w for w in args if w is not subj and w.id < v.id), None) if transitive else None
         passive = lang == "ckb" and v.features.get("voice") == "passive"
         for w in args:

@@ -4,7 +4,7 @@
 
 # Central Kurdish: morphology
 
-**On this page:** [Nominal template](#nominal-template) · [Scoring](#scoring) · [Ambiguities kept on purpose](#ambiguities-kept-on-purpose)
+**On this page:** [Nominal template](#nominal-template) · [Scoring](#scoring) · [Ambiguities kept on purpose](#ambiguities-kept-on-purpose) · [Without a lexicon](#without-a-lexicon)
 
 `skills_ckb/morphology.py` — a generate-and-rank analyzer.
 
@@ -73,7 +73,7 @@ a.segmentation, a.gloss, a.features
 
 ## Ambiguities kept on purpose
 
-* final `ی`: ezafe *or* 3sg enclitic (`ماڵی باوکم` vs `ماڵی`) → feature `enclitic=3sg|ezafe`.
+* final `ی`: ezafe *or* 3sg enclitic (`ماڵی باوکم` vs `ماڵی`) → feature `enclitic=3sg|ezafe`. In a sentence the parser settles it: before a past transitive verb the clitic that closes the object phrase is the agent (`enclitic=3sg`, `clitic=agent`), and an ezafe ی before it becomes `enclitic=ezafe` ([chapter 22](22-sentence-structure.md)).
 * `یان`: plural after a vowel *or* 3pl enclitic — both readings are returned, ranked.
 * final `ە`/`یە`: copula, definite ezafe, demonstrative, vocative or short definite → feature `copula=3sg|ezafe.def|dem|voc|def.short`.
 * final `ێ`: indefinite, place or feminine vocative (`کچێ`) → two readings, `POSTP.E` first.
@@ -87,3 +87,12 @@ A cardinal numeral with `ەم` (after a consonant) or `یەم` (after a vowel) i
 ---
 [← Central Kurdish: phonology and IPA (G2P)](08-ckb-phonology-ipa.md) · [⌂ Contents](00-index.md) · [Central Kurdish: verbs →](10-ckb-verbs.md)
 <!-- nav:bottom -->
+
+## Without a lexicon
+
+`zimankit.analyze` and `zimankit.parse` build the analyser with no lexicon, so every stem is unknown. A few rules keep common words right anyway:
+
+* **Place nouns in خانە and ستان** stay whole, with the parts shown: `قوتابخانە` is `قوتاب+خانە` (`STEM+PLACE`, `derivation=place`), and its lemma is the whole word. So is `نەخۆشخانەکە` = `نەخۆش+خانە+کە`, not `قوتابخ+ان+ە`. ستان counts only in words of 7 letters or more (`کوردستان`, `دارستان`), because shorter words in ستان are usually plurals or clitics (`دۆست+ان`). The other derivational endings (گا, گەر, وان, کار, دار) are too short to split safely without a lexicon.
+* **Stems in ی** (`قوتابی`, `ماسی`, `چای`, `برسی`, `کوردی`, `کورسی`, `زەوی`, `ئاشتی`, `دیاری`) are never stem + ezafe or clitic ی: `قوتابی هات`. Their ezafe is written `یی` (`قوتابیی باش`). Words like `نەخۆشی` are left out because both readings are real ("illness", "his patient").
+* **Common adjectives** (`باش`, `نوێ`, `گەورە`, `جوان`, `سوور`… about 40 words, `COMMON_ADJECTIVES`) get the word class `ADJ`.
+

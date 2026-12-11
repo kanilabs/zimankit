@@ -147,6 +147,25 @@ PROCLITICS = (("لە", "PREP.LE"), ("بە", "PREP.BE"), ("بۆ", "PREP.BO"))
 DERIV_PREFIXES = (("بێ", "PRIV"), ("نا", "NEG"), ("هاو", "CO"))  # بێکار, نادیار, هاوکار
 INTERFIXES = ("ەو", "او", "بە", "ە", "و", "")  # compound linkers: گوڵ+ە+گەنم, دەم+و+چاو
 FULL_SCORE_WORDS = frozenset({"تر", "دیکە", "برا"})  # they inflect like any other word: تریش, دیکەوە, براکەم
+# Nouns whose final ی belongs to the stem: never stem + ezafe or clitic ی (قوتابی هات, not قوتاب+ی).
+# Their ezafe is written یی: قوتابیی باش.  Without a lexicon these must be listed.
+I_STEMS = frozenset({"قوتابی", "ماسی", "چای", "برسی", "کوردی", "کورسی", "زەوی", "ئاشتی", "دیاری"})
+# Common adjectives, so that a bare modifier after the ezafe is an adjective without a lexicon
+# (کتێبێکی نوێ, پیاوێکی باش).  A word missing here stays a noun modifier: پیاوێکی هەولێر, پارچەیەکی زێڕ.
+COMMON_ADJECTIVES = frozenset({
+    "باش", "خراپ", "نوێ", "کۆن", "تازە", "گەورە", "بچووک", "جوان", "ناشیرین", "درێژ", "کورت", "بەرز", "نزم",
+    "گەرم", "سارد", "سوور", "سپی", "ڕەش", "زەرد", "سەوز", "شین", "خۆش", "تاڵ", "شیرین", "قورس", "سووک",
+    "پیر", "گەنج", "دوور", "نزیک", "پاک", "پیس", "زیرەک", "تەنگ", "فراوان", "قووڵ", "ئاسان", "گران",
+    "هەرزان", "ساغ", "دەوڵەمەند", "هەژار",
+})
+# Place-noun endings kept in the stem without a lexicon (قوتابخانە, کوردستان), with the shortest such stem:
+# shorter words ending in ستان are usually plurals or clitics (دۆست+ان, دەس+تان).
+PLACE_ENDINGS = (("خانە", 6), ("ستان", 7))
+
+
+def _place_noun(stem: str) -> str | None:
+    """The place ending of قوتابخانە, نەخۆشخانە, کوردستان, دارستان, if the stem is long enough."""
+    return next((end for end, n in PLACE_ENDINGS if stem.endswith(end) and len(stem) >= n), None)
 DERIVED_TAGS = ("NISBA", "ABST", "ADVZ", "PLACE", "AGENT", "POSSR", "SCIENCE", "DIM")
 ADDITIVE_TAILS = frozenset({"", "م", "ت", "ی", "مان", "تان", "یان", "یت", "ین", "ن", "ە", "مە", "یتە", "ینە", "نە"})  # after verb-internal یش
 CLITIC_ADPOSITIONS = frozenset({"پێ", "لێ", "تێ", "بۆ"})  # پێم, لێی, بۆمان
@@ -301,6 +320,8 @@ class CkbAnalyzer:
             return 5.0 + math.log1p(self.lexicon.freq(stem)) / 4
         if stem in self.fw:
             return 4.0
+        if _place_noun(stem) or stem in I_STEMS or stem in COMMON_ADJECTIVES:
+            return 2.0  # قوتابخانە kept whole (not قوتابخ+ان+ە); قوتابی is not قوتاب+ی
         f = self.lexicon.freq(stem)
         return -3.0 + (math.log1p(f) / 3 if f else 0.0)
 
@@ -310,6 +331,8 @@ class CkbAnalyzer:
         results = []
         for stem, segs in cands:
             score = self._stem_score(stem)
+            if segs and segs[0][0] == "ی" and stem + "ی" in I_STEMS:
+                continue  # قوتابی is a stem: قوتاب+ی is never the reading, not even before a modifier
             feats: dict[str, str] = {}
             pos_hint = None
             prev_slot = None
@@ -410,7 +433,12 @@ class CkbAnalyzer:
             pos = "ADP"
             feats["adptype"] = "bare"
             score += 5.0
-        seg_list = prefix + [(lemma_seg(word, stem, segs), "STEM")] + [(f, t) for f, t, _ in segs]
+        stem_seg = [(lemma_seg(word, stem, segs), "STEM")]
+        end = _place_noun(stem)
+        if end and stem_seg[0][0] == stem:  # قوتاب+خانە, کورد+ستان: a derived place noun, its lemma the whole word
+            stem_seg = [(stem[: -len(end)], "STEM"), (end, "PLACE")]
+            feats.setdefault("derivation", "place")
+        seg_list = prefix + stem_seg + [(f, t) for f, t, _ in segs]
         surface = "".join(p for p, _ in prefix) + word
         return Analysis(surface, stem, pos, feats, seg_list, round(score - 0.3 * len(prefix), 3))
 
@@ -463,7 +491,7 @@ class CkbAnalyzer:
     def _choose_pos(self, stem: str, hint: str | None, inflected: bool = False) -> str:
         if stem in self.fw and self.fw[stem][0] in ("PRON", "DET", "NUM"):
             return self.fw[stem][0]  # ئەوانە+ی stays a pronoun
-        known = self.lexicon.pos_of(stem)
+        known = self.lexicon.pos_of(stem) or ({"ADJ"} if stem in COMMON_ADJECTIVES else set())
         if inflected:
             known = known - {"VERB"}  # an infinitive with nominal suffixes is a verbal noun
         if stem in self.fw:

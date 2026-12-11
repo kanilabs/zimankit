@@ -96,7 +96,9 @@ The grade 12 handout and ڕێزمانی وێنەیی agree on this rule:
 2. Otherwise it goes on the first part of a compound or preverb verb, in every tense and polarity: `ڕامان خست`, `ڕامان نەخست`, `ڕامان دەخست`, `ڕامان خستووە`.
 3. On a simple verb it follows `نە` or `دە`, sits inside the perfect, or ends the verb.
 
-zimankit follows all three rules. It still recognises the older shapes `هەڵنەمگرت`, `هەڵدەمگرت` and `هەڵگرتوومە` as a variant.
+A prepositional phrase before the object does not take the clitic: `کوڕەکە لە قوتابخانە کتێبەکەی خوێندەوە`; with the object fronted, `کوڕەکە کتێبەکەی لە قوتابخانە خوێندەوە` is also natural.
+
+zimankit follows all three rules, and the sentence parser marks the clitic on its host with `clitic=agent`. It still recognises the older shapes `هەڵنەمگرت`, `هەڵدەمگرت` and `هەڵگرتوومە` as a variant.
 
 ## Punctuation
 

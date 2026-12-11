@@ -30,7 +30,7 @@
 | Data readers | `.mdx` dictionaries (in-process via `mdict-utils`) · `.zim` wiki dumps (`libzim`) · plain-text corpora |
 | Kaggle dataset | `output/kaggle/` — one row per word, 59 flat columns (features, IPA, syllables, both scripts, definitions, frequency) as CSV · Parquet · SQLite + data card |
 | Outputs | `clean_wordlist_ckb.csv` (329 190 forms) · `clean_wordlist_kmr.csv` (506 407 forms) · lemma tables · variant maps · grammar-rule JSON |
-| Quality | 120+ tests incl. the ground-truth matrix and the tutorial drift check · IPA agrees 96.5 % (ckb) / 97.8 % (kmr) with reference transcriptions in the data |
+| Quality | 530+ tests incl. the ground-truth matrix and the tutorial drift check · IPA agrees 96.5 % (ckb) / 97.8 % (kmr) with reference transcriptions in the data |
 | Dependencies | standard library only for the skills; `mdict-utils`, `libzim` for data ingestion |
 
 <p align="center"><a href="https://kanilabs.github.io/zimankit/playground.html"><img src="https://raw.githubusercontent.com/kanilabs/zimankit/main/assets/brand/screenshots/website-sentence-word.png" width="820" alt="the zimankit playground: a Kurmanji sentence drawn as coloured arrows between its words, with one word explained"></a></p>
@@ -62,6 +62,7 @@ python -m zimankit ipa پیاوەکە کتێبەکەم jinekê dîtin      # pja
 python -m zimankit conjugate کردن
 echo "Min tu dîtim." | python -m zimankit ergativity       # agreement_ok: false
 python -m zimankit parse "Min pirtûka nû li dibistanê xwend."   # head and relation of each word
+python -m zimankit parse "کوڕەکە کتێبێکی نوێی لە قوتابخانە خوێندەوە."   # نوێ+ی carries the agent clitic
 python -m zimankit lid "Ma yew roje şima ra vat ke ziwanê ma zaf rind o"   # zza
 python -m pytest -q
 ```

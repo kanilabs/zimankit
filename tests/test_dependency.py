@@ -56,7 +56,7 @@ def rels(sentence: str) -> list[tuple[str, str, int]]:
     ("Ez ji bo te nameyek dinivîsim.", [("Ez", "nsubj", 6), ("ji", "case", 4), ("bo", "case", 4), ("te", "obl", 6), ("nameyek", "obj", 6),
                                         ("dinivîsim", "root", 0), (".", "punct", 6)]),
     # Sorani: subject, object, ezafe, preposition
-    ("کوڕەکە کتێبێکی نوێی لە قوتابخانە خوێندەوە.", [("کوڕەکە", "nsubj", 6), ("کتێبێکی", "obj", 6), ("نوێی", "nmod", 2), ("لە", "case", 5),
+    ("کوڕەکە کتێبێکی نوێی لە قوتابخانە خوێندەوە.", [("کوڕەکە", "nsubj", 6), ("کتێبێکی", "obj", 6), ("نوێی", "amod", 2), ("لە", "case", 5),
                                                    ("قوتابخانە", "obl", 6), ("خوێندەوە", "root", 0), (".", "punct", 6)]),
     # Sorani: goal -ە on the verb, demonstrative ئەو … -ە, copula -ە
     ("من دەچمە ماڵەوە.", [("من", "nsubj", 2), ("دەچمە", "root", 0), ("ماڵەوە", "obl", 2), (".", "punct", 2)]),
@@ -154,3 +154,92 @@ def test_function_and_module_do_not_collide():
 def test_kmr_roles_follow_the_alignment(sentence, roles):
     p = parse(sentence, lang="kmr")
     assert {w.text: w.deprel for w in p.tokens if w.text in roles} == roles
+
+
+@pytest.mark.parametrize("word", ["قوتابخانە", "نەخۆشخانە", "کتێبخانە", "چاپخانە", "چایخانە", "کارخانە"])
+def test_xane_place_noun_stays_whole(word):
+    # a derived place noun: lemma the whole word, shown as base + خانە, never stem + plural ان + ە (قوتابخ+انە)
+    w = parse(f"ئەو لە {word} دەخوێنێت.", "ckb").tokens[2]
+    assert (w.lemma, w.segmentation, w.gloss, w.upos) == (word, word[:-4] + "+خانە", "STEM+PLACE", "NOUN")
+    assert "number" not in w.features and w.features["derivation"] == "place"
+
+
+def test_xane_place_noun_with_definite():
+    w = parse("نەخۆشەکە لە نەخۆشخانەکە بوو.", "ckb").tokens[2]
+    assert (w.lemma, w.segmentation) == ("نەخۆشخانە", "نەخۆش+خانە+کە")
+
+
+@pytest.mark.parametrize("sentence, host, segmentation, person", [
+    ("کوڕەکە کتێبێکی نوێی لە قوتابخانە خوێندەوە.", "نوێی", "نوێ+ی", "3sg"),  # end of the object phrase
+    ("کوڕەکە کتێبەکەی خوێندەوە.", "کتێبەکەی", "کتێب+ەکە+ی", "3sg"),
+    ("من نانم خوارد.", "نانم", "نان+م", "1sg"),
+    ("نانم خوارد.", "نانم", "نان+م", "1sg"),
+    ("ئەوم بینی.", "ئەوم", "ئەو+م", "1sg"),
+    ("قوتابییەکان کتێبەکانیان کڕی.", "کتێبەکانیان", "کتێب+ەکان+یان", "3pl"),
+])
+def test_sorani_agent_clitic_on_the_verb_phrase(sentence, host, segmentation, person):
+    w = next(t for t in parse(sentence, "ckb").tokens if t.text == host)
+    assert (w.segmentation, w.features.get("enclitic"), w.features.get("clitic")) == (segmentation, person, "agent")
+    assert "agent clitic" in w.detail
+
+
+def test_ezafe_before_the_agent_clitic_is_only_ezafe():
+    ws = parse("کوڕەکە کتێبێکی نوێی لە قوتابخانە خوێندەوە.", "ckb").tokens
+    assert ws[1].features["enclitic"] == "ezafe" and ws[1].gloss == "STEM+INDEF+EZ"
+    assert (ws[2].upos, ws[2].deprel, ws[2].head) == ("ADJ", "amod", 2)
+
+
+def test_no_agent_clitic_in_the_present():
+    ws = parse("ئەو لە قوتابخانە دەخوێنێت.", "ckb").tokens
+    assert not any(w.features.get("clitic") == "agent" for w in ws)
+
+
+@pytest.mark.parametrize("sentence", [
+    "کوڕەکە لە قوتابخانە کتێبەکەی خوێندەوە.",  # the neutral order: the clitic skips the prepositional phrase
+    "کوڕەکە کتێبەکەی لە قوتابخانە خوێندەوە.",  # object fronted
+])
+def test_agent_clitic_with_a_prepositional_phrase(sentence):
+    w = next(t for t in parse(sentence, "ckb").tokens if t.text == "کتێبەکەی")
+    assert (w.deprel, w.features.get("clitic"), w.features.get("enclitic")) == ("obj", "agent", "3sg")
+
+
+@pytest.mark.parametrize("sentence, part, rel", [
+    ("کارم کرد.", "کار+م", "compound:lv"),  # the clitic on the noun of a compound verb
+    ("هەڵم گرت.", "هەڵ+م", "compound:prt"),  # the clitic on a preverb
+])
+def test_agent_clitic_on_the_first_part_of_the_verb(sentence, part, rel):
+    w = parse(sentence, "ckb").tokens[0]
+    assert (w.segmentation, w.deprel, w.features.get("clitic"), w.features.get("enclitic")) == (part, rel, "agent", "1sg")
+
+
+def test_light_verb_compound_and_its_object():
+    assert rels("من کار دەکەم.")[1] == ("کار", "compound:lv", 3)
+    # ئەو کارە: a demonstrative phrase is the object, and a noun cannot be the subject of 1sg دەکەم
+    assert rels("ئەو کارە دەکەم.")[:2] == [("ئەو", "det", 2), ("کارە", "obj", 3)]
+
+
+@pytest.mark.parametrize("sentence, word, upos, rel", [
+    ("پیاوێکی باش هات.", "باش", "ADJ", "amod"),
+    ("کتێبێکی گەورەتر دەخوێنم.", "گەورەتر", "ADJ", "amod"),
+    ("پیاوێکی هەولێر هات.", "هەولێر", "NOUN", "nmod"),  # a place name, not an adjective
+])
+def test_modifier_after_the_ezafe(sentence, word, upos, rel):
+    w = next(t for t in parse(sentence, "ckb").tokens if t.text == word)
+    assert (w.upos, w.deprel) == (upos, rel)
+
+
+@pytest.mark.parametrize("sentence", ["قوتابی هات.", "قوتابی کتێبی خوێندەوە."])
+def test_stem_final_i_is_not_split(sentence):
+    w = parse(sentence, "ckb").tokens[0]
+    assert (w.segmentation, w.deprel) == ("قوتابی", "nsubj")
+
+
+@pytest.mark.parametrize("sentence", ["نانەکە خورا.", "کوڕەکە هات.", "قوتابی هات.", "ماسییەکە مرد."])
+def test_no_agent_clitic_with_passive_or_intransitive_past(sentence):
+    assert not any(w.features.get("clitic") == "agent" for w in parse(sentence, "ckb").tokens)
+
+
+def test_two_clitics_on_the_verb_3sg_agent_last():
+    # بینی+م+ی: the 3sg agent ی stands last, so it means "he/she saw me"
+    v = parse("بینیمی.", "ckb").tokens[0]
+    assert (v.features.get("agent"), v.features.get("object")) == ("3sg", "1sg")

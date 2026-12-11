@@ -89,7 +89,7 @@ On a preverb or compound verb the clitic sits directly on the first part, in eve
 
 The paradigm index keeps one solid key for each form, and the older shapes (`هەڵنەمگرت`, `هەڵدەمگرت`, `هەڵگرتوومە`, `هەڵگرتم`) stay recognised with `variant=clitic_late`.
 
-`FormIndex.lookup_split(tokens)` reads a verb written over two or three tokens: `هەڵم گرت`, `ڕای گەیاند`, `پێک دێم`, `دەست پێ دەکەم`, `دەستم پێ کرد`. The tokens before the last must be exactly the verb's first part, with or without a clitic, so an ordinary pair of words does not join. The sentence parser uses it, and labels the first parts `compound:prt`.
+`FormIndex.lookup_split(tokens)` reads a verb written over two or three tokens: `هەڵم گرت`, `ڕای گەیاند`, `پێک دێم`, `دەست پێ دەکەم`, `دەستم پێ کرد`. The tokens before the last must be exactly the verb's first part, with or without a clitic, so an ordinary pair of words does not join. The sentence parser uses it, and labels the first parts `compound:prt`. A clitic on the first part is marked as the agent: `هەڵم` is `هەڵ+م` (`PVB+A.1SG`, `clitic=agent`). With a stated object the parser marks the clitic on the object instead (`نان+م خوارد`, gloss `A.1SG`).
 
 `standard_spelling(verb, form)` gives the spacing the standard writes, and the tutorial pages show it first with the solid form in small type. `Verb.always_split` says whether the first part is written apart even with no clitic: noun or adjective + light verb, and `پێ تێ لێ پێک تێک ڕێک`. The other preverbs split only around a clitic (`هەڵدەگرم`, but `هەڵم گرت`).
 

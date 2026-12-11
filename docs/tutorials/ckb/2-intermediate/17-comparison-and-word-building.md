@@ -57,7 +57,7 @@ The analyzer recognises these suffixes and also tells you when it is unsure:
 |---|---|---|---|---|
 | **گەورەتر** | گەورە+تر | STEM+CMPR | گەورە | degree=cmp |
 | **گەورەترین** | گەورە+ترین | STEM+SUPL | گەورە | degree=sup |
-| **کوردستان** | کوردستان | STEM | کوردستان | — |
+| **کوردستان** | کورد+ستان | STEM+PLACE | کوردستان | derivation=place |
 | **ڕۆژانە** | ڕۆژ+انە | STEM+ADVZ | ڕۆژ | derivation=adverbial |
 | **پارەدار** | پارە+دار | STEM+POSSR | پارە | derivation=possessor |
 | **کرێکار** | کرێ+کار | STEM+AGENT | کرێ | derivation=agent |
