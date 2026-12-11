@@ -1,4 +1,27 @@
 // Playground, Sentence tab: draw zimankit.parse() as a dependency diagram and explain whatever is clicked.
+
+// The reader's choice for a contested Sorani form (guide.html#person-order), shared by every tool and kept in this browser.
+window.zkPersonOrder = (function () {
+  const KEY = "zimankit-person-order";
+  const choices = [["both", "Accept both orders"], ["agent_last", "Agent last: گرتمی “he caught me”"], ["agent_first", "Agent first: گرتیم “he caught me”"]];
+  const bound = [];
+  function get() {
+    let v = "both";
+    try { v = localStorage.getItem(KEY) || "both"; } catch (e) { /* storage blocked */ }
+    return choices.some(([c]) => c === v) ? v : "both";
+  }
+  function bind(select, onChange) {
+    select.value = get();
+    bound.push(select);
+    select.addEventListener("change", () => {
+      try { localStorage.setItem(KEY, select.value); } catch (e) { /* storage blocked */ }
+      bound.forEach((s) => { if (s !== select && s.isConnected) s.value = select.value; });
+      onChange();
+    });
+  }
+  return { choices, get, bind };
+})();
+
 (function () {
   const EXAMPLES = [
     ["Min pirtûka nû li dibistanê xwend.", "I read the new book at school."],
@@ -10,10 +33,11 @@
     ["من دەچمە ماڵەوە.", "I go home."],
     ["ئەو پیاوە باشە.", "That man is good."],
     ["من و تۆ دەچینە بازاڕ.", "You and I go to the market."],
+    ["گرتمیان.", "They caught me (agent last) or I caught them (agent first): set the person-marker order."],
   ];
   const GROUP = {
     root: "root", nsubj: "nsubj", "nsubj:pass": "nsubj", obj: "obj", obl: "obl", case: "case", amod: "mod", nmod: "mod", "nmod:poss": "mod",
-    det: "det", nummod: "det", conj: "conj", cc: "conj", advmod: "adv", aux: "fn", cop: "fn", mark: "fn", punct: "fn", dep: "fn", "compound:prt": "fn", "compound:lv": "fn", advcl: "conj", ccomp: "conj", "acl:relcl": "conj",
+    det: "det", nummod: "det", conj: "conj", cc: "conj", advmod: "adv", aux: "fn", cop: "fn", mark: "fn", punct: "fn", dep: "fn", "compound:prt": "fn", "compound:lvc": "fn", advcl: "conj", ccomp: "conj", "acl:relcl": "conj",
   };
   const SVG = "http://www.w3.org/2000/svg";
   const $ = (id) => document.getElementById(id);
@@ -385,9 +409,10 @@
     try {
       py.globals.set("S_TEXT", text);
       py.globals.set("S_LANG", $("s-lang").value);
+      py.globals.set("S_ORDER", $("s-order").value);
       parsed = JSON.parse(py.runPython(`
 import json, zimankit
-json.dumps(zimankit.parse(S_TEXT, S_LANG or None).to_dict(), ensure_ascii=False)
+json.dumps(zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_dict(), ensure_ascii=False)
 `));
     } catch (e) {
       parsed = null;
@@ -432,6 +457,7 @@ json.dumps(zimankit.parse(S_TEXT, S_LANG or None).to_dict(), ensure_ascii=False)
       });
       $("s-input").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 250); });
       $("s-lang").addEventListener("change", render);
+      window.zkPersonOrder.bind($("s-order"), render);
     },
     failed() { clearDetails(); state("", "The analyser could not start. Check your connection and reload the page."); },
     ready(instance) {

@@ -4,7 +4,7 @@
 
 # Central Kurdish: verbs
 
-**On this page:** [Stems](#stems) · [Agreement](#agreement) · [Paradigm of کردن (excerpt, from `python -m zimankit conjugate کردن`)](#paradigm-of-کردن-excerpt-from-python--m-zimankit-conjugate-کردن) · [Words built on the verb](#words-built-on-the-verb) · [Tenses and negatives](#tenses-and-negatives) · [Where the agent clitic goes on a verb with a first part](#where-the-agent-clitic-goes-on-a-verb-with-a-first-part) · [Object clitics](#object-clitics)
+**On this page:** [Stems](#stems) · [Agreement](#agreement) · [Paradigm of کردن (excerpt, from `python -m zimankit conjugate کردن`)](#paradigm-of-کردن-excerpt-from-python--m-zimankit-conjugate-کردن) · [Words built on the verb](#words-built-on-the-verb) · [Tenses and negatives](#tenses-and-negatives) · [Where the agent clitic goes on a verb with a first part](#where-the-agent-clitic-goes-on-a-verb-with-a-first-part) · [Object clitics](#object-clitics) · [Two person markers on one verb](#two-person-markers-on-one-verb)
 
 `skills_ckb/verbs.py` describes a verb with **infinitive, past stem, present stem, transitivity, preverb, -ەوە suffix** and generates every single-word form. The analyzer recognises verbs by looking the token up in the inverted paradigm (`FormIndex`).
 
@@ -103,9 +103,39 @@ A pronoun object makes six times as many forms, so these are recognised by strip
 | `هەڵیدەگرم` | I pick it up | first part + clitic + verb |
 | `بمگرە` | catch me! | `ب` + clitic + imperative (not `ت`, `تان`) |
 | `بینیمیت` | I saw you | 1st or 2nd person agent, then the object ending |
-| `گرتمی`, `بردینیان` | he caught me, they took us | object, then a 3rd person agent |
+| `گرتمی`, `بردینیان` | he caught me, they took us | object, then a 3rd person agent (agent last) |
+| `گرتیم`, `بردیانین` | he caught me, they took us | 3rd person agent, then the object (agent first) |
 
 The result has `object=<person>`.
+
+## Two person markers on one verb
+
+With a first or second person agent the agent clitic comes first and the object ending last (`بینیمیت` *I saw you*, `بینیتم` *you saw me*). With a third person agent the sources disagree:
+
+* **agent last**: `گرت+م+ی` *he caught me*, `گرت+م+یان` *they caught me*, `برد+ین+یان` *they took us*. Gharib & Pye (2018) record بینیتی *did he see you?* in this shape and call it puzzling. The native-speaker review for this project gives بینیمی *he saw me*.
+* **agent first**: `گرت+ی+م`, `گرت+یان+م` (گرتیانم), `برد+یان+ین`. Ahmadi (2021, §5.1 and Table 3) gives the agent before the patient as the usual order.
+
+A third view treats agent-last as the written norm and agent-first (گرتیانم, بینییم) as colloquial Silêmanî speech. The sources disagree on which is usual, which is why this is a setting.
+
+`گرتمیان` is ambiguous: *they caught me* (agent last) or *I caught them* (agent first). The ی+ن agent-first combination is left out, because گرتین and بینین are usually other words.
+
+The analyser therefore takes a **person-marker order** setting:
+
+| value | effect |
+|---|---|
+| `both` (default) | both shapes; agent last ranks 0.1 higher where one spelling has both readings |
+| `agent_last` | only object-then-agent |
+| `agent_first` | only agent-then-object |
+
+```python
+from zimankit import analyze, parse
+from zimankit.skills_ckb.morphology import CkbAnalyzer
+analyze("گرتمیان", person_order="agent_first")   # 1sg agent, 3pl object
+CkbAnalyzer(person_order="agent_last").best("گرتمی")
+parse("گرتیانم.", person_order="agent_first")
+```
+
+On the command line, `analyze` and `parse` take `--person-order {both,agent_last,agent_first}`. The playground has the same choice as a menu. These readings carry `order=agent_last|agent_first`, and the gloss names the roles: `VERB+P.1SG+A.3SG` is object 1sg, agent 3sg. All cases are tabulated in [tutorial 22](tutorials/ckb/3-advanced/22-clitic-placement.md#two-person-markers-on-one-verb-choose-your-order).
 
 ## Elements stripped before lookup
 

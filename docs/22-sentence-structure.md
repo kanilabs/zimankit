@@ -20,7 +20,7 @@ The [playground](https://kanilabs.github.io/zimankit/playground.html) draws the 
 $ zimankit parse "Min pirtûka nû li dibistanê xwend."
 1	Min	min	PRON	6	nsubj
 2	pirtûka	pirtûk	NOUN	6	obj
-3	nû	nû	NOUN	2	nmod
+3	nû	nû	ADJ	2	amod
 4	li	li	ADP	5	case
 5	dibistanê	dibistan	NOUN	6	obl
 6	xwend	xwendin	VERB	0	root
@@ -51,6 +51,8 @@ w.position, w.detail        # where it stands, and what its form says
 w.explanation               # all of it as one text
 ```
 
+Sorani `parse()` also takes `person_order="both"|"agent_last"|"agent_first"` (CLI `--person-order`), which settles the contested order of two person markers on a past verb (`گرتمی` or `گرتیم` *he caught me*): see [chapter 10](10-ckb-verbs.md#two-person-markers-on-one-verb).
+
 `p.to_dict()` gives the same as plain data. The code is in [`zimankit/dependency.py`](../zimankit/dependency.py).
 
 ## Relations
@@ -79,7 +81,7 @@ w.explanation               # all of it as one text
 | `ccomp` | object clause | a Sorani clause after a verb of saying, knowing or deciding | زانیم کە **هات** |
 | `acl:relcl` | relative clause | a Sorani clause that describes the noun before it | پیاوەکەی کە نانی **خوارد** |
 | `compound:prt` | verb part | the first part of a Sorani verb written apart | **هەڵم** گرت |
-| `compound:lv` | compound verb part (کاری لێکدراو) | the bare noun of a Sorani compound verb with کردن | **کار** دەکەم |
+| `compound:lvc` | compound verb part (کاری لێکدراو) | the noun or adjective of a Sorani light-verb compound: any bare noun with کردن, listed ones with دان, بوون, گرتن, کێشان, هێنان, خستن | **کار** دەکەم, **وێنە**م گرت, **بەکار**م هێنا |
 | `dep` | other | a word the rules could not classify | |
 
 ## How the rules work
@@ -95,19 +97,19 @@ w.explanation               # all of it as one text
    - **Sorani, present:** the first word is the subject, and with a transitive verb the second is the object.
    - **Sorani, present:** a noun is third person, so it is not the subject of a first or second person verb (*ئەو کارە دەکەم*: کارە is the object).
    - **Sorani, past transitive with a bare verb:** the agent clitic closes the first phrase of the verb phrase, and that phrase is the object (*نانم خوارد*, *کوڕەکە کتێبێکی نوێی خوێندەوە*). The clitic gets `clitic=agent`, its person in `enclitic`, and the gloss `A.1SG`, `A.3SG`…; an ezafe ی before it is only the ezafe (`enclitic=ezafe`). A prepositional phrase before the object does not take it (*کوڕەکە لە قوتابخانە کتێبەکەی خوێندەوە*), and an overt subject is skipped. On the first part of a split verb the clitic is marked the same way (*هەڵ+م گرت*).
-   - **Sorani compound verbs:** a bare noun right before کردن, with or without the agent clitic, is `compound:lv` (*کار دەکەم*, *کارم کرد*). A noun with a determiner or a definite ending stays the object (*ئەو کارە دەکەم*). دان and بوون are not treated as light verbs, because their bare nouns are often objects or predicates (*پارە دەدەم*, *مامۆستا بوو*).
+   - **Sorani compound verbs:** a bare noun right before کردن, with or without the agent clitic, is `compound:lvc` (*کار دەکەم*, *کارم کرد*). A noun with a determiner or a definite ending stays the object (*ئەو کارە دەکەم*). With دان, بوون, گرتن, کێشان, هێنان and خستن only listed nouns form a compound (*هانی دا*, *گوێم دا*, *ئاگادار بووم*, *وێنەم گرت*, *جگەرەم کێشا*, *دوا خستن*), because their other bare nouns are objects or predicates (*پارە دەدەم*, *نانم دا*, *مامۆستا بوو*). The noun part of a split verb is `compound:lvc` too (*بەکارم هێنا*, *دەستم پێ کرد*); a preverb is `compound:prt` (*هەڵم گرت*, پێ). The label is UD's `compound:lvc`, as in the Darbest Sorani treebank.
 7. **Attach the rest.** Other nominals become `obl`, including those after the verb (*Ez diçim malê*). Adverbs, conjunctions and subordinators attach to their clause's verb.
 
 For Kurmanji, the agreement check is the same as `zimankit ergativity`. A plural verb with coordinated arguments (*Ez û tu diçin*) is not reported as an error.
 
 ## Limits
 
-- **Unknown words.** The parser runs without the lexicon, so an unknown verb can be read as a noun, and adjectives often have the word class `NOUN`. That is why a modifier like *nû* is labelled `nmod` and not `amod`. For Sorani a short list of common adjectives (باش, نوێ, گەورە…) and the degree endings -تر/-ترین make `amod`; any other word after the ezafe stays `nmod`, so a place name is not taken for an adjective (پیاوێکی **هەولێر**). See [chapter 9](09-ckb-morphology.md#without-a-lexicon).
+- **Unknown words.** The parser runs without the lexicon, so an unknown verb can be read as a noun, and adjectives often have the word class `NOUN`. A short list of common adjectives (Kurmanji *baş, nû, mezin…*; Sorani باش, نوێ, گەورە…) and, for Sorani, the degree endings -تر/-ترین make `amod`; any other word after the ezafe stays `nmod`, so a place name is not taken for an adjective (پیاوێکی **هەولێر**). See [chapter 9](09-ckb-morphology.md#without-a-lexicon).
 - **Several clauses.** Coordinated verbs are handled. Sorani clauses opened by a subordinator are classified, but a relative clause with no کە (پیاوەکەی دوێنێ دیتت) is not recognised. Kurmanji subordinate clauses (*ku*) are attached without being classified, and `notes` says so.
 - **Free word order.** A Sorani subject pronoun is found by its person, wherever it stands (نان من دەخۆم). With nouns only, the rule relies on order, so an object placed before the subject is read wrongly unless other marks decide it.
 - **Dropped subjects.** Kurdish often leaves out the subject. The verb ending and the Sorani person clitics show it, but no word is added to the structure.
 
-- **Sorani gaps.** The parser knows the core verbs only, so a compound verb outside that list (تێک دەچم) is read word by word, and the noun of `دەستم لێ دا` is labelled `obj`. Only کردن is a light verb for `compound:lv`. A definite adjective phrase is recognised only without a transitive verb (پیاوە باشەکە هات), because before one it could be a subject and an object (قوتابخانە کتێبەکەی نارد). `notes` gives Sorani agreement warnings: no agent in a past transitive (من نان خوارد), a clitic on an intransitive (هاتمان), a pronoun that disagrees with the verb (من دەچیت), and a plural verb after a singular definite subject (پیاوەکە دەچن), which is worded as usage because no grammar checked states a rule. See [chapter 23](23-ckb-written-standard.md#not-implemented-yet).
+- **Sorani gaps.** The parser knows the core verbs only, so a compound verb outside that list (تێک دەچم) is read word by word, and the noun of `دەستم لێ دا` is labelled `obj`. Only کردن is a light verb for `compound:lvc`. A definite adjective phrase is recognised only without a transitive verb (پیاوە باشەکە هات), because before one it could be a subject and an object (قوتابخانە کتێبەکەی نارد). `notes` gives Sorani agreement warnings: no agent in a past transitive (من نان خوارد), a clitic on an intransitive (هاتمان), a pronoun that disagrees with the verb (من دەچیت), and a plural verb after a singular definite subject (پیاوەکە دەچن), which is worded as usage because no grammar checked states a rule. See [chapter 23](23-ckb-written-standard.md#not-implemented-yet).
 
 If a simple sentence gets a wrong structure, please [open an issue](https://github.com/kanilabs/zimankit/issues) with the sentence.
 

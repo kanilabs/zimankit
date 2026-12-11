@@ -43,6 +43,13 @@ def test_conjugate_and_ergativity(capsys):
 
 
 def test_parse_command(capsys):
-    assert run(capsys, "parse", "Ew baş e.").splitlines()[:3] == ["1\tEw\tew\tPRON\t2\tnsubj", "2\tbaş\tbaş\tNOUN\t0\troot", "3\te\te\tAUX\t2\tcop"]
+    assert run(capsys, "parse", "Ew baş e.").splitlines()[:3] == ["1\tEw\tew\tPRON\t2\tnsubj", "2\tbaş\tbaş\tADJ\t0\troot", "3\te\te\tAUX\t2\tcop"]
     out = json.loads(run(capsys, "parse", "--json", "Min tu dîtî."))
     assert out["lang"] == "kmr" and out["alignment"]["alignment"] == "ergative"
+
+
+def test_person_order_option(capsys):
+    assert "A.1SG+P.3PL" in run(capsys, "analyze", "گرتمیان", "--person-order", "agent_first")
+    assert "P.1SG+A.3PL" in run(capsys, "analyze", "گرتمیان", "--person-order", "agent_last")
+    out = run(capsys, "parse", "گرتیانم.", "--lang", "ckb", "--person-order", "agent_first")
+    assert "گرتن" in out

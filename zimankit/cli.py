@@ -81,11 +81,11 @@ def cmd_translit(a) -> None:
         print(" ".join(conv(tok.text) if tok.kind == "word" else tok.text for tok in tokenize(t)))
 
 
-def _analyzer(lang: str):
+def _analyzer(lang: str, person_order: str = "both"):
     if lang == "ckb":
         from .skills_ckb.morphology import CkbAnalyzer
 
-        return CkbAnalyzer()
+        return CkbAnalyzer(person_order=person_order)
     from .skills_kmr.morphology import KmrAnalyzer
 
     return KmrAnalyzer()
@@ -97,7 +97,9 @@ def cmd_analyze(a) -> None:
     cache: dict[str, object] = {}
     for t in _inputs(a.text):
         lang = _lang_of(t, a.lang)
-        an = cache.setdefault(lang, _analyzer(lang))
+        if lang not in cache:
+            cache[lang] = _analyzer(lang, a.person_order)
+        an = cache[lang]
         for w in words(t):
             res = an.analyze(w)[: a.top]  # type: ignore[attr-defined]
             if a.json:
@@ -136,7 +138,7 @@ def cmd_parse(a) -> None:
     from .dependency import parse
 
     for t in _inputs(a.text):
-        p = parse(t, a.lang)
+        p = parse(t, a.lang, a.person_order)
         if a.json:
             print(json.dumps(p.to_dict(), ensure_ascii=False))
             continue
@@ -186,16 +188,21 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--plain", action="store_true", help="ckb: do not mark the inferred bizroke")
     p.add_argument("--syllables", action="store_true")
     add("translit", cmd_translit, "ckb Arabic->Latin, kmr Latin->Arabic")
+    order_help = ("ckb: order of two person markers on a past verb, where sources disagree: "
+                  "agent_last (گرتمی 'he caught me'), agent_first (گرتیم), or both (default)")
     p = add("analyze", cmd_analyze, "morphological analysis")
     p.add_argument("--top", type=int, default=1)
     p.add_argument("--json", action="store_true")
+    p.add_argument("--person-order", choices=["both", "agent_last", "agent_first"], default="both", help=order_help)
     p = add("conjugate", cmd_conjugate, "full verb paradigm", text=False)
     p.add_argument("infinitive")
     p.add_argument("--present", help="present stem for verbs not in the reference list")
     p.add_argument("--transitive", choices=["yes", "no"])
     add("ergativity", cmd_ergativity, "kmr clause alignment / agreement check")
     add("validate", cmd_validate, "orthographic validation of words")
-    add("parse", cmd_parse, "sentence structure: head and relation of each word").add_argument("--json", action="store_true")
+    p = add("parse", cmd_parse, "sentence structure: head and relation of each word")
+    p.add_argument("--json", action="store_true")
+    p.add_argument("--person-order", choices=["both", "agent_last", "agent_first"], default="both", help=order_help)
     p = add("rules", cmd_rules, "export grammar_rules_<lang>.json", text=False)
     p.add_argument("--out")
     a = ap.parse_args(argv)

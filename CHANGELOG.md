@@ -7,12 +7,21 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 ### Added
 
 - **Sorani agent clitics in the parser**: before a past transitive verb, the clitic that closes the first phrase of the verb phrase is marked as the agent, with `clitic=agent`, its person in `enclitic`, and the gloss `A.1SG`, `A.3SG`…: `نان+م خوارد`, `کوڕەکە کتێبێکی نوێ+ی خوێندەوە`, `کتێب+ەکان+یان`, `هەڵ+م گرت`. An ezafe ی before it is only the ezafe (`STEM+INDEF+EZ`). A prepositional phrase before the object and an overt subject are skipped ([chapter 22](docs/22-sentence-structure.md)).
-- **Sorani compound verbs** with کردن: a bare noun before the verb is `compound:lv` (کاری لێکدراو): `کار دەکەم`, `کارم کرد`. `ئەو کارە دەکەم` keeps کارە as the object.
+- **Sorani compound verbs** with کردن: a bare noun before the verb is `compound:lvc` (کاری لێکدراو): `کار دەکەم`, `کارم کرد`. `ئەو کارە دەکەم` keeps کارە as the object. Other light verbs take listed nouns: `هانی دا`, `گوێم دا`, `ئاگادار بووم`, `وێنەم گرت`, `جگەرەم کێشا`, `دوا خستن` (`نانم دا` stays an object). The noun part of a split verb (`بەکارم هێنا`, `دەستم پێ کرد`) is `compound:lvc`, and a preverb stays `compound:prt`. The label is UD's `compound:lvc`, as in the Darbest Sorani treebank.
+- **Person-marker order setting** for the contested Sorani forms with two person markers on a past verb. With a 3rd person agent, sources disagree whether the object comes first (`گرتمی`, `گرتمیان`, `بردینیان`: he/they caught me, they took us) or the agent does (`گرتیم`, `گرتیانم`, `بردیانین`), and `گرتمیان` is also *I caught them* under the second order. `analyze()`, `parse()` and `CkbAnalyzer` take `person_order="both"|"agent_last"|"agent_first"` (default `both`), and the CLI `analyze` and `parse` commands take `--person-order`. The playground has a menu for it in the Sentence tab and the analyze tool, remembered in the browser. Readings carry `order=…`, and glosses mark roles as `P.1SG+A.3SG`. Explained in the [guide](site/pages/guide.html#person-order), [chapter 10](docs/10-ckb-verbs.md#two-person-markers-on-one-verb) and [tutorial 22](docs/tutorials/ckb/3-advanced/22-clitic-placement.md#two-person-markers-on-one-verb-choose-your-order).
+- **Kurmanji adjectives without a lexicon**: about 50 common adjectives give `ADJ` and `amod` after the ezafe (`darê mezin`, `pirtûka nû`, `Mirovê baş hat`).
+- **Kurmanji Badini ezafe** -î on masculine nouns (`darî mezin`, `kurî baş`), beside standard -ê. The oblique reading is kept (`Kurî ez dîtim`).
+- **Sorani informal spellings**: the copula ە after a stem in ی without the glide (`کوردیە` for `کوردییە`, ranked below the standard form, `spelling=informal`), and the ezafe written once after a stem in ی before a known adjective (`قوتابی باش` for `قوتابیی باش`, `amod`).
+- **Sorani agent-first forms on stems in ی**: `بینییانین` and `بینیانین` (one ی written for two) are *they saw us*, and `بینیانم` is *they saw me*.
+- **Sorani adjective copula** endings ن, ین, یت on common adjectives: `باشن`, `باشین`, `گەورەیت`.
 - **Sorani adjectives without a lexicon**: about 40 common adjectives and the degree endings -تر/-ترین give `ADJ` and `amod` after the ezafe (`پیاوێکی باش`, `کتێبێکی گەورەتر`). Other words stay `nmod`, so `پیاوێکی هەولێر` is not read as an adjective.
 
 ### Fixed
 
 - **Sorani place nouns** in خانە and ستان stay whole: `قوتابخانە` was `قوتابخ+انە` (plural); it is now `قوتاب+خانە` (`STEM+PLACE`), with the whole word as its lemma. Also `نەخۆشخانەکە`, `کتێبخانە`, `کارخانە`, `کوردستان` ([chapter 9](docs/09-ckb-morphology.md#without-a-lexicon)).
+- **Sorani demonstratives** in ە: `ئەمانە باشن.` read ئەمانە as a verb (lemma مان) through the goal-ە rule. Function words are now skipped, so ئەمانە is `PRON nsubj` and باشن is the `ADJ` root.
+- **Sorani parser cache**: `parse()` built a new analyser on every call.
+- **Sorani plural + possessor**: `دۆستانتان` was `دۆ+ستان+تان` (a place noun); the place ending now needs a stem of three letters, and plural ان before a possessor clitic ranks first: `دۆست+ان+تان`, `ژن+ان+مان`.
 - **Sorani stems in ی** (`قوتابی`, `ماسی`, `چای`…) are no longer split as stem + ezafe: `قوتابی هات`.
 - **Sorani ezafe reading before a verb**: a word is not given the ezafe because the next word could also be read as a noun (`قوتابی هات`).
 - **Sorani subject person**: a noun is not the subject of a first or second person verb (`ئەو کارە دەکەم`).

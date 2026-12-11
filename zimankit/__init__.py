@@ -45,22 +45,29 @@ def to_ipa(word: str, lang: str | None = None) -> str:
 _ANALYZERS: dict = {}
 
 
-def analyze(word: str, lang: str | None = None):
+def analyze(word: str, lang: str | None = None, person_order: str = "both"):
+    """Ranked analyses of *word*.  *person_order* (Sorani only) picks the order of two person markers
+    on a past verb, where the sources disagree: ``"both"``, ``"agent_last"`` (گرتمی "he caught me")
+    or ``"agent_first"`` (گرتیم "he caught me"); see docs/10-ckb-verbs.md."""
     lg = _lang(word, lang)
-    if lg not in _ANALYZERS:
+    key = (lg, person_order if lg == "ckb" else "")
+    if key not in _ANALYZERS:
         if lg == "ckb":
-            from .skills_ckb.morphology import CkbAnalyzer as A
+            from .skills_ckb.morphology import CkbAnalyzer
+
+            _ANALYZERS[key] = CkbAnalyzer(person_order=person_order)
         else:
-            from .skills_kmr.morphology import KmrAnalyzer as A
-        _ANALYZERS[lg] = A()
-    return _ANALYZERS[lg].analyze(word)
+            from .skills_kmr.morphology import KmrAnalyzer
+
+            _ANALYZERS[key] = KmrAnalyzer()
+    return _ANALYZERS[key].analyze(word)
 
 
-def parse(sentence: str, lang: str | None = None):
+def parse(sentence: str, lang: str | None = None, person_order: str = "both"):
     """Dependency structure of a sentence: see zimankit.dependency."""
     from .dependency import parse as f
 
-    return f(sentence, lang)
+    return f(sentence, lang, person_order)
 
 
 __all__ = ["analyze", "normalize", "parse", "to_ipa", "identify", "detect_script", "__version__"]

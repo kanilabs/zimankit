@@ -590,3 +590,75 @@ def test_listed_indefinite_ranks_under_its_noun():
     a = CkbAnalyzer(lex)
     assert a.best("کتێبێک").segmentation == "کتێب+ێک"
     assert a.best("کاتێک").segmentation == "کاتێک"
+
+
+# Two person markers on a past verb: a 3rd person agent may come last (گرتمی) or first (گرتیم).
+PERSON_ORDER_CASES = [
+    # word, agent_last reading, agent_first reading  (agent, object) or None
+    ("گرتمی", ("3sg", "1sg"), None),
+    ("گرتیم", None, ("3sg", "1sg")),
+    ("گرتیانم", None, ("3pl", "1sg")),
+    ("بردینیان", ("3pl", "1pl"), None),
+    ("بردیانین", None, ("3pl", "1pl")),
+    ("گرتمیان", ("3pl", "1sg"), ("1sg", "3pl")),
+    ("بینیمیت", ("1sg", "2sg"), ("1sg", "2sg")),
+    ("بینیتم", ("2sg", "1sg"), ("2sg", "1sg")),
+]
+
+
+def _roles(an, word):
+    a = an.best(word)
+    if a is None or "object" not in a.features:
+        return None
+    return a.features["agent"], a.features["object"]
+
+
+@pytest.mark.parametrize("word, last, first", PERSON_ORDER_CASES)
+def test_person_order_modes(word, last, first):
+    assert _roles(CkbAnalyzer(person_order="agent_last"), word) == last
+    assert _roles(CkbAnalyzer(person_order="agent_first"), word) == first
+    both = [(a.features.get("agent"), a.features.get("object")) for a in CkbAnalyzer().analyze(word)]
+    for reading in (last, first):
+        if reading:
+            assert reading in both
+    if last:  # agent last ranks first where a spelling has both readings
+        assert _roles(CkbAnalyzer(), word) == last
+
+
+def test_person_order_glosses_and_feature():
+    a = CkbAnalyzer().best("گرتمی")
+    assert (a.segmentation, a.gloss, a.features["order"]) == ("گرت+م+ی", "VERB+P.1SG+A.3SG", "agent_last")
+    a = CkbAnalyzer().best("گرتیانم")
+    assert (a.segmentation, a.gloss, a.features["order"]) == ("گرت+یان+م", "VERB+A.3PL+P.1SG", "agent_first")
+
+
+def test_person_order_rejects_unknown_value():
+    with pytest.raises(ValueError):
+        CkbAnalyzer(person_order="object_first")
+
+
+@pytest.mark.parametrize("word, seg", [("باشن", "باش+ن"), ("باشین", "باش+ین"), ("گەورەیت", "گەورە+یت")])
+def test_adjective_copula(word, seg):
+    assert CkbAnalyzer().best(word).segmentation == seg
+
+
+@pytest.mark.parametrize("word, seg, gloss", [
+    ("بینییانین", "بینی+یان+ین", "VERB+A.3PL+P.1PL"),
+    ("بینیانین", "بینی+ان+ین", "VERB+A.3PL+P.1PL"),  # one ی written for two
+    ("بینیانم", "بینی+ان+م", "VERB+A.3PL+P.1SG"),
+])
+def test_agent_first_on_stems_in_i(word, seg, gloss):
+    a = CkbAnalyzer().best(word)
+    assert (a.segmentation, a.gloss) == (seg, gloss)
+
+
+def test_informal_copula_without_glide():
+    an = CkbAnalyzer()
+    a = an.best("کوردیە")
+    assert (a.segmentation, a.features.get("spelling")) == ("کوردی+ە", "informal")
+    assert an.best("کوردییە").segmentation == "کوردی+یە"  # the standard spelling ranks first
+
+
+@pytest.mark.parametrize("word, seg", [("دۆستانتان", "دۆست+ان+تان"), ("ژنانمان", "ژن+ان+مان"), ("کوردستان", "کورد+ستان")])
+def test_plural_and_possessor_stack(word, seg):
+    assert CkbAnalyzer().best(word).segmentation == seg

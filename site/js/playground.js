@@ -66,7 +66,8 @@
       examples: ["کتێبەکەم", "ماڵەکانمان", "jinekê", "xwendiye", "دەچم"],
       start: "کتێبەکەم\nماڵەکانمان\njinekê\nxwendiye",
       opts: [{ id: "top", label: "Show other readings too" }],
-      call: (text, o, lang) => ["analyze", { text, lang, top: o.top ? 3 : 1 }],
+      selects: [{ id: "person_order", label: "Person-marker order (Sorani)", order: true }],
+      call: (text, o, lang) => ["analyze", { text, lang, top: o.top ? 3 : 1, person_order: o.person_order || "both" }],
       summary: (d) => `${d.length} word${d.length === 1 ? "" : "s"}`,
       render(d, box) {
         const rows = [];
@@ -418,6 +419,16 @@
       i.dataset.opt = o.id;
       l.append(" " + o.label);
       i.addEventListener("change", run);
+    });
+    (c.selects || []).forEach((f) => {
+      const l = h("label", "field-inline", opts);
+      l.append(f.label + " ");
+      const i = h("select", "", l);
+      i.dataset.opt = f.id;
+      window.zkPersonOrder.choices.forEach(([v, text]) => { const o = h("option", "", i, text); o.value = v; });
+      window.zkPersonOrder.bind(i, run);
+      const why = h("a", "", l, "why?");
+      why.href = "guide.html#person-order";
     });
     (c.fields || []).forEach((f) => {
       const l = h("label", "field-inline", opts);

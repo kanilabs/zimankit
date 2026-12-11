@@ -17,7 +17,7 @@ def rels(sentence: str) -> list[tuple[str, str, int]]:
     # verbs written over several tokens
     ("هەڵم گرت.", [("هەڵم", "compound:prt", 2), ("گرت", "root", 0), (".", "punct", 2)]),
     ("ڕای گەیاند.", [("ڕای", "compound:prt", 2), ("گەیاند", "root", 0), (".", "punct", 2)]),
-    ("دەستم پێ کرد.", [("دەستم", "compound:prt", 3), ("پێ", "compound:prt", 3), ("کرد", "root", 0), (".", "punct", 3)]),
+    ("دەستم پێ کرد.", [("دەستم", "compound:lvc", 3), ("پێ", "compound:prt", 3), ("کرد", "root", 0), (".", "punct", 3)]),
     ("دەستم لێ دا.", [("دەستم", "obj", 3), ("لێ", "compound:prt", 3), ("دا", "root", 0), (".", "punct", 3)]),
     ("من کتێبەکەم هەڵ گرت.", [("من", "nsubj", 4), ("کتێبەکەم", "obj", 4), ("هەڵ", "compound:prt", 4), ("گرت", "root", 0), (".", "punct", 4)]),
     # subordinate clauses: the main verb stays the root
@@ -42,7 +42,7 @@ def rels(sentence: str) -> list[tuple[str, str, int]]:
     # ergative: oblique agent, direct object
     ("Min pirtûk xwend.", [("Min", "nsubj", 3), ("pirtûk", "obj", 3), ("xwend", "root", 0), (".", "punct", 3)]),
     # ezafe, preposition
-    ("Min pirtûka nû li dibistanê xwend.", [("Min", "nsubj", 6), ("pirtûka", "obj", 6), ("nû", "nmod", 2), ("li", "case", 5),
+    ("Min pirtûka nû li dibistanê xwend.", [("Min", "nsubj", 6), ("pirtûka", "obj", 6), ("nû", "amod", 2), ("li", "case", 5),
                                             ("dibistanê", "obl", 6), ("xwend", "root", 0), (".", "punct", 6)]),
     # present tense, possessor, object without case marking
     ("Jina min nan dixwe.", [("Jina", "nsubj", 4), ("min", "nmod:poss", 1), ("nan", "obj", 4), ("dixwe", "root", 0), (".", "punct", 4)]),
@@ -89,13 +89,14 @@ def test_sorani_grammar_terms():
 
 
 @pytest.mark.parametrize("sentence, part", [
-    ("من نان خوارد.", "agent clitic"), ("هاتمان.", "هاتین"), ("من دەچیت.", "1sg"), ("پیاوەکە دەچن.", "Usage"),
+    ("من نان خوارد.", "agent clitic"), ("هاتمان.", "هاتین"), ("نان خواردم.", "نانم"), ("نان خواردوومە.", "نانم"),
+    ("کار کردم.", "کارم"), ("من دەچیت.", "1sg"), ("پیاوەکە دەچن.", "Usage"),
 ])
 def test_sorani_agreement_warnings(sentence, part):
     assert any(part in n for n in parse(sentence).notes), parse(sentence).notes
 
 
-@pytest.mark.parametrize("sentence", ["من نانم خوارد.", "ئازاد نانی خوارد.", "هاتین.", "من دەچم.", "پیاوەکە هات.", "نانم خوارد."])
+@pytest.mark.parametrize("sentence", ["من نانم خوارد.", "ئازاد نانی خوارد.", "هاتین.", "من دەچم.", "پیاوەکە هات.", "نانم خوارد.", "نانم خواردووە.", "خواردم.", "کارم کرد."])
 def test_no_agreement_warning(sentence):
     assert not [n for n in parse(sentence).notes if "agreement" in n or "Usage" in n]
 
@@ -148,8 +149,8 @@ def test_function_and_module_do_not_collide():
 @pytest.mark.parametrize("sentence, roles", [
     ("Nermînê pirtûk xwend.", {"Nermînê": "nsubj", "pirtûk": "obj"}),
     ("Min cil şûştin.", {"Min": "nsubj", "cil": "obj"}),
-    ("Jinê nanê germ xwar.", {"Jinê": "nsubj", "nanê": "obj", "germ": "nmod"}),
-    ("Mirovê baş hat.", {"Mirovê": "nsubj", "baş": "nmod"}),
+    ("Jinê nanê germ xwar.", {"Jinê": "nsubj", "nanê": "obj", "germ": "amod"}),
+    ("Mirovê baş hat.", {"Mirovê": "nsubj", "baş": "amod"}),
 ])
 def test_kmr_roles_follow_the_alignment(sentence, roles):
     p = parse(sentence, lang="kmr")
@@ -204,7 +205,7 @@ def test_agent_clitic_with_a_prepositional_phrase(sentence):
 
 
 @pytest.mark.parametrize("sentence, part, rel", [
-    ("کارم کرد.", "کار+م", "compound:lv"),  # the clitic on the noun of a compound verb
+    ("کارم کرد.", "کار+م", "compound:lvc"),  # the clitic on the noun of a compound verb
     ("هەڵم گرت.", "هەڵ+م", "compound:prt"),  # the clitic on a preverb
 ])
 def test_agent_clitic_on_the_first_part_of_the_verb(sentence, part, rel):
@@ -213,7 +214,7 @@ def test_agent_clitic_on_the_first_part_of_the_verb(sentence, part, rel):
 
 
 def test_light_verb_compound_and_its_object():
-    assert rels("من کار دەکەم.")[1] == ("کار", "compound:lv", 3)
+    assert rels("من کار دەکەم.")[1] == ("کار", "compound:lvc", 3)
     # ئەو کارە: a demonstrative phrase is the object, and a noun cannot be the subject of 1sg دەکەم
     assert rels("ئەو کارە دەکەم.")[:2] == [("ئەو", "det", 2), ("کارە", "obj", 3)]
 
@@ -243,3 +244,41 @@ def test_two_clitics_on_the_verb_3sg_agent_last():
     # بینی+م+ی: the 3sg agent ی stands last, so it means "he/she saw me"
     v = parse("بینیمی.", "ckb").tokens[0]
     assert (v.features.get("agent"), v.features.get("object")) == ("3sg", "1sg")
+
+
+def test_sorani_demonstrative_is_not_a_verb():
+    t = parse("ئەمانە باشن.").tokens
+    assert (t[0].upos, t[0].deprel) == ("PRON", "nsubj")
+    assert (t[1].upos, t[1].deprel) == ("ADJ", "root")
+
+
+@pytest.mark.parametrize("order, agent", [("agent_last", "3pl"), ("agent_first", "1sg"), ("both", "3pl")])
+def test_parse_person_order(order, agent):
+    w = parse("گرتمیان.", "ckb", order).tokens[0]
+    assert w.features["agent"] == agent
+
+
+@pytest.mark.parametrize("sentence, noun", [
+    ("هانی دا.", "هانی"), ("گوێم دا.", "گوێم"), ("ئاگادار بووم.", "ئاگادار"), ("وێنەم گرت.", "وێنەم"),
+    ("جگەرەم کێشا.", "جگەرەم"), ("بەکارم هێنا.", "بەکارم"), ("دەستم پێ کرد.", "دەستم"), ("کارم کرد.", "کارم"),
+])
+def test_sorani_light_verb_compounds(sentence, noun):
+    assert {w: r for w, r, _ in rels(sentence)}[noun] == "compound:lvc"
+
+
+@pytest.mark.parametrize("sentence, word, rel", [
+    ("نانم دا.", "نانم", "obj"), ("پارە دەدەم.", "پارە", "obj"), ("هەڵم گرت.", "هەڵم", "compound:prt"),
+])
+def test_sorani_not_light_verb_compounds(sentence, word, rel):
+    assert {w: r for w, r, _ in rels(sentence)}[word] == rel
+
+
+def test_sorani_unwritten_ezafe_before_adjective():
+    assert {w: r for w, r, _ in rels("قوتابی باش هات.")}["باش"] == "amod"
+    assert {w: r for w, r, _ in rels("قوتابی هات.")}["قوتابی"] == "nsubj"
+
+
+@pytest.mark.parametrize("sentence", ["darê mezin hat.", "darî mezin hat.", "kurî baş hat."])
+def test_kmr_ezafe_adjective_including_badini(sentence):
+    t = parse(sentence, "kmr").tokens
+    assert (t[1].upos, t[1].deprel, t[1].head) == ("ADJ", "amod", 1)

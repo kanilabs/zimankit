@@ -36,22 +36,28 @@ def _lang(text: str, lang: str | None) -> str:
     return lang or ("ckb" if detect_script(text) == "arabic" else "kmr")
 
 
-def _analyzer(lang: str):
-    if lang == "ckb":
-        from zimankit.skills_ckb.morphology import CkbAnalyzer as A
-    else:
-        from zimankit.skills_kmr.morphology import KmrAnalyzer as A
-    return _CACHE.setdefault(lang, A())
+def _analyzer(lang: str, person_order: str = "both"):
+    key = (lang, person_order if lang == "ckb" else "")
+    if key not in _CACHE:
+        if lang == "ckb":
+            from zimankit.skills_ckb.morphology import CkbAnalyzer
+
+            _CACHE[key] = CkbAnalyzer(person_order=person_order)
+        else:
+            from zimankit.skills_kmr.morphology import KmrAnalyzer
+
+            _CACHE[key] = KmrAnalyzer()
+    return _CACHE[key]
 
 
 _CACHE: dict = {}
 
 
-def analyze(text: str, lang: str | None = None, top: int = 1) -> list[dict]:
+def analyze(text: str, lang: str | None = None, top: int = 1, person_order: str = "both") -> list[dict]:
     out = []
     for w in words(text):
         lg = _lang(w, lang)
-        out.append({"word": w, "lang": lg, "analyses": [a.to_dict() for a in _analyzer(lg).analyze(w)[:top]]})
+        out.append({"word": w, "lang": lg, "analyses": [a.to_dict() for a in _analyzer(lg, person_order).analyze(w)[:top]]})
     return out
 
 

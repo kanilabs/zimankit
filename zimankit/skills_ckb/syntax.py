@@ -5,6 +5,7 @@ leaves out the subject, so they speak only when the words needed to judge are th
 
 * a past transitive verb with no agent anywhere: من نان خوارد (نانم خوارد);
 * an agent clitic on an intransitive past: هاتمان (هاتین);
+* an agent clitic on the verb although an object precedes it: نان خواردم, نان خواردوومە (نانم خوارد, نانم خواردووە);
 * a subject pronoun whose person differs from the verb's: من دەچیت;
 * a plural verb after a singular definite subject: پیاوەکە دەچن.  This last is common usage, and no
   grammar checked states a rule, so it is worded as a question of usage.
@@ -43,6 +44,14 @@ def _verb_warnings(v, words: list) -> list[str]:
         before = [w for w in words if w.id < v.id and w.upos != "PUNCT"]
         if before and not any(w.features.get("enclitic") or w.upos == "PART" or w.text.endswith(tuple(_AGENT_CLITICS)) for w in before):
             return [f"Possible agreement problem: the past of a transitive verb needs an agent clitic on an earlier word or on {v.text}."]
+    agent = ft.get("agent")
+    if (agent in _SET1_PAST and ft.get("transitivity") == "transitive" and ft.get("tense") in ("past", "present_perfect")
+            and "object" not in ft and v.id > 1):
+        prev = words[v.id - 2]
+        if prev.upos == "NOUN" and prev.deprel in ("obj", "compound:lvc") and not prev.features.get("enclitic") and prev.segmentation == prev.text:
+            clitic = next(c for c, p in _AGENT_CLITICS.items() if p == agent)
+            return [f"Possible agreement problem: with an object before the verb, standard Sorani puts the agent clitic on the object: "
+                    f"{prev.text}{clitic} … (not on {v.text})."]
     person = ft.get("person")
     if subject is None or not person:
         return []

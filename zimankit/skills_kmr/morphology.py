@@ -62,9 +62,19 @@ INFLECTIONS: tuple[tuple[str, str, dict[str, str], str | None], ...] = (
     ("yê", "EZ.M|OBL.F", {"definite": "def", "number": "sg"}, "V"),
     ("î", "OBL.M", {"definite": "def", "number": "sg", "case": "obl", "gender": "m"}, "C"),
     ("yî", "OBL.M", {"definite": "def", "number": "sg", "case": "obl", "gender": "m"}, "V"),
+    # Badini masculine ezafe (darî mezin, kurî baş) for standard -ê: picked by the parser before a modifier
+    ("î", "EZ.M", {"definite": "def", "number": "sg", "ezafe": "yes", "gender": "m", "dialect": "badini"}, "C"),
     ("o", "VOC.M", {"number": "sg", "case": "voc", "gender": "m"}, "C"),
     ("in", "INDEF.PL", {"definite": "ind", "number": "pl", "case": "dir"}, "C"),
 )
+# Common adjectives, so that a bare modifier after the ezafe is an adjective without a lexicon
+# (pirtûka nû, darê mezin).  A word missing here stays a noun modifier: pirtûka Ehmed.
+COMMON_ADJECTIVES = frozenset({
+    "baş", "xirab", "nû", "kevn", "mezin", "biçûk", "piçûk", "gewre", "spehî", "xweşik", "dirêj", "kurt", "bilind",
+    "nizm", "germ", "sar", "sor", "spî", "reş", "zer", "kesk", "şîn", "xweş", "tal", "şîrîn", "giran", "sivik",
+    "pîr", "ciwan", "dûr", "nêzîk", "paqij", "qirêj", "zîrek", "teng", "fireh", "kûr", "hêsan", "biha", "erzan",
+    "dewlemend", "feqîr", "jîr", "nexweş", "westiyayî", "kêfxweş", "bextewar", "rast", "çewt", "zû", "dereng",
+})
 DERIVATIONS: tuple[tuple[str, str, str], ...] = (
     ("ahî", "ABST", "NOUN"), ("tî", "ABST", "NOUN"), ("anî", "ABST", "NOUN"), ("î", "ABST|ADJZ", "NOUN"),
     ("dar", "POSSR", "ADJ"), ("van", "AGENT", "NOUN"), ("kar", "AGENT", "NOUN"), ("ger", "AGENT", "NOUN"),
@@ -204,6 +214,8 @@ class KmrAnalyzer:
         for stem, segs, feats, pos_hint in self._candidates(word):
             score = self._stem_score(stem) + sum(self._affix_cost(f) for f, _ in segs)
             known = self.lexicon.pos_of(stem) | ({self.fw[stem][0]} if stem in self.fw else set())
+            if not known and stem in COMMON_ADJECTIVES:
+                known = {"ADJ"}
             if segs:
                 known = known - {"VERB"}  # infinitive + case suffix = verbal noun (dîtina)
             g = self.lexicon.gender_of(stem)
