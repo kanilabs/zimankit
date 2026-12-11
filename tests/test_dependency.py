@@ -332,5 +332,30 @@ def test_split_verb_agent(text, verb, clitic):
 
 @pytest.mark.parametrize("text", ["هاتم.", "دەخۆم.", "خواردم."])
 def test_verb_endings_kept(text):
-    rows = [r.split("\t") for r in parse(text).to_conllu(True, verb_agents=text != "خواردم.").splitlines() if r[:1].isdigit()]
-    assert [r[0] for r in rows] == ["1", "2"]  # agreement endings, or verb_agents=False
+    rows = [r.split("\t") for r in parse(text).to_conllu(True, "pronoun" if text != "خواردم." else "agreement").splitlines() if r[:1].isdigit()]
+    assert [r[0] for r in rows] == ["1", "2"]  # agreement endings, or agent_clitic="agreement"
+
+
+@pytest.mark.parametrize("text", ["من گرتم.", "من نانم خوارد.", "کوڕەکە نانی خوارد."])
+def test_doubled_agent_clitic_is_expl(text):
+    rows = _conllu_rows(text)
+    assert [r[1] for r in rows if r[7] == "nsubj"] == [text.split()[0]]  # one subject per verb
+    assert [r[3] for r in rows if r[7] == "expl"] == ["PRON"]
+    assert "expl" not in {r[7] for r in _conllu_rows("نانم خوارد.")}  # no free subject: the clitic is nsubj
+
+
+@pytest.mark.parametrize("text", ["من نانم خوارد.", "خواردم.", "کتێبەکەم خوارد.", "من گرتمی."])
+def test_agent_clitic_as_agreement(text):
+    rows = [r.split("\t") for r in parse(text).to_conllu(True, "agreement").splitlines() if r[:1].isdigit()]
+    assert not any("-" in r[0] for r in rows) and "expl" not in {r[7] for r in rows}
+    assert [r[7] for r in rows].count("nsubj") == (1 if text.startswith("من") else 0)
+
+
+def test_agent_clitic_agreement_keeps_other_splits():
+    rows = [r.split("\t") for r in parse("کتێبەکەم لە ماڵەوەیە.").to_conllu(True, "agreement").splitlines() if r[:1].isdigit()]
+    assert {"nmod:poss", "cop"} <= {r[7] for r in rows}
+
+
+def test_agent_clitic_bad_value():
+    with pytest.raises(ValueError):
+        parse("خواردم.").to_conllu(True, "both")

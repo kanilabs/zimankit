@@ -65,11 +65,14 @@ python -m zimankit parse "Min pirtûka nû li dibistanê xwend."   # head and re
 python -m zimankit parse "کوڕەکە کتێبێکی نوێی لە قوتابخانە خوێندەوە."   # نوێ+ی carries the agent clitic
 python -m zimankit parse "کتێبەکەم لە ماڵەوەیە." --split-clitics   # CoNLL-U, clitics as UD multiword tokens
 python -m zimankit analyze گرتیانم --person-order agent_first   # contested order: they caught me
+python -m zimankit parse "من نانم خوارد." --agent-clitic agreement   # contested: clitic as agreement, not split
 python -m zimankit lid "Ma yew roje şima ra vat ke ziwanê ma zaf rind o"   # zza
 python -m pytest -q
 ```
 
 Some Sorani forms are contested among speakers and grammars. When a past verb carries both an agent and an object marker and the agent is 3rd person, the object may come first (`گرتمی` *he caught me*) or the agent may (`گرتیم`); Wirya Omer Amin's grammar puts the agent last only for *he/she* (`گرتمی` but `گرتیانم` *they caught me*). You choose the order: `person_order="both"|"agent_last"|"agent_first"|"agent_last_3sg"` in `analyze()` and `parse()`, `--person-order` on the CLI, or the menu in the playground. See the [guide](https://kanilabs.github.io/zimankit/guide.html#person-order) and [tutorial 22](https://github.com/kanilabs/zimankit/blob/main/docs/tutorials/ckb/3-advanced/22-clitic-placement.md#two-person-markers-on-one-verb-choose-your-order).
+
+The grammars also differ on what the agent clitic of a past verb is. *Kurdî polî 9* treats it as a pronoun that refers back to the agent. Wirya Omer Amin treats it as the verb's agreement with the agent (ڕێکەوتن). In CoNLL-U with split clitics you choose with `agent_clitic="pronoun"|"agreement"` in `Parse.to_conllu()`, or `--agent-clitic` on the CLI. With `pronoun`, من نانم خوارد gives نان + م, with من as the subject and the clitic as `expl`. With `agreement`, نانم stays one word ([chapter 22](https://github.com/kanilabs/zimankit/blob/main/docs/22-sentence-structure.md#the-agent-clitic-pronoun-or-agreement)).
 
 Build the wordlists from your own data:
 

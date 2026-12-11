@@ -18,7 +18,20 @@ What is split, and how it attaches:
 * an object clitic inside a present or imperative verb: ``obj`` (دە+ت+بینم gives دەبینم + ت, هەڵ+ی+دەگرم).
 
 * the agent clitic on its own past verb: ``nsubj`` (خوارد+م, نە+م+خوارد, خواردوو+م+ە, گرتم+ی, بینی+م+یت
-  gives بینییت + م).  ``verb_agents=False`` keeps it inside the verb as inflection.
+  gives بینییت + م).
+
+What the agent clitic of a past transitive verb is depends on the grammar you follow, so it is an
+option (``agent_clitic``, one of AGENT_CLITICS):
+
+* ``"pronoun"`` (default): a pronoun that refers back to the agent ("ئەو جێناوە لکاوەی کە بۆ بکەر
+  دەگەڕێتەوە", Kurdî polî 9).  It is split as above.  When the clause also has a free subject (من نانم
+  خوارد, کوڕەکە نانی خوارد), that word is ``nsubj`` and the clitic, which refers back to it, is ``expl``,
+  so a verb has one subject.
+* ``"agreement"``: agreement of the verb with the agent ("ئەرکی ڕێکەوتن", Wirya Omer Amin, Rêzmanî kar;
+  Pitokekanî zimanewanî, where the free subject may then be deleted).  The clitic stays on its host
+  like the endings of هاتم and دەخۆم; the free subject, if any, is the ``nsubj``.
+
+The CoNLL-U labels only encode the choice; the choice itself follows the Kurdish grammars.
 
 The object endings of a past verb (م یت ین ن in گرتمی, بینیمیت) and all present-tense endings are
 agreement and stay on the verb; the ezafe, definite and plural suffixes are never split.  Kurmanji has no such clitics, so its
@@ -124,13 +137,16 @@ class _Analysed:
         self.form = stem if w.text.startswith(stem) else w.text
 
 
-def _split(w, words, verb_agents: bool = True) -> tuple[str, str, list[tuple[str, str, str, str]]] | None:
+AGENT_CLITICS = ("pronoun", "agreement")
+
+
+def _split(w, words, agent_clitic: str = "pronoun") -> tuple[str, str, list[tuple[str, str, str, str]]] | None:
     """(host form, host gloss, [(clitic form, kind, person, gloss)]) for a Sorani token to split, or None.
 
     kind is "clitic" (a set-1 pronoun), "agent" (one on its own verb), "obj" or "cop" (the copula).
     """
     if w.upos == "VERB":
-        if verb_agents and (va := _verb_agent(w)):
+        if agent_clitic == "pronoun" and (va := _verb_agent(w)):
             agent = w.features["agent"]
             return va[0], w.gloss, [(va[1], "agent", agent, "A." + agent.upper())]
         obj = w.features.get("object", "")
@@ -147,6 +163,8 @@ def _split(w, words, verb_agents: bool = True) -> tuple[str, str, list[tuple[str
     for seg, tag in zip(segs, tags):
         m = _PERSON_TAG.match(tag)
         if host and m and not parts:
+            if agent_clitic == "agreement" and tag.startswith("A."):
+                return None  # agreement with the agent stays on its host (نانم خوارد)
             parts.append((seg, "clitic", m[2] + m[3].lower(), tag))
         elif host and tag.startswith("COP."):
             parts.append((seg, "cop", w.features.get("copula", ""), tag))
@@ -171,20 +189,23 @@ def _no_space_after(p) -> set[int]:
     return out
 
 
-def to_conllu(p, split_clitics: bool = False, verb_agents: bool = True) -> str:
+def to_conllu(p, split_clitics: bool = False, agent_clitic: str = "pronoun") -> str:
     """The parse *p* as one CoNLL-U sentence block (ending in a blank line).
 
-    With *split_clitics*, *verb_agents* also splits the agent clitic off its own past verb (خوارد + م);
-    set it to False to keep a verb's person markers as inflection.
+    With *split_clitics*, *agent_clitic* says what the agent clitic of a past transitive verb is:
+    "pronoun" splits it (خوارد + م, نان + م), "agreement" keeps it on its host.  See the module docstring.
     """
+    if agent_clitic not in AGENT_CLITICS:
+        raise ValueError(f"agent_clitic must be one of {AGENT_CLITICS}, not {agent_clitic!r}")
     words = p.tokens
     outs: list[_Out] = []
     first: dict[int, _Out] = {}  # token id -> the word that takes the token's head and relation
     host_of: dict[int, _Out] = {}  # token id -> the word that other tokens attach to
     ranges: dict[int, tuple[str, int]] = {}  # index of the first word -> (surface form, word count)
     pending: list[tuple[_Out, object]] = []  # clitic pronouns, attached once every token has its words
+    clitics: set[int] = set()  # id() of the split-off pronouns
     for w in words:
-        sp = _split(w, words, verb_agents) if split_clitics and p.lang == "ckb" else None
+        sp = _split(w, words, agent_clitic) if split_clitics and p.lang == "ckb" else None
         if not sp:
             o = _Out(w.text, w.lemma, w.upos, _feats(w.features), w.deprel, _gloss(w.gloss), w)
             outs.append(o)
@@ -202,6 +223,7 @@ def to_conllu(p, split_clitics: bool = False, verb_agents: bool = True) -> str:
             else:
                 o = _Out(form, _PRONOUNS.get(person, form), "PRON", _join(["PronType=Prs", *_person_feats(person)]),
                          {"obj": "obj", "agent": "nsubj"}.get(kind, ""), _gloss(tag), w)
+                clitics.add(id(o))
                 if kind in ("obj", "agent"):
                     o.head = host
                 else:
@@ -221,6 +243,11 @@ def to_conllu(p, split_clitics: bool = False, verb_agents: bool = True) -> str:
     for o in outs:  # the token's own head and relation go on its first word
         if o.head is None and o is first[o.src.id] and o.src.head:
             o.head = host_of[o.src.head]
+    # A free subject and the clitic that refers back to it (من نانم خوارد): the free word is the subject.
+    free = {id(o.head) for o in outs if o.deprel == "nsubj" and id(o) not in clitics}
+    for o in outs:
+        if id(o) in clitics and o.deprel == "nsubj" and id(o.head) in free:
+            o.deprel = "expl"
     for i, o in enumerate(outs, 1):
         o.id = i
     tight = _no_space_after(p)

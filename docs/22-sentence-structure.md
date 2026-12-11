@@ -84,10 +84,25 @@ $ zimankit parse "کتێبەکەم لە ماڵەوەیە." --split-clitics
 | ماڵەوەیە, باشن | ماڵەوە + یە, باش + ن | `cop` (AUX, lemma بوون) |
 | دەتبینم, هەڵیدەگرم, بیبە | دەبینم + ت, هەڵدەگرم + ی, ببە + ی | `obj` of the verb |
 | خواردم, نەمخوارد, گرتمی | خوارد + م, نەخوارد + م, گرتم + ی | `nsubj` of the verb (the agent) |
+| من نانم خوارد, کوڕەکە نانی خوارد | نان + م, نان + ی | `expl` of the verb: the free subject (من, کوڕەکە) is `nsubj` (see [the agent clitic](#the-agent-clitic-pronoun-or-agreement)) |
 
-The pronoun's lemma is the free pronoun (م → من, یان → ئەوان). The agent clitic on its own past verb is split too (خوارد + م, نە + م + خوارد gives نەخوارد + م, خواردوو + م + ە gives خواردووە + م, گرتم + ی), because it is the same pronoun that sits on نان in نانم خوارد. The object endings of a past verb (م یت ین ن in گرتمی, بینیمیت) and the person endings of present and intransitive verbs (دەخۆم, هاتم) are agreement and stay on the verb. If you prefer to keep the agent on the verb as inflection, add `--keep-verb-agents` (Python: `to_conllu(split_clitics=True, verb_agents=False)`). An ambiguous ending (پێی: clitic or ezafe) is left whole. Kurmanji output is the same with or without the option.
+The pronoun's lemma is the free pronoun (م → من, یان → ئەوان). The object endings of a past verb (م یت ین ن in گرتمی, بینیمیت) and the person endings of present and intransitive verbs (دەخۆم, هاتم) are agreement and stay on the verb. An ambiguous ending (پێی: clitic or ezafe) is left whole. Kurmanji has no person clitics: the agent of a past verb is a free oblique word (*min* in *Min nan xwar*), so its output is the same with or without these options.
 
-In the [playground](https://kanilabs.github.io/zimankit/playground.html), open **CoNLL-U** under the diagram to see the same output for the sentence you typed. The two checkboxes there are the same as `--split-clitics` and `--keep-verb-agents`, and use "Download .conllu" to save the file.
+### The agent clitic: pronoun or agreement?
+
+This is a puzzle, so zimankit gives you the choice. In من نانم خوارد *I ate bread*, both من and the clitic م name the agent. The Kurdish grammars describe the clitic in two ways:
+
+| `--agent-clitic` | What the clitic is | Source | من نانم خوارد | نانم خوارد | خواردم |
+|---|---|---|---|---|---|
+| `pronoun` (default) | a pronoun that refers back to the agent | *Kurdî polî 9*: "ئەو جێناوە لکاوەی کە بۆ بکەر دەگەڕێتەوە" (the clitic that refers back to the agent) | من `nsubj`, نان + م, م `expl` | نان + م, م `nsubj` | خوارد + م, م `nsubj` |
+| `agreement` | the verb's agreement with the agent | Wirya Omer Amin, *Rêzmanî kar*: set 1 does "ئەرکی ڕێکەوتن (بکەری)", agreement with the agent. *Pitokekanî zimanewanî*: after the agreement rule the free subject may be deleted ("یاسای بکەر لادان", subject NP deletion). | من `nsubj`, نانم one word | نانم one word, no subject word | خواردم one word, like هاتم |
+
+- **pronoun:** the clitic is a word of its own, so it is split. When the clause also has a free subject, the free word is the subject. The clitic only refers back to it, and is labelled `expl`, so a verb never has two subjects. On its own (نانم خوارد, خواردم) the clitic is the subject.
+- **agreement:** the clitic belongs to the verb's inflection, like the endings of هاتم and دەخۆم, even when it sits on another word (نانم). It is never split, and the free subject, if any, is the `nsubj`. Possessive, prepositional and present-tense object clitics are still split: those are pronouns in both views.
+
+The labels (`nsubj`, `expl`) only write the choice down in CoNLL-U. The choice itself comes from the Kurdish grammars, not from UD. Python: `p.to_conllu(split_clitics=True, agent_clitic="agreement")`. If you know other grammars that take a side, please [open an issue](https://github.com/kanilabs/zimankit/issues).
+
+In the [playground](https://kanilabs.github.io/zimankit/playground.html), open **CoNLL-U** under the diagram to see the same output for the sentence you typed. "Split Sorani clitics" is `--split-clitics`, the "Agent clitic" menu is `--agent-clitic`, and "Download .conllu" saves the file.
 
 ## Relations
 

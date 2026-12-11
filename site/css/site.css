@@ -503,3 +503,5 @@ footer nav a:hover { color: var(--foreground); }
 .s-conllu summary span { font-weight: 400; color: var(--muted-foreground); font-size: .875rem; }
 .s-conllu-opts { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.25rem; }
 .s-conllu pre { white-space: pre; direction: ltr; text-align: left; }
+.s-conllu .s-agent { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; max-width: 100%; font-size: .875rem; }
+.s-conllu .s-agent select { min-width: 0; flex: 1 1 12rem; }

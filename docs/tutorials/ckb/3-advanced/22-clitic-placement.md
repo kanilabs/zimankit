@@ -6,7 +6,7 @@
 
 **Level:** 🔴 Advanced · lesson 22 of 23
 
-**On this page:** [Five jobs of the clitics](#five-jobs-of-the-clitics) · [The hosting rule](#the-hosting-rule) · [Present tense: the object clitic](#present-tense-the-object-clitic) · [Two person markers on one verb: choose your order](#two-person-markers-on-one-verb-choose-your-order) · [Checking agreement](#checking-agreement) · [Summary](#summary)
+**On this page:** [Five jobs of the clitics](#five-jobs-of-the-clitics) · [The hosting rule](#the-hosting-rule) · [Present tense: the object clitic](#present-tense-the-object-clitic) · [Two person markers on one verb: choose your order](#two-person-markers-on-one-verb-choose-your-order) · [The agent clitic beside a free subject: pronoun or agreement?](#the-agent-clitic-beside-a-free-subject-pronoun-or-agreement) · [Checking agreement](#checking-agreement) · [Summary](#summary)
 
 The personal clitics (م ت ی مان تان یان) are the heart of Sorani syntax. This lesson collects every rule about where they go and what they mean.
 
@@ -144,6 +144,38 @@ parse("گرتیانم.", person_order="agent_first")
 
 The analysis has `order=agent_last` or `order=agent_first`, and the glosses mark the roles: `VERB+P.1SG+A.3SG` is object 1sg, agent 3sg. In the playground the **Person-marker order** menu (Sentence tab and the analyze tool) sets the same option, and your choice is remembered in the browser.
 
+## The agent clitic beside a free subject: pronoun or agreement?
+
+In من نانم خوارد *I ate bread* the agent is named twice: by the free pronoun من and by the clitic م. You can leave out من (نانم خوارد) but not م (\* من نان خوارد). The grammars describe this clitic in two ways. Both are given here, because they disagree.
+
+| view | what م is | source | what it means for من نانم خوارد |
+|---|---|---|---|
+| **pronoun** | a pronoun that refers back to the agent | *Kurdî polî 9*: "ئەو جێناوە لکاوەی کە بۆ بکەر دەگەڕێتەوە" (the clitic that refers back to the agent) | من is the subject; م is a second word that points back to it. Without من, م is the subject. |
+| **agreement** | the verb agreeing with the agent in person and number | Wirya Omer Amin, *Rêzmanî kar*: set 1 does "ئەرکی ڕێکەوتن (بکەری)". *Pitokekanî zimanewanî*: the agreement rule comes first, then the free subject may be deleted ("یاسای بکەر لادان"). | من is the subject; م belongs to the verb's inflection, like the ending in هاتم *I came*, even though it is written on نان. |
+
+Why it is puzzling: Wirya calls the markers ڕاناوی لکاو (attached pronouns), yet says their job here is agreement. *Kurdî polî 9* calls the same marker a pronoun that refers back to the agent. In both views the free word is the subject. They differ only on whether م is a word of its own.
+
+This only matters when a sentence is written word by word for a treebank, in CoNLL-U with split clitics:
+
+| sentence | `--agent-clitic pronoun` (default) | `--agent-clitic agreement` |
+|---|---|---|
+| من نانم خوارد. | من `nsubj`; نان + م, م `expl` (refers back to من) | من `nsubj`; نانم one word |
+| کوڕەکە نانی خوارد. | کوڕەکە `nsubj`; نان + ی, ی `expl` | کوڕەکە `nsubj`; نانی one word |
+| نانم خوارد. | نان + م, م `nsubj` | نانم one word; no subject word |
+| خواردم. | خوارد + م, م `nsubj` | خواردم one word, like هاتم |
+| کتێبەکەم لە ماڵەوەیە. | کتێبەکە + م (`nmod:poss`) | the same: a possessor is a pronoun in both views |
+
+```bash
+zimankit parse "من نانم خوارد." --split-clitics --agent-clitic pronoun
+zimankit parse "من نانم خوارد." --agent-clitic agreement
+```
+
+```python
+parse("من نانم خوارد.").to_conllu(split_clitics=True, agent_clitic="agreement")
+```
+
+In the playground, open **CoNLL-U** under the sentence diagram, tick **Split Sorani clitics** and choose the **Agent clitic** view you follow.
+
 ## Checking agreement
 
 The ergative pattern is where most writing mistakes happen, so it is the first thing a grammar checker for Sorani must verify:
@@ -165,6 +197,7 @@ zimankit's sentence parser warns about the first three kinds of mistake in its `
 * The clitic goes on the object; failing that, on the first part of the verb, and on a simple verb after نە or دە, inside the perfect, or at the end.
 * Intransitive verbs never take an agent clitic.
 * With two person markers, a 1st or 2nd person agent comes first. With a 3rd person agent the order is contested (گرتمی or گرتیم). Choose it with the person-marker order setting.
+* Whether the agent clitic is a pronoun or agreement is also contested (*Kurdî polî 9* or Wirya Omer Amin). Choose it with the agent-clitic setting when you write CoNLL-U.
 
 <!-- nav:bottom -->
 ---

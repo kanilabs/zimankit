@@ -14,6 +14,10 @@ Full explanation: [docs/22-sentence-structure.md](../../docs/22-sentence-structu
 ```bash
 python -m zimankit parse "Min pirtûka nû li dibistanê xwend."      # id, word, lemma, upos, head, relation
 python -m zimankit parse --json "ئەو پیاوە باشە."                  # also morphology, explanations, word order, alignment
+python -m zimankit parse --conllu "ئەو پیاوە باشە."                # CoNLL-U
+python -m zimankit parse --split-clitics "من نانم خوارد."           # CoNLL-U, Sorani clitics as multiword tokens
+python -m zimankit parse "من نانم خوارد." --agent-clitic agreement  # the agent clitic as agreement: not split
+python -m zimankit parse "گرتیانم." --person-order agent_first       # contested order of two person markers
 ```
 
 ## Python
@@ -26,6 +30,7 @@ p = parse("Min pirtûk xwend.")
 p.order                                         # 'subject object verb'
 p.alignment["alignment"]                        # 'ergative' (Kurmanji only)
 p.tokens[0].explanation                         # the role, position and form in plain language
+p.to_conllu(split_clitics=True, agent_clitic="pronoun")  # or "agreement"
 ```
 
 ## Rules to apply
@@ -36,6 +41,7 @@ p.tokens[0].explanation                         # the role, position and form in
 4. Kurmanji past transitive: the oblique word is the subject (the agent), the direct word is the object, and the verb agrees with the object. Otherwise the direct word is the subject.
 5. Sorani present: the first free nominal is the subject and, with a transitive verb, the second is the object. Sorani past transitive with a bare verb: the last nominal hosts the agent clitic and is the object (نانم خوارد).
 6. A nominal after the verb is `obl`, typically a goal (*Ez diçim malê*).
+7. Contested Sorani points are options, not rules: never pick one silently. The order of two person markers on a past verb is `person_order` (`both` by default). Whether the agent clitic of a past verb is a pronoun or the verb's agreement with the agent is `agent_clitic`. With `pronoun` (the default), من نانم خوارد gives نان + م, with من as `nsubj` and the clitic as `expl`. With `agreement`, نانم stays one word. When the choice changes your answer, show both readings and let the user choose.
 
 ## Checklist
 

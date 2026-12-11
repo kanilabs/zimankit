@@ -61,4 +61,5 @@ def test_parse_conllu_and_split_clitics(capsys):
     assert "1-2\tکتێبەکەم" in out and "\tم\tمن\tPRON\t" in out and "\tAUX\t" in out
     assert "1-2" not in run(capsys, "parse", "کتێبەکەم باشە.", "--conllu")
     assert "1-2\tخواردم" in run(capsys, "parse", "خواردم.", "--split-clitics")
-    assert "1-2" not in run(capsys, "parse", "خواردم.", "--keep-verb-agents")
+    assert "1-2" not in run(capsys, "parse", "خواردم.", "--agent-clitic", "agreement")
+    assert "\texpl\t" in run(capsys, "parse", "من نانم خوارد.", "--agent-clitic", "pronoun")

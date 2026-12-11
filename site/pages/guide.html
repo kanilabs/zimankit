@@ -75,6 +75,14 @@ analyze("گرتمیان", person_order="agent_first")[0].gloss   <span class="c"
 parse("گرتمیان.", person_order="agent_last")</pre>
 <p>In the <a href="playground.html">playground</a>, pick <em>Person-marker order</em> under the Sentence and Analyze tools; your choice is remembered in this browser. The reading's <code>order</code> feature says which order it used, and the gloss shows the agent as <code>A.</code> and the object as <code>P.</code>. <a href="https://github.com/kanilabs/zimankit/blob/main/docs/10-ckb-verbs.md#two-person-markers-on-one-verb">Chapter 10</a> and the tutorial lesson <a href="https://github.com/kanilabs/zimankit/blob/main/docs/tutorials/ckb/3-advanced/22-clitic-placement.md">Clitic placement</a> give all the forms.</p>
 
+<p id="agent-clitic"><strong>Is the agent clitic a pronoun or agreement?</strong> In <span dir="rtl">من نانم خوارد</span> “I ate bread” both <span dir="rtl">من</span> and the clitic <span dir="rtl">م</span> name the agent, and the Kurdish grammars describe the clitic in two ways. This only changes the CoNLL-U output with split clitics (<code>parse --split-clitics --agent-clitic …</code>).</p>
+<table>
+  <tr><th>setting</th><th>the clitic is</th><th>source</th><th><span dir="rtl">من نانم خوارد</span></th><th><span dir="rtl">خواردم</span></th></tr>
+  <tr><td><code>pronoun</code> (default)</td><td>a pronoun that refers back to the agent</td><td><em>Kurdî polî 9</em>: <span dir="rtl">«ئەو جێناوە لکاوەی کە بۆ بکەر دەگەڕێتەوە»</span></td><td><span dir="rtl">من</span> subject; <span dir="rtl">نان + م</span>, the clitic <code>expl</code></td><td><span dir="rtl">خوارد + م</span>, the clitic the subject</td></tr>
+  <tr><td><code>agreement</code></td><td>the verb’s agreement with the agent</td><td>Wirya Omer Amin, <em>Rêzmanî kar</em> (<span dir="rtl">«ئەرکی ڕێکەوتن»</span>); <em>Pitokekanî zimanewanî</em> (the free subject may then be deleted)</td><td><span dir="rtl">من</span> subject; <span dir="rtl">نانم</span> one word</td><td>one word, like <span dir="rtl">هاتم</span></td></tr>
+</table>
+<p>The labels only write the choice down in CoNLL-U; the choice follows the Kurdish grammars. In the <a href="playground.html">playground</a>, open <em>CoNLL-U</em> under the sentence diagram, tick <em>Split Sorani clitics</em> and pick <em>Agent clitic</em>. <a href="https://github.com/kanilabs/zimankit/blob/main/docs/22-sentence-structure.md#the-agent-clitic-pronoun-or-agreement">The two views in detail</a>.</p>
+
 <h2 id="cli">The zimankit command</h2>
 <table>
   <tr><th>command</th><th>does</th><th>options</th></tr>
@@ -87,7 +95,7 @@ parse("گرتمیان.", person_order="agent_last")</pre>
   <tr><td><code>analyze</code></td><td>morphological analysis</td><td><code>--top N</code>, <code>--json</code></td></tr>
   <tr><td><code>conjugate</code></td><td>full verb paradigm</td><td><code>--present STEM</code>, <code>--transitive yes|no</code></td></tr>
   <tr><td><code>ergativity</code></td><td>Kurmanji clause alignment and agreement check</td><td></td></tr>
-  <tr><td><code>parse</code></td><td>sentence structure: the head and relation of each word</td><td><code>--lang</code>, <code>--json</code>, <code>--conllu</code>, <code>--split-clitics</code> (Sorani clitics as UD multiword tokens), <code>--keep-verb-agents</code>, <code>--person-order</code></td></tr>
+  <tr><td><code>parse</code></td><td>sentence structure: the head and relation of each word</td><td><code>--lang</code>, <code>--json</code>, <code>--conllu</code>, <code>--split-clitics</code> (Sorani clitics as UD multiword tokens), <code>--agent-clitic</code>, <code>--person-order</code></td></tr>
   <tr><td><code>rules</code></td><td>exports <code>grammar_rules_&lt;lang&gt;.json</code></td><td><code>--lang</code> (required), <code>--out</code></td></tr>
 </table>
 

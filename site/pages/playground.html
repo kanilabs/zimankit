@@ -65,11 +65,11 @@
       <summary>CoNLL-U <span>the parse in the Universal Dependencies file format</span></summary>
       <div class="s-conllu-opts">
         <label class="export-check"><input type="checkbox" id="s-split"> Split Sorani clitics into their own words (کتێبەکە + م, خوارد + م)</label>
-        <label class="export-check"><input type="checkbox" id="s-keep" disabled> Keep a past verb’s agent on the verb (خواردم stays one word)</label>
+        <label class="s-agent">Agent clitic <select id="s-agent" disabled><option value="pronoun">A pronoun: نان + م, خوارد + م (Kurdî polî 9)</option><option value="agreement">Agreement: نانم, خواردم stay whole (Wirya Omer Amin)</option></select></label>
         <button class="btn small" type="button" id="s-conllu-dl">{{icon:download}} Download .conllu</button>
       </div>
       <pre class="code" id="s-conllu-out" dir="ltr"></pre>
-      <p class="hint">One line per word: position, form, lemma, word class, features, head, relation and gloss. With the split, a range line such as <code>1-2</code> gives the written word and the lines after it its parts. See <a href="https://github.com/kanilabs/zimankit/blob/main/docs/22-sentence-structure.md#conll-u-and-split-clitics">CoNLL-U and split clitics</a>.</p>
+      <p class="hint">One line per word: position, form, lemma, word class, features, head, relation and gloss. With the split, a range line such as <code>1-2</code> gives the written word and the lines after it its parts. Kurdish grammars disagree on whether the agent clitic of a past verb (م in من نانم خوارد) is a pronoun or agreement, so choose the one you follow: <a href="https://github.com/kanilabs/zimankit/blob/main/docs/22-sentence-structure.md#the-agent-clitic-pronoun-or-agreement">the two views</a>.</p>
     </details>
     <p class="s-foot">Each arrow points from a word to the word that depends on it. The labels follow <a href="https://universaldependencies.org/u/dep/">Universal Dependencies</a>. The analysis comes from zimankit's own rules, so complex sentences get an approximate structure. <a href="https://github.com/kanilabs/zimankit/issues">Tell us</a> when it is wrong, or read <a href="https://github.com/kanilabs/zimankit/blob/main/docs/22-sentence-structure.md">how it works</a>.</p>
   </div>

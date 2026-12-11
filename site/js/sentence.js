@@ -436,14 +436,14 @@ json.dumps(zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_dict(), ensure_asc
   // The same parse as CoNLL-U (Parse.to_conllu), optionally with Sorani clitics as multiword tokens.
   function conllu() {
     const split = $("s-split").checked;
-    $("s-keep").disabled = !split;
+    $("s-agent").disabled = !split;
     if (!py || !parsed) { $("s-conllu-out").textContent = ""; return; }
     try {
       py.globals.set("S_SPLIT", split);
-      py.globals.set("S_KEEP", $("s-keep").checked);
+      py.globals.set("S_AGENT", $("s-agent").value);
       $("s-conllu-out").textContent = py.runPython(`
 import zimankit
-zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_conllu(S_SPLIT, not S_KEEP)
+zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_conllu(S_SPLIT, S_AGENT)
 `);
     } catch (e) {
       $("s-conllu-out").textContent = "# This sentence could not be written as CoNLL-U.";
@@ -488,7 +488,7 @@ zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_conllu(S_SPLIT, not S_KEEP)
       $("s-input").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 250); });
       $("s-lang").addEventListener("change", render);
       $("s-split").addEventListener("change", conllu);
-      $("s-keep").addEventListener("change", conllu);
+      $("s-agent").addEventListener("change", conllu);
       $("s-conllu-dl").addEventListener("click", downloadConllu);
       window.zkPersonOrder.bind($("s-order"), render);
     },

@@ -104,13 +104,14 @@ class Parse:
     def to_dict(self) -> dict:
         return asdict(self)
 
-    def to_conllu(self, split_clitics: bool = False, verb_agents: bool = True) -> str:
+    def to_conllu(self, split_clitics: bool = False, agent_clitic: str = "pronoun") -> str:
         """The parse as CoNLL-U.  *split_clitics* (Sorani): a clitic pronoun or the enclitic copula becomes
-        its own syntactic word in a multiword token (کتێبەکە + م, ماڵەوە + یە, خوارد + م); *verb_agents=False*
-        keeps the agent clitic of a past verb inside the verb.  See zimankit/conllu.py."""
+        its own syntactic word in a multiword token (کتێبەکە + م, ماڵەوە + یە, خوارد + م).  *agent_clitic*
+        is the grammar's view of a past verb's agent clitic: "pronoun" (split; "expl" when a free subject
+        is present) or "agreement" (kept on its host).  See zimankit/conllu.py."""
         from .conllu import to_conllu
 
-        return to_conllu(self, split_clitics, verb_agents)
+        return to_conllu(self, split_clitics, agent_clitic)
 
 
 def _analyzer(lang: str, person_order: str = "both"):
