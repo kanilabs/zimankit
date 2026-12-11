@@ -4,6 +4,38 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-10
+
+### Added
+
+- **Sorani agent clitics in the parser**: before a past transitive verb, the clitic that closes the first phrase of the verb phrase is marked as the agent, with `clitic=agent`, its person in `enclitic`, and the gloss `A.1SG`, `A.3SG`…: `نان+م خوارد`, `کوڕەکە کتێبێکی نوێ+ی خوێندەوە`, `کتێب+ەکان+یان`, `هەڵ+م گرت`. An ezafe ی before it is only the ezafe (`STEM+INDEF+EZ`). A prepositional phrase before the object and an overt subject are skipped ([chapter 22](docs/22-sentence-structure.md)).
+- **Sorani compound verbs** with کردن: a bare noun before the verb is `compound:lvc` (کاری لێکدراو): `کار دەکەم`, `کارم کرد`. `ئەو کارە دەکەم` keeps کارە as the object. Other light verbs take listed nouns: `هانی دا`, `گوێم دا`, `ئاگادار بووم`, `وێنەم گرت`, `جگەرەم کێشا`, `دوا خستن` (`نانم دا` stays an object). The noun part of a split verb (`بەکارم هێنا`, `دەستم پێ کرد`) is `compound:lvc`, and a preverb stays `compound:prt`. The label is UD's `compound:lvc`, as in the Darbest Sorani treebank.
+- **Person-marker order setting** for the contested Sorani forms with two person markers on a past verb. With a 3rd person agent, sources disagree whether the object comes first (`گرتمی`, `گرتمیان`, `بردینیان`: he/they caught me, they took us) or the agent does (`گرتیم`, `گرتیانم`, `بردیانین`). `گرتمیان` is never *I caught them* (that is `گرتمن`). `analyze()`, `parse()` and `CkbAnalyzer` take `person_order="both"|"agent_last"|"agent_first"` (default `both`), and the CLI `analyze` and `parse` commands take `--person-order`. The playground has a menu for it in the Sentence tab and the analyze tool, remembered in the browser. Readings carry `order=…`, and glosses mark roles as `P.1SG+A.3SG`. Explained in the [guide](site/pages/guide.html#person-order), [chapter 10](docs/10-ckb-verbs.md#two-person-markers-on-one-verb) and [tutorial 22](docs/tutorials/ckb/3-advanced/22-clitic-placement.md#two-person-markers-on-one-verb-choose-your-order).
+- **CoNLL-U output and UD split-clitic mode**: `parse --conllu` / `Parse.to_conllu()`, and `parse --split-clitics` / `to_conllu(split_clitics=True)`, which writes Sorani clitic pronouns and the enclitic copula as separate words in multiword tokens: `کتێبەکە + م` (`nmod:poss`), `نان + م خوارد` (`nsubj`), `لێ + م` (`obl` with `case`), `ماڵەوە + یە` (`cop`), `دەبینم + ت` (`obj`). The agent clitic of a past verb is split too (`خوارد + م`, `گرتم + ی`). Object and present-tense endings stay inflection ([chapter 22](docs/22-sentence-structure.md#conll-u-and-split-clitics)).
+- **Agent clitic: pronoun or agreement (your choice)**: `--agent-clitic pronoun|agreement` / `to_conllu(split_clitics=True, agent_clitic=…)`. `pronoun` (default; *Kurdî polî 9*: the clitic refers back to the agent) splits it, and beside a free subject (من نانم خوارد) the free word is `nsubj` and the clitic `expl`, so a verb never has two subjects. `agreement` (Wirya Omer Amin, *Rêzmanî kar*; *Pitokekanî zimanewanî*) keeps it on its host like the endings of هاتم ([chapter 22](docs/22-sentence-structure.md#the-agent-clitic-pronoun-or-agreement), tutorial 22, the guide).
+- **Playground CoNLL-U panel**: the sentence playground shows the parse as CoNLL-U, with the split-clitic option, the agent-clitic menu and a `.conllu` download.
+- **Person-marker order `agent_last_3sg`**, after Wirya Omer Amin (رێزمانی کار, pp. 22–23): the agent comes last only when it is 3rd person singular (`گرتمی`, `ناسینی` *he knew us*, `گرتیتی` *he caught you*); a 3rd person plural agent comes first (`گرتیانم`); the object is always an ending (م یت ین ن). CLI `--person-order agent_last_3sg` and a new entry in the playground menu.
+- **Sorani object ending ن after a 3rd person agent**: `نارد+ن+ی` *he sent you (pl) / them*. It is spelled like the verbal noun plus ezafe (ناردنی پەیام): `parse()` picks the verb at the end of a clause and the verbal noun before a noun. The glide is restored before ین/یت: `ناسی+ین+ی` is written `ناسینی`.
+- **Kurmanji adjectives without a lexicon**: about 50 common adjectives give `ADJ` and `amod` after the ezafe (`darê mezin`, `pirtûka nû`, `Mirovê baş hat`).
+- **Kurmanji Badini ezafe** -î on masculine nouns (`darî mezin`, `kurî baş`), beside standard -ê. The oblique reading is kept (`Kurî ez dîtim`).
+- **Sorani informal spellings**: the copula ە after a stem in ی without the glide (`کوردیە` for `کوردییە`, ranked below the standard form, `spelling=informal`; only right on a known ی-word, so `بارزانیە` is not `بار+زانی+ە` and `سۆزانیە` is `سۆزانی+ە`, not `سۆز+ان+ی+ە`), and the ezafe written once after a stem in ی before a known adjective (`قوتابی باش` for `قوتابیی باش`, `amod`).
+- **Sorani agent-first forms on stems in ی**: `بینییانین` and `بینیانین` (one ی written for two) are *they saw us*, and `بینیانم` is *they saw me*.
+- **Sorani adjective copula** endings ن, ین, یت on common adjectives: `باشن`, `باشین`, `گەورەیت`.
+- **Sorani adjectives without a lexicon**: about 40 common adjectives and the degree endings -تر/-ترین give `ADJ` and `amod` after the ezafe (`پیاوێکی باش`, `کتێبێکی گەورەتر`). Other words stay `nmod`, so `پیاوێکی هەولێر` is not read as an adjective.
+
+### Fixed
+
+- Website: the person-order menu no longer makes the playground scroll sideways on phones.
+- **Sorani past-verb objects**: a plural clitic (مان تان یان) is no longer read as the object of a past verb: `گرتمیان` is not *I caught them* (that is `گرتمن`), and `گرتتانی`, `گرتمانی` are not analysed (*he caught you (pl)* is `گرتنی`). `گرتتی` for `گرتیتی` is kept as `spelling=informal`. Both Wirya Omer Amin and the native-speaker review give this rule.
+- **Sorani place nouns** in خانە and ستان stay whole: `قوتابخانە` was `قوتابخ+انە` (plural); it is now `قوتاب+خانە` (`STEM+PLACE`), with the whole word as its lemma. Also `نەخۆشخانەکە`, `کتێبخانە`, `کارخانە`, `کوردستان` ([chapter 9](docs/09-ckb-morphology.md#without-a-lexicon)).
+- **Sorani demonstratives** in ە: `ئەمانە باشن.` read ئەمانە as a verb (lemma مان) through the goal-ە rule. Function words are now skipped, so ئەمانە is `PRON nsubj` and باشن is the `ADJ` root.
+- **Sorani parser cache**: `parse()` built a new analyser on every call.
+- **Sorani plural + possessor**: `دۆستانتان` was `دۆ+ستان+تان` (a place noun); the place ending now needs a stem of three letters, and plural ان before a possessor clitic ranks first: `دۆست+ان+تان`, `ژن+ان+مان`, but not on a stem whose own ان is part of the word (`گوزەران+یان`, `وەرگێڕان+یان`, `تاڵان+یان`) or on a pronoun (`خۆمان+مان`). The copula ن after an adjective takes no preposition: `بەتاڵن` is not `بە+تاڵ+ن`.
+- **Sorani stems in ی** (`قوتابی`, `ماسی`, `چای`…) are no longer split as stem + ezafe: `قوتابی هات`.
+- **Sorani ezafe reading before a verb**: a word is not given the ezafe because the next word could also be read as a noun (`قوتابی هات`).
+- **Sorani subject person**: a noun is not the subject of a first or second person verb (`ئەو کارە دەکەم`).
+- **Website**: a word with an agent clitic links to the ergativity and clitic-placement lessons rather than possessives, and compound verb parts link to the compound verb lesson.
+
 ## [0.6.0] - 2026-12-10
 
 Checked against a corpus of Kurdish grammar PDFs (textbooks, reference grammars and spelling guides) converted to text with KurdPDF 0.3.0, with Tesseract OCR for the scanned ones. KurdPDF 0.3.0 also made the books in legacy fonts and those with shifted glyphs readable, and they were checked too. The sources are listed in [chapter 21](docs/21-references.md#grammar-pdfs-checked-in-the-060-audit).
@@ -169,7 +201,8 @@ The first release.
 - **Releases**: wheel, sdist, a Debian package and source archives, built by `scripts/build_release.sh` and published by GitHub Actions when a version tag is pushed. Continuous integration runs the tests on Python 3.11 to 3.13.
 - **Website**: <https://kanilabs.github.io/zimankit/> has the guide, the story of the logo, the brand kit and a live playground that runs zimankit in the browser.
 
-[Unreleased]: https://github.com/kanilabs/zimankit/compare/v0.6.0...develop
+[Unreleased]: https://github.com/kanilabs/zimankit/compare/v0.7.0...develop
+[0.7.0]: https://github.com/kanilabs/zimankit/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/kanilabs/zimankit/compare/v0.5.1...v0.6.0
 [0.5.1]: https://github.com/kanilabs/zimankit/compare/v0.5.0...v0.5.1
 [0.5.0]: https://github.com/kanilabs/zimankit/compare/v0.4.0...v0.5.0

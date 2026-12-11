@@ -39,7 +39,7 @@ from typing import Iterable
 
 from ..shared_utils.schema import Analysis, EmptyLexicon, LexiconLike
 from .orthography import normalize_word
-from .verbs import PREVERBS, VOWEL_END, FormIndex, Verb, VerbForm, _with_suffix, default_index
+from .verbs import PREVERBS, SET2, VOWEL_END, FormIndex, Verb, VerbForm, _with_suffix, default_index
 
 VOWEL_LETTERS = set("اەۆێیو")
 
@@ -64,6 +64,7 @@ SLOTS: tuple[tuple[str, tuple[Affix, ...]], ...] = (
         _a("ە", "E", "C", copula="3sg|ezafe.def|dem|voc|def.short"),
         _a("ە", "E", "UU", copula="3sg|ezafe.def|dem|voc|def.short"),
         _a("یە", "E", "V", copula="3sg|dem"),
+        _a("ە", "E", "Y", copula="3sg|dem", spelling="informal"),  # کوردیە for کوردییە: the glide left unwritten
         # vocative: masculine ە is one of the readings above; feminine ێ (کچێ) and plural ینە (کچینە, کوڕینە)
         _a("ێ", "VOC", "C", "NOUN", vocative="f"),
         _a("ینە", "VOC.PL", "C", "NOUN", vocative="pl", number="pl"),
@@ -72,6 +73,10 @@ SLOTS: tuple[tuple[str, tuple[Affix, ...]], ...] = (
         _a("یت", "COP.2SG", "DA", copula="2sg"),
         _a("ین", "COP.1PL", "DA", copula="1pl"),
         _a("ن", "COP.PL", "DA", copula="2pl|3pl"),
+        # and after a common adjective, where they cannot be enclitics: باشن, نوێن, گەورەین
+        _a("ن", "COP.PL", "ADJ", copula="2pl|3pl"),
+        _a("ین", "COP.1PL", "ADJ", copula="1pl"),
+        _a("یت", "COP.2SG", "ADJ", copula="2sg"),
     )),
     ("POSTP", (
         _a("ەوە", "POSTP.EWE", "C", postposition="ewe"),
@@ -147,6 +152,25 @@ PROCLITICS = (("لە", "PREP.LE"), ("بە", "PREP.BE"), ("بۆ", "PREP.BO"))
 DERIV_PREFIXES = (("بێ", "PRIV"), ("نا", "NEG"), ("هاو", "CO"))  # بێکار, نادیار, هاوکار
 INTERFIXES = ("ەو", "او", "بە", "ە", "و", "")  # compound linkers: گوڵ+ە+گەنم, دەم+و+چاو
 FULL_SCORE_WORDS = frozenset({"تر", "دیکە", "برا"})  # they inflect like any other word: تریش, دیکەوە, براکەم
+# Nouns whose final ی belongs to the stem: never stem + ezafe or clitic ی (قوتابی هات, not قوتاب+ی).
+# Their ezafe is written یی: قوتابیی باش.  Without a lexicon these must be listed.
+I_STEMS = frozenset({"قوتابی", "ماسی", "چای", "برسی", "کوردی", "کورسی", "زەوی", "ئاشتی", "دیاری"})
+# Common adjectives, so that a bare modifier after the ezafe is an adjective without a lexicon
+# (کتێبێکی نوێ, پیاوێکی باش).  A word missing here stays a noun modifier: پیاوێکی هەولێر, پارچەیەکی زێڕ.
+COMMON_ADJECTIVES = frozenset({
+    "باش", "خراپ", "نوێ", "کۆن", "تازە", "گەورە", "بچووک", "جوان", "ناشیرین", "درێژ", "کورت", "بەرز", "نزم",
+    "گەرم", "سارد", "سوور", "سپی", "ڕەش", "زەرد", "سەوز", "شین", "خۆش", "تاڵ", "شیرین", "قورس", "سووک",
+    "پیر", "گەنج", "دوور", "نزیک", "پاک", "پیس", "زیرەک", "تەنگ", "فراوان", "قووڵ", "ئاسان", "گران",
+    "هەرزان", "ساغ", "دەوڵەمەند", "هەژار",
+})
+# Place-noun endings kept in the stem without a lexicon (قوتابخانە, کوردستان), with the shortest such stem:
+# shorter words ending in ستان are usually plurals or clitics (دۆست+ان, دەس+تان).
+PLACE_ENDINGS = (("خانە", 6), ("ستان", 7))
+
+
+def _place_noun(stem: str) -> str | None:
+    """The place ending of قوتابخانە, نەخۆشخانە, کوردستان, دارستان, if the stem is long enough."""
+    return next((end for end, n in PLACE_ENDINGS if stem.endswith(end) and len(stem) >= n), None)
 DERIVED_TAGS = ("NISBA", "ABST", "ADVZ", "PLACE", "AGENT", "POSSR", "SCIENCE", "DIM")
 ADDITIVE_TAILS = frozenset({"", "م", "ت", "ی", "مان", "تان", "یان", "یت", "ین", "ن", "ە", "مە", "یتە", "ینە", "نە"})  # after verb-internal یش
 CLITIC_ADPOSITIONS = frozenset({"پێ", "لێ", "تێ", "بۆ"})  # پێم, لێی, بۆمان
@@ -238,6 +262,10 @@ def _peel(word: str, slot: int, segs: list[tuple[str, str, Affix]], out: list) -
                 continue
             if af.after == "DA" and (not stem.endswith("دا") or len(stem) < 5):
                 continue  # ماڵ+دا+م, not سە+دا+م
+            if af.after == "Y" and not (stem.endswith("ی") and len(stem) > 3):
+                continue
+            if af.after == "ADJ" and stem not in COMMON_ADJECTIVES:
+                continue
             if af.after == "C" and _ends_with_vowel(stem):
                 continue
             if af.after == "V" and not _ends_with_vowel(stem):
@@ -272,10 +300,44 @@ def _without_b(form: str) -> list[str]:
     return out
 
 
-class CkbAnalyzer:
-    """Rank-ordered morphological analyses for Central Kurdish tokens."""
+PERSON_ORDERS = ("both", "agent_last", "agent_first", "agent_last_3sg")
 
-    def __init__(self, lexicon: LexiconLike | None = None, verbs: FormIndex | None = None):
+
+def _marker_segments(word: str, vf: VerbForm, obj: str) -> list[tuple[str, str]]:
+    """Stem, object (P) and agent (A) of a verb whose two markers have a contested order: گرت+م+یان."""
+    order, agent = vf.features.get("order"), str(vf.features.get("agent"))
+    base, a = vf.form, SET2.get(agent, "")
+    if not order or not a or not word.startswith(base):
+        return [(word, "VERB")]
+    p_tag, a_tag = "P." + obj.split("|")[0].upper(), "A." + agent.upper()
+    tail = word[len(base) :]
+    if order == "agent_last" and tail.endswith(a) and len(tail) > len(a):
+        return [(base, "VERB"), (tail[: -len(a)], p_tag), (a, a_tag)]
+    if order == "agent_first" and tail.startswith(a) and len(tail) > len(a):
+        return [(base, "VERB"), (a, a_tag), (tail[len(a) :], p_tag)]
+    if order == "agent_first" and a[0] == "ی" and base.endswith("ی") and tail.startswith(a[1:]) and len(tail) > len(a) - 1:
+        return [(base, "VERB"), (a[1:], a_tag), (tail[len(a) - 1 :], p_tag)]  # one ی written for two: بینی+ان+ین
+    if order == "agent_first" and base.endswith(a) and tail:  # the agent inside the listed form: گرتم+یان
+        return [(base[: -len(a)], "VERB"), (a, a_tag), (tail, p_tag)]
+    return [(word, "VERB")]
+
+
+class CkbAnalyzer:
+    """Rank-ordered morphological analyses for Central Kurdish tokens.
+
+    *person_order* settles a point the sources disagree on: which marker comes last when a third
+    person agent and an object ending share a past verb with no other host (docs/10-ckb-verbs.md,
+    "Two person markers on one verb").  ``"agent_last"``: گرت+م+ی, گرت+م+یان "he, they caught me";
+    ``"agent_first"``: گرت+ی+م, گرت+یان+م; ``"agent_last_3sg"`` (Wirya Omer Amin, رێزمانی کار):
+    agent last only for a third person singular agent (نارد+ن+ی, گرت+م+ی), agent first otherwise
+    (گرت+یان+م), and the object always a set-2 ending; ``"both"`` (the default) accepts every order
+    and ranks agent-last first where one spelling allows both readings.
+    """
+
+    def __init__(self, lexicon: LexiconLike | None = None, verbs: FormIndex | None = None, person_order: str = "both"):
+        if person_order not in PERSON_ORDERS:
+            raise ValueError(f"person_order must be one of {', '.join(PERSON_ORDERS)}, not {person_order!r}")
+        self.person_order = person_order
         self.lexicon = lexicon or EmptyLexicon()
         self.verbs = verbs or default_index()
         self.fw = function_words()
@@ -292,6 +354,9 @@ class CkbAnalyzer:
                     return True
         return False
 
+    def _known(self, word: str) -> bool:
+        return word in self.lexicon or word in self.fw or word in I_STEMS
+
     def _stem_score(self, stem: str) -> float:
         if self._ordinal(stem):  # above the accidental readings: دەیەم is "tenth" before "my decade"
             return 8.0
@@ -301,6 +366,8 @@ class CkbAnalyzer:
             return 5.0 + math.log1p(self.lexicon.freq(stem)) / 4
         if stem in self.fw:
             return 4.0
+        if _place_noun(stem) or stem in I_STEMS or stem in COMMON_ADJECTIVES:
+            return 2.0  # قوتابخانە kept whole (not قوتابخ+ان+ە); قوتابی is not قوتاب+ی
         f = self.lexicon.freq(stem)
         return -3.0 + (math.log1p(f) / 3 if f else 0.0)
 
@@ -310,6 +377,12 @@ class CkbAnalyzer:
         results = []
         for stem, segs in cands:
             score = self._stem_score(stem)
+            if segs and segs[0][0] == "ی" and stem + "ی" in I_STEMS:
+                continue  # قوتابی is a stem: قوتاب+ی is never the reading, not even before a modifier
+            if any(af.after == "Y" and (k or not self._known(stem)) for k, (_, _, af) in enumerate(segs)):
+                continue  # the unwritten glide (کوردیە) only right on a known ی-word: not بار+زانی+ە, سۆز+ان+ی+ە
+            if prefix and any(af.after == "ADJ" for _, _, af in segs):
+                continue  # باش+ن "they are good" takes no preposition: بەتاڵن is بەتاڵ+ن, not بە+تاڵ+ن
             feats: dict[str, str] = {}
             pos_hint = None
             prev_slot = None
@@ -324,7 +397,7 @@ class CkbAnalyzer:
                     score -= 1.5
                 if af.form in ("گەر", "چی", "وان", "ساز", "مەند", "ناک", "خانە") and stem not in self.lexicon:
                     score -= 3.0  # short and easily accidental
-                if af.tag in ("AGENT", "POSSR", "DIM", "SCIENCE") and af.form != "کار" and af.form != "دار" and len(stem) < 3:
+                if af.tag in ("AGENT", "POSSR", "DIM", "SCIENCE", "PLACE") and af.form != "کار" and af.form != "دار" and len(stem) < 3:
                     score -= 12.0  # سە+یلە+م is not a diminutive
                 if af.form in ("ێکە", "ێکان") and stem + "ی" not in self.lexicon:
                     score -= 12.0  # پیاوێکە is پیاو+ێک+ە
@@ -347,7 +420,15 @@ class CkbAnalyzer:
                     score -= 12.0  # ین makes the attributive ordinal only: شەشەمین ساڵ
                 if af.tag == "PL.GEL" and stem in self.fw:
                     score -= 6.0  # a typo for لەگەڵ, not لە+گەل
-                if af.tag == "E" and (word in self.lexicon or word in self.fw):
+                k = segs.index((form, tag, af))
+                if (af.form == "ان" and af.tag == "PL" and k + 1 < len(segs) and segs[k + 1][1] in ("1PL", "2PL", "3PL", "1SG", "2SG", "3SG")
+                        and len(stem) >= 2 and not _ends_with_vowel(stem) and stem not in self.fw
+                        and stem not in COMMON_ADJECTIVES and stem + "ان" not in self.verbs.verbs):
+                    # not on گوزەران, وەرگێڕان (verbal nouns), تاڵان, nor on خۆمان, ئەوان
+                    score += 0.1  # plural and possessor stack: دۆست+ان+تان, ژن+ان+مان
+                if af.features and dict(af.features).get("spelling") == "informal":
+                    score -= 1.0  # ranked below a listed or standard reading
+                if af.tag in ("E", "PL+E") and (word in self.lexicon or word in self.fw):
                     score -= 3.0  # a listed word stays whole
                 if af.tag == "E" and segs.index((form, tag, af)) > 0 and segs[segs.index((form, tag, af)) - 1][0] == "یەک":
                     score -= 0.5  # مامۆستایەکە reads first as the definite allomorph یەکە (Rêzman sample, the -کە / -یەکە section)
@@ -410,7 +491,12 @@ class CkbAnalyzer:
             pos = "ADP"
             feats["adptype"] = "bare"
             score += 5.0
-        seg_list = prefix + [(lemma_seg(word, stem, segs), "STEM")] + [(f, t) for f, t, _ in segs]
+        stem_seg = [(lemma_seg(word, stem, segs), "STEM")]
+        end = _place_noun(stem)
+        if end and stem_seg[0][0] == stem:  # قوتاب+خانە, کورد+ستان: a derived place noun, its lemma the whole word
+            stem_seg = [(stem[: -len(end)], "STEM"), (end, "PLACE")]
+            feats.setdefault("derivation", "place")
+        seg_list = prefix + stem_seg + [(f, t) for f, t, _ in segs]
         surface = "".join(p for p, _ in prefix) + word
         return Analysis(surface, stem, pos, feats, seg_list, round(score - 0.3 * len(prefix), 3))
 
@@ -463,7 +549,7 @@ class CkbAnalyzer:
     def _choose_pos(self, stem: str, hint: str | None, inflected: bool = False) -> str:
         if stem in self.fw and self.fw[stem][0] in ("PRON", "DET", "NUM"):
             return self.fw[stem][0]  # ئەوانە+ی stays a pronoun
-        known = self.lexicon.pos_of(stem)
+        known = self.lexicon.pos_of(stem) or ({"ADJ"} if stem in COMMON_ADJECTIVES else set())
         if inflected:
             known = known - {"VERB"}  # an infinitive with nominal suffixes is a verbal noun
         if stem in self.fw:
@@ -521,7 +607,8 @@ class CkbAnalyzer:
                 if word.startswith(head + cl) and len(rest) >= 2:
                     # a short remainder is too easily another word on a guessed verb: دەیلی
                     add(head + rest, obj, lambda ft, c=cl: present(ft, c), core_only=len(rest) < 4)
-        for end, obj in (("یت", "2sg"), ("م", "1sg"), ("ین", "1pl"), ("یان", "3pl"), ("ن", "2pl|3pl")):  # بینیم+یت, ڕامهێنا+یت
+        # یان is not an object here: "I caught them" is گرت+م+ن, never گرتمیان (Wirya Omer Amin; review answer)
+        for end, obj in (("یت", "2sg"), ("م", "1sg"), ("ین", "1pl"), ("ن", "2pl|3pl")):  # بینیم+یت, ڕامهێنا+یت
             if word.endswith(end) and len(word) > len(end) + 2:
                 # core verbs only: on guessed ones these match other words (بریتین, بریتانی, درامی)
                 add(word[: -len(end)], obj, lambda ft: past(ft) and ft.get("agent") in ("1sg", "2sg", "1pl", "2pl"), core_only=True)
@@ -532,14 +619,44 @@ class CkbAnalyzer:
                 add(rest, obj, fronted_agent, core_only=True)  # نەمدەکرد+ن, دەیانکرد+ین
                 add(rest, obj, lambda ft: final_agent(ft) and ft.get("tense") != "present_perfect", core_only=True)  # بینیبووم+ن, کردبام+ن
                 add(rest + "ە", obj, lambda ft: final_agent(ft) and ft.get("tense") == "present_perfect", core_only=True)  # کردووم+ن
-        for agent, cl3 in (("3sg", "ی"), ("3pl", "یان")):  # گرت+م+ی, برد+ین+یان
-            if word.endswith(cl3):
+        # A third person agent with an object ending: which comes last is contested (self.person_order).
+        def external(stem: str) -> list[VerbForm]:
+            return [f for f in transitive(stem, core_only=True) if past(f.features) and f.features.get("agent") == "external"]
+
+        order = self.person_order
+        if order != "agent_first":
+            # agent last: گرت+م+ی, برد+ین+یان.  Wirya Omer Amin (رێزمانی کار, pp. 22-23) allows it only for a
+            # third person singular agent, and only with a set-2 object ending: نارد+ن+ی, ناسی+ین+ی
+            ends = [("م", "1sg"), ("یت", "2sg"), ("ین", "1pl"), ("ن", "2pl|3pl")]
+            if order != "agent_last_3sg":
+                ends.append(("ت", "2sg"))  # گرتتی: spoken for گرتیتی (spelling=informal); مان, تان are never objects here
+            agents = (("3sg", "ی"),) if order == "agent_last_3sg" else (("3sg", "ی"), ("3pl", "یان"))
+            for agent, cl3 in agents:
+                if not word.endswith(cl3):
+                    continue
                 bare = word[: -len(cl3)]
-                for end, obj in (("مان", "1pl"), ("تان", "2pl"), ("م", "1sg"), ("ت", "2sg"), ("ین", "1pl"), ("یت", "2sg")):
-                    if bare.endswith(end) and len(bare) > len(end) + 1:
-                        for f in transitive(bare[: -len(end)], core_only=True):
-                            if past(f.features) and f.features.get("agent") == "external":
-                                found.append((VerbForm(f.form, f.lemma, {**f.features, "agent": agent}), obj))
+                for end, obj in sorted(ends, key=lambda e: -len(e[0])):
+                    stem = bare[: -len(end)]
+                    if bare.endswith(end) and len(stem) >= 2:
+                        # one ی written for two: ناسی+ین+ی is ناسینی
+                        forms = external(stem) or (external(stem + "ی") if end[0] == "ی" else [])
+                        extra = {"spelling": "informal"} if end == "ت" else {}
+                        for f in forms:
+                            found.append((VerbForm(f.form, f.lemma, {**f.features, **extra, "agent": agent, "order": "agent_last"}), obj))
+        if order != "agent_last":
+            # agent first (Ahmadi 2021, 5.1): گرت+ی+م, گرت+یان+م, برد+یان+ین.  ی+ن is left out: گرتین, بینین
+            # are other words far more often than "he caught them".
+            agents = [("3pl", "یان", (("م", "1sg"), ("یت", "2sg"), ("ین", "1pl"), ("ن", "2pl|3pl")))]
+            if order != "agent_last_3sg":
+                agents.insert(0, ("3sg", "ی", (("م", "1sg"), ("یت", "2sg"), ("ین", "1pl"))))
+            for agent, cl3, ends in agents:
+                for end, obj in ends:
+                    stem = word[: -len(cl3 + end)]
+                    if word.endswith(cl3 + end) and len(stem) >= 2:
+                        # بینی+یان+ین is written بینییانین, or with one ی (بینیانین, بینییت): restore it
+                        forms = external(stem) or external(stem + "ی")
+                        for f in forms:
+                            found.append((VerbForm(f.form, f.lemma, {**f.features, "agent": agent, "order": "agent_first"}), obj))
         return found
 
     def _rewrites(self, word: str) -> list[tuple[str, dict[str, str], object, bool]]:
@@ -636,7 +753,12 @@ class CkbAnalyzer:
             for vf, obj in self._object_clitic(word):
                 feats = {k: str(val) for k, val in vf.features.items() if k != "pos"}
                 score = 6.0 if self.verbs.verbs[vf.lemma].source == "core" else 4.5
-                out.append(Analysis(word, vf.lemma, "VERB", {**feats, "object": obj, "transitivity": "transitive"}, [(word, "VERB")], score))
+                if feats.get("order") == "agent_first" and self.person_order == "both":
+                    score -= 0.1  # one spelling, both orders possible: agent-last ranks first
+                if obj == "2pl|3pl" and feats.get("order") == "agent_last":
+                    score = -4.5  # نارد+ن+ی is far more often the verbal noun ناردن+ی "the sending of": an alternative only
+                out.append(Analysis(word, vf.lemma, "VERB", {**feats, "object": obj, "transitivity": "transitive"},
+                                    _marker_segments(word, vf, obj), score))
         if not out and len(word) >= 4 and not self.verbs.lookup(word) and word not in self.lexicon and word not in self.fw:
             for vf, obj, extra in self._verb_fallback(word):
                 v = self.verbs.verbs[vf.lemma]

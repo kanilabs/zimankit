@@ -10,7 +10,7 @@ Quick API::
 
 from __future__ import annotations
 
-__version__ = "0.6.0"
+__version__ = "0.7.0"
 
 from .shared_utils.lid import identify
 from .shared_utils.text_helpers import detect_script
@@ -45,22 +45,30 @@ def to_ipa(word: str, lang: str | None = None) -> str:
 _ANALYZERS: dict = {}
 
 
-def analyze(word: str, lang: str | None = None):
+def analyze(word: str, lang: str | None = None, person_order: str = "both"):
+    """Ranked analyses of *word*.  *person_order* (Sorani only) picks the order of two person markers
+    on a past verb, where the sources disagree: ``"both"``, ``"agent_last"`` (گرتمی "he caught me")
+    ``"agent_first"`` (گرتیم "he caught me") or ``"agent_last_3sg"`` (agent last only for "he/she":
+    گرتمی "he caught me" but گرتیانم "they caught me"); see docs/10-ckb-verbs.md."""
     lg = _lang(word, lang)
-    if lg not in _ANALYZERS:
+    key = (lg, person_order if lg == "ckb" else "")
+    if key not in _ANALYZERS:
         if lg == "ckb":
-            from .skills_ckb.morphology import CkbAnalyzer as A
+            from .skills_ckb.morphology import CkbAnalyzer
+
+            _ANALYZERS[key] = CkbAnalyzer(person_order=person_order)
         else:
-            from .skills_kmr.morphology import KmrAnalyzer as A
-        _ANALYZERS[lg] = A()
-    return _ANALYZERS[lg].analyze(word)
+            from .skills_kmr.morphology import KmrAnalyzer
+
+            _ANALYZERS[key] = KmrAnalyzer()
+    return _ANALYZERS[key].analyze(word)
 
 
-def parse(sentence: str, lang: str | None = None):
+def parse(sentence: str, lang: str | None = None, person_order: str = "both"):
     """Dependency structure of a sentence: see zimankit.dependency."""
     from .dependency import parse as f
 
-    return f(sentence, lang)
+    return f(sentence, lang, person_order)
 
 
 __all__ = ["analyze", "normalize", "parse", "to_ipa", "identify", "detect_script", "__version__"]

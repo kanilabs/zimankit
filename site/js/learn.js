@@ -119,11 +119,17 @@
       case "aux":
         keys = ["verbsDoc"];
         break;
+      case "compound:prt":
+      case "compound:lvc":
+        keys = ["compounds"];
+        break;
       default:
         break;
     }
     if (f.ezafe || (f.enclitic || "").includes("ezafe")) keys.push("ezafe");
-    if (f.enclitic && !(f.enclitic || "").startsWith("3sg|")) keys.push("possessives");
+    if (f.clitic === "agent") keys.push("ergativity", "clitics");
+    if (f.order) keys.push("clitics", "verbsDoc"); // two person markers on the verb: a contested order
+    else if (f.enclitic && f.enclitic !== "ezafe" && !f.enclitic.startsWith("3sg|")) keys.push("possessives");
     if (f.definite) keys.push("nouns");
     if (f.case) keys.push("cases");
     if (f.demonstrative) keys.push("demonstratives");

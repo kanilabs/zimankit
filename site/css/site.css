@@ -262,6 +262,7 @@ select { width: auto; max-width: 100%; padding: 0 .5rem; font-size: .9375rem; cu
 textarea:focus-visible, input[type="text"]:focus-visible, select:focus-visible { outline: 0; border-color: var(--ring); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ring) 30%, transparent); }
 .sent-input { display: flex; flex-wrap: wrap; gap: .5rem; align-items: flex-end; }
 .sent-input > div:first-child { flex: 1 1 18rem; min-width: 0; }
+.sent-input > div { min-width: 0; max-width: 100%; }
 .ex-group { display: flex; flex-wrap: wrap; align-items: center; gap: .375rem; margin-top: .625rem; }
 .ex-group > span:not(.ex-list) { width: 4.75rem; flex: none; font-size: .8125rem; color: var(--muted-foreground); }
 .examples { display: flex; flex-wrap: wrap; gap: .375rem; margin: .5rem 0 0; }
@@ -366,6 +367,8 @@ button.chip:hover { background: var(--accent); }
 .ex-list { display: flex; flex: 1 1 0; min-width: 0; flex-wrap: wrap; gap: .375rem; }
 .field-inline { flex-wrap: wrap; }
 .field-inline input { width: auto; flex: 1 1 10rem; }
+.field-inline { max-width: 100%; }
+.field-inline select { min-width: 0; flex: 1 1 10rem; }
 .res { margin-bottom: 1.25rem; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-sm); }
 .res-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; padding: .625rem .875rem; border-bottom: 1px solid var(--border); }
 .res-count { margin: 0 auto 0 0; font-size: .875rem; font-weight: 500; color: var(--muted-foreground); }
@@ -493,3 +496,12 @@ footer nav a:hover { color: var(--foreground); }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
 @media print { .top, .tools, .copy, footer, .band { display: none; } }
+
+/* Playground, Sentence tab: the CoNLL-U view */
+.s-conllu { margin: 1rem 0; border: 1px solid var(--border); border-radius: var(--radius); padding: 0 1rem; background: var(--card); }
+.s-conllu summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem; min-height: var(--touch); padding: .625rem 0; font-weight: 600; cursor: pointer; }
+.s-conllu summary span { font-weight: 400; color: var(--muted-foreground); font-size: .875rem; }
+.s-conllu-opts { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.25rem; }
+.s-conllu pre { white-space: pre; direction: ltr; text-align: left; }
+.s-conllu .s-agent { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; max-width: 100%; font-size: .875rem; }
+.s-conllu .s-agent select { min-width: 0; flex: 1 1 12rem; }

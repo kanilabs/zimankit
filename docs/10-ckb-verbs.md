@@ -4,7 +4,7 @@
 
 # Central Kurdish: verbs
 
-**On this page:** [Stems](#stems) · [Agreement](#agreement) · [Paradigm of کردن (excerpt, from `python -m zimankit conjugate کردن`)](#paradigm-of-کردن-excerpt-from-python--m-zimankit-conjugate-کردن) · [Words built on the verb](#words-built-on-the-verb) · [Tenses and negatives](#tenses-and-negatives) · [Where the agent clitic goes on a verb with a first part](#where-the-agent-clitic-goes-on-a-verb-with-a-first-part) · [Object clitics](#object-clitics)
+**On this page:** [Stems](#stems) · [Agreement](#agreement) · [Paradigm of کردن (excerpt, from `python -m zimankit conjugate کردن`)](#paradigm-of-کردن-excerpt-from-python--m-zimankit-conjugate-کردن) · [Words built on the verb](#words-built-on-the-verb) · [Tenses and negatives](#tenses-and-negatives) · [Where the agent clitic goes on a verb with a first part](#where-the-agent-clitic-goes-on-a-verb-with-a-first-part) · [Object clitics](#object-clitics) · [Two person markers on one verb](#two-person-markers-on-one-verb)
 
 `skills_ckb/verbs.py` describes a verb with **infinitive, past stem, present stem, transitivity, preverb, -ەوە suffix** and generates every single-word form. The analyzer recognises verbs by looking the token up in the inverted paradigm (`FormIndex`).
 
@@ -89,7 +89,7 @@ On a preverb or compound verb the clitic sits directly on the first part, in eve
 
 The paradigm index keeps one solid key for each form, and the older shapes (`هەڵنەمگرت`, `هەڵدەمگرت`, `هەڵگرتوومە`, `هەڵگرتم`) stay recognised with `variant=clitic_late`.
 
-`FormIndex.lookup_split(tokens)` reads a verb written over two or three tokens: `هەڵم گرت`, `ڕای گەیاند`, `پێک دێم`, `دەست پێ دەکەم`, `دەستم پێ کرد`. The tokens before the last must be exactly the verb's first part, with or without a clitic, so an ordinary pair of words does not join. The sentence parser uses it, and labels the first parts `compound:prt`.
+`FormIndex.lookup_split(tokens)` reads a verb written over two or three tokens: `هەڵم گرت`, `ڕای گەیاند`, `پێک دێم`, `دەست پێ دەکەم`, `دەستم پێ کرد`. The tokens before the last must be exactly the verb's first part, with or without a clitic, so an ordinary pair of words does not join. The sentence parser uses it, and labels the first parts `compound:prt`. A clitic on the first part is marked as the agent: `هەڵم` is `هەڵ+م` (`PVB+A.1SG`, `clitic=agent`). With a stated object the parser marks the clitic on the object instead (`نان+م خوارد`, gloss `A.1SG`).
 
 `standard_spelling(verb, form)` gives the spacing the standard writes, and the tutorial pages show it first with the solid form in small type. `Verb.always_split` says whether the first part is written apart even with no clitic: noun or adjective + light verb, and `پێ تێ لێ پێک تێک ڕێک`. The other preverbs split only around a clitic (`هەڵدەگرم`, but `هەڵم گرت`).
 
@@ -103,9 +103,44 @@ A pronoun object makes six times as many forms, so these are recognised by strip
 | `هەڵیدەگرم` | I pick it up | first part + clitic + verb |
 | `بمگرە` | catch me! | `ب` + clitic + imperative (not `ت`, `تان`) |
 | `بینیمیت` | I saw you | 1st or 2nd person agent, then the object ending |
-| `گرتمی`, `بردینیان` | he caught me, they took us | object, then a 3rd person agent |
+| `گرتمی`, `بردینیان` | he caught me, they took us | object, then a 3rd person agent (agent last) |
+| `گرتیم`, `بردیانین` | he caught me, they took us | 3rd person agent, then the object (agent first) |
 
 The result has `object=<person>`.
+
+## Two person markers on one verb
+
+With a first or second person agent the agent clitic comes first and the object ending last (`بینیمیت` *I saw you*, `بینیتم` *you saw me*). With a third person agent the sources disagree:
+
+* **agent last**: `گرت+م+ی` *he caught me*, `گرت+م+یان` *they caught me*, `برد+ین+یان` *they took us*. Gharib & Pye (2018) record بینیتی *did he see you?* in this shape and call it puzzling. The native-speaker review for this project gives بینیمی *he saw me*.
+* **agent first**: `گرت+ی+م`, `گرت+یان+م` (گرتیانم), `برد+یان+ین`. Ahmadi (2021, §5.1 and Table 3) gives the agent before the patient as the usual order.
+
+* **agent last for he/she only**: Wirya Omer Amin (رێزمانی کار, pp. 22–23; rules ٦–٧ in the older edition) gives the general rule *stem + agent clitic + object ending* (بینی+مان+یت *we saw you*, بینی+یت+ین *you saw us*). Only when the agent is third person singular is the order *stem + object ending + ی*: نارد+ن+ی *he sent you (pl)*, ناسی+ین+ی *he knew us*. So a 3pl agent goes first (گرت+یان+م). In this grammar the object is always a set-2 ending (م یت ین ن), never a clitic (ت تان مان). He also notes that two clitic objects on one word (بۆم ناردن) are rare in speech.
+
+A further view treats agent-last as the written norm and agent-first (گرتیانم, بینییم) as colloquial Silêmanî speech. The sources disagree on which is usual, which is why this is a setting.
+
+`گرتمیان` is *they caught me* in the agent-last view and nothing in the others. It is never *I caught them* (that is گرت+م+ن `گرتمن`): Wirya and the native-speaker review agree that a plural clitic (مان تان یان) cannot be the object of a past verb, so *he caught you (pl)* is `گرتنی`, not گرتتانی. `گرتتی` for `گرتیتی` is read as an informal spelling (`spelling=informal`). The ی+ن agent-first combination is left out, because گرتین and بینین are usually other words.
+
+The analyser therefore takes a **person-marker order** setting:
+
+| value | effect |
+|---|---|
+| `both` (default) | both shapes; agent last ranks 0.1 higher where one spelling has both readings |
+| `agent_last` | only object-then-agent |
+| `agent_first` | only agent-then-object |
+| `agent_last_3sg` | Wirya Omer Amin: agent last only for a 3sg agent (گرتمی, گرتیتی, ناسینی), agent first for 3pl (گرتیانم); set-2 object endings only, so the informal گرتتی and گرتمیان are not read |
+
+The 2pl/3pl object ending ن with a following ی (ناردنی *he sent you (pl) / them*) is spelled exactly like the verbal noun plus ezafe (ناردنی پەیام *the sending of a message*). The analyser ranks the verbal noun first; `parse()` picks the verb at the end of a clause (باوکم ناردنی.), where no noun follows for the ezafe.
+
+```python
+from zimankit import analyze, parse
+from zimankit.skills_ckb.morphology import CkbAnalyzer
+analyze("گرتمیان", person_order="agent_first")   # 1sg agent, 3pl object
+CkbAnalyzer(person_order="agent_last").best("گرتمی")
+parse("گرتیانم.", person_order="agent_first")
+```
+
+On the command line, `analyze` and `parse` take `--person-order {both,agent_last,agent_first,agent_last_3sg}`. The playground has the same choice as a menu. These readings carry `order=agent_last|agent_first`, and the gloss names the roles: `VERB+P.1SG+A.3SG` is object 1sg, agent 3sg. All cases are tabulated in [tutorial 22](tutorials/ckb/3-advanced/22-clitic-placement.md#two-person-markers-on-one-verb-choose-your-order).
 
 ## Elements stripped before lookup
 

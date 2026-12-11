@@ -5,6 +5,7 @@
   <a href="#install">Install</a>
   <a href="#start">Getting started</a>
   <a href="#lang">Choosing the language</a>
+  <a href="#person-order">Contested forms: your choice</a>
   <a href="#cli">The zimankit command</a>
   <a href="#normalize">· normalize, validate</a>
   <a href="#tokenize">· tokenize</a>
@@ -54,6 +55,34 @@
 <h2 id="lang">Choosing the language</h2>
 <p>zimankit decides from the script: text in the Arabic-based script is treated as <strong>Sorani</strong> (<code>ckb</code>), text in Latin letters as <strong>Kurmanji</strong> (<code>kmr</code>). Override it with <code>--lang ckb</code> or <code>--lang kmr</code>. To find out which language a text is in, use <a href="#lid"><code>lid</code></a>.</p>
 
+<h2 id="person-order">Contested forms: your choice</h2>
+<p>Some Sorani forms are read differently by different speakers and grammars. Where the sources disagree, zimankit does not decide for you: you choose the reading that is correct for you, and the default accepts both.</p>
+<p><strong>Two person markers on one past verb.</strong> In a past transitive verb with no other word to host it, the agent clitic (<span dir="rtl">م ت ی مان تان یان</span>) and the object ending can both sit on the verb. When the agent is first or second person, everyone puts it first: <span dir="rtl">بینیم+یت</span> “I saw you”, <span dir="rtl">بینیت+م</span> “you saw me”. When the agent is <em>third person</em>, the order is disputed:</p>
+<table>
+  <tr><th>setting</th><th>“he caught me”</th><th>“they caught me”</th><th>“they took us”</th><th><span dir="rtl">گرتمیان</span> means</th></tr>
+  <tr><td><code>agent_last</code></td><td><span dir="rtl">گرت+م+ی</span></td><td><span dir="rtl">گرت+م+یان</span></td><td><span dir="rtl">برد+ین+یان</span></td><td>they caught me</td></tr>
+  <tr><td><code>agent_first</code></td><td><span dir="rtl">گرت+ی+م</span></td><td><span dir="rtl">گرت+یان+م</span></td><td><span dir="rtl">برد+یان+ین</span></td><td>no reading</td></tr>
+  <tr><td><code>agent_last_3sg</code></td><td><span dir="rtl">گرت+م+ی</span></td><td><span dir="rtl">گرت+یان+م</span></td><td><span dir="rtl">برد+یان+ین</span></td><td>not read (the object must be an ending, not یان)</td></tr>
+  <tr><td><code>both</code> (default)</td><td>either</td><td>either</td><td>either</td><td>they caught me</td></tr>
+</table>
+<p>Why it is puzzling: Ahmadi (2021, §5.1) says the agent marker usually comes before the object marker in most subdialects, which gives <span dir="rtl">گرتیانم</span>. Speakers of other varieties put a third person agent last (<span dir="rtl">بینیمی</span> “he saw me”), and Gharib &amp; Pye (2018) record <span dir="rtl">بینیتی</span> “did he see you?” with the agent last and call it puzzling. Wirya Omer Amin (<span dir="rtl">رێزمانی کار</span>, pp. 22–23) gives a split rule: the agent comes first (<span dir="rtl">بینی+مان+یت</span> “we saw you”) except when it is third person <em>singular</em>, which comes last (<span dir="rtl">نارد+ن+ی</span> “he sent you (pl)”, <span dir="rtl">ناسی+ین+ی</span> “he knew us”); the object is always an ending (<span dir="rtl">م یت ین ن</span>). That is the <code>agent_last_3sg</code> setting. <span dir="rtl">گرتمیان</span> is never “I caught them”: that is <span dir="rtl">گرتمن</span>, because a plural clitic cannot be the object of a past verb.</p>
+<pre><span class="p">$</span> zimankit analyze گرتیانم --person-order agent_first
+گرتیانم	گرتن	VERB	گرت+یان+م	VERB+A.3PL+P.1SG	{"agent": "3pl", "object": "1sg", "order": "agent_first", …}	6.0
+
+<span class="p">$</span> zimankit parse "گرتمیان." --person-order agent_last</pre>
+<pre>from zimankit import analyze, parse
+analyze("گرتمیان", person_order="agent_first")[0].gloss   <span class="c"># 'VERB+A.1SG+P.3PL'</span>
+parse("گرتمیان.", person_order="agent_last")</pre>
+<p>In the <a href="playground.html">playground</a>, pick <em>Person-marker order</em> under the Sentence and Analyze tools; your choice is remembered in this browser. The reading's <code>order</code> feature says which order it used, and the gloss shows the agent as <code>A.</code> and the object as <code>P.</code>. <a href="https://github.com/kanilabs/zimankit/blob/main/docs/10-ckb-verbs.md#two-person-markers-on-one-verb">Chapter 10</a> and the tutorial lesson <a href="https://github.com/kanilabs/zimankit/blob/main/docs/tutorials/ckb/3-advanced/22-clitic-placement.md">Clitic placement</a> give all the forms.</p>
+
+<p id="agent-clitic"><strong>Is the agent clitic a pronoun or agreement?</strong> In <span dir="rtl">من نانم خوارد</span> “I ate bread” both <span dir="rtl">من</span> and the clitic <span dir="rtl">م</span> name the agent, and the Kurdish grammars describe the clitic in two ways. This only changes the CoNLL-U output with split clitics (<code>parse --split-clitics --agent-clitic …</code>).</p>
+<table>
+  <tr><th>setting</th><th>the clitic is</th><th>source</th><th><span dir="rtl">من نانم خوارد</span></th><th><span dir="rtl">خواردم</span></th></tr>
+  <tr><td><code>pronoun</code> (default)</td><td>a pronoun that refers back to the agent</td><td><em>Kurdî polî 9</em>: <span dir="rtl">«ئەو جێناوە لکاوەی کە بۆ بکەر دەگەڕێتەوە»</span></td><td><span dir="rtl">من</span> subject; <span dir="rtl">نان + م</span>, the clitic <code>expl</code></td><td><span dir="rtl">خوارد + م</span>, the clitic the subject</td></tr>
+  <tr><td><code>agreement</code></td><td>the verb’s agreement with the agent</td><td>Wirya Omer Amin, <em>Rêzmanî kar</em> (<span dir="rtl">«ئەرکی ڕێکەوتن»</span>); <em>Pitokekanî zimanewanî</em> (the free subject may then be deleted)</td><td><span dir="rtl">من</span> subject; <span dir="rtl">نانم</span> one word</td><td>one word, like <span dir="rtl">هاتم</span></td></tr>
+</table>
+<p>The labels only write the choice down in CoNLL-U; the choice follows the Kurdish grammars. In the <a href="playground.html">playground</a>, open <em>CoNLL-U</em> under the sentence diagram, tick <em>Split Sorani clitics</em> and pick <em>Agent clitic</em>. <a href="https://github.com/kanilabs/zimankit/blob/main/docs/22-sentence-structure.md#the-agent-clitic-pronoun-or-agreement">The two views in detail</a>.</p>
+
 <h2 id="cli">The zimankit command</h2>
 <table>
   <tr><th>command</th><th>does</th><th>options</th></tr>
@@ -66,7 +95,7 @@
   <tr><td><code>analyze</code></td><td>morphological analysis</td><td><code>--top N</code>, <code>--json</code></td></tr>
   <tr><td><code>conjugate</code></td><td>full verb paradigm</td><td><code>--present STEM</code>, <code>--transitive yes|no</code></td></tr>
   <tr><td><code>ergativity</code></td><td>Kurmanji clause alignment and agreement check</td><td></td></tr>
-  <tr><td><code>parse</code></td><td>sentence structure: the head and relation of each word</td><td><code>--lang</code>, <code>--json</code></td></tr>
+  <tr><td><code>parse</code></td><td>sentence structure: the head and relation of each word</td><td><code>--lang</code>, <code>--json</code>, <code>--conllu</code>, <code>--split-clitics</code> (Sorani clitics as UD multiword tokens), <code>--agent-clitic</code>, <code>--person-order</code></td></tr>
   <tr><td><code>rules</code></td><td>exports <code>grammar_rules_&lt;lang&gt;.json</code></td><td><code>--lang</code> (required), <code>--out</code></td></tr>
 </table>
 
@@ -110,7 +139,7 @@ emrro hewa xoşe
 ئیرۆ هەوا خوەش ئە</pre>
 
 <h3 id="analyze">analyze</h3>
-<p>For each word: the word, lemma, part of speech, segmentation, gloss, features and score. <code>--top N</code> shows the N best analyses, <code>--json</code> prints one JSON object per word.</p>
+<p>For each word: the word, lemma, part of speech, segmentation, gloss, features and score. <code>--top N</code> shows the N best analyses, <code>--json</code> prints one JSON object per word. <code>--person-order</code> sets the <a href="#person-order">order of two person markers</a> on a Sorani past verb.</p>
 <pre><span class="p">$</span> zimankit analyze کتێبەکەم jinekê
 کتێبەکەم	کتێب	NOUN	کتێب+ەکە+م	STEM+DEF.SG+1SG	{"definite": "def", "number": "sg", "enclitic": "1sg"}	-2.8
 jinekê	jin	NOUN	jin+ekê	STEM+INDEF.OBL.F	{"definite": "ind", "number": "sg", "case": "obl", "gender": "f"}	-2.5
@@ -144,12 +173,12 @@ nakim	tense=present,mood=indicative,person=1sg,polarity=neg,agreement=subject</p
 <pre><span class="p">$</span> zimankit parse "Min pirtûka nû li dibistanê xwend."
 1	Min	min	PRON	6	nsubj
 2	pirtûka	pirtûk	NOUN	6	obj
-3	nû	nû	NOUN	2	nmod
+3	nû	nû	ADJ	2	amod
 4	li	li	ADP	5	case
 5	dibistanê	dibistan	NOUN	6	obl
 6	xwend	xwendin	VERB	0	root
 7	.	.	PUNCT	6	punct</pre>
-<p>The analysis is a set of rules over zimankit's morphology, not a trained parser. It is reliable for simple clauses and approximate for complex ones: words the morphology does not know, and sentences with several clauses, can be attached wrongly. <code>notes</code> in the JSON says when the rules were unsure. <a href="https://github.com/kanilabs/zimankit/blob/main/docs/22-sentence-structure.md">Chapter 22</a> explains the rules, the relations and the limits. Words joined by ezafe are labelled <code>amod</code> only when they are known adjectives, and otherwise <code>nmod</code>.</p>
+<p>The analysis is a set of rules over zimankit's morphology, not a trained parser. It is reliable for simple clauses and approximate for complex ones: words the morphology does not know, and sentences with several clauses, can be attached wrongly. <code>notes</code> in the JSON says when the rules were unsure. <a href="https://github.com/kanilabs/zimankit/blob/main/docs/22-sentence-structure.md">Chapter 22</a> explains the rules, the relations and the limits. Words joined by ezafe are labelled <code>amod</code> only when they are known adjectives, and otherwise <code>nmod</code>. <code>--person-order</code> works as for <a href="#person-order">analyze</a>.</p>
 
 <h3 id="rules">rules</h3>
 <pre><span class="p">$</span> zimankit rules --lang kmr --out grammar_rules_kmr.json</pre>
@@ -168,7 +197,7 @@ best.lemma, best.pos, best.segmentation   <span class="c"># ('کتێب', 'NOUN',
 best.features                             <span class="c"># {'definite': 'def', 'number': 'sg', 'enclitic': '1sg'}</span>
 r = identify("Îro hewa xweş e")
 r.lang, r.confidence                      <span class="c"># ('kmr', 1.0)</span></pre>
-<p>Every function takes an optional <code>lang="ckb"</code> or <code>lang="kmr"</code>. The full skills are in the subpackages:</p>
+<p>Every function takes an optional <code>lang="ckb"</code> or <code>lang="kmr"</code>; <code>analyze</code> and <code>parse</code> also take <code>person_order</code> (<a href="#person-order">contested forms</a>). The full skills are in the subpackages:</p>
 <table>
   <tr><th>module</th><th>contents</th></tr>
   <tr><td><code>zimankit.skills_ckb</code></td><td><code>orthography</code>, <code>phonology_ipa</code> (<code>text_to_ipa</code>, <code>to_latin</code>), <code>morphology</code> (<code>CkbAnalyzer</code>), <code>verbs</code> (<code>conjugate</code>)</td></tr>

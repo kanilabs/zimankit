@@ -1,4 +1,27 @@
 // Playground, Sentence tab: draw zimankit.parse() as a dependency diagram and explain whatever is clicked.
+
+// The reader's choice for a contested Sorani form (guide.html#person-order), shared by every tool and kept in this browser.
+window.zkPersonOrder = (function () {
+  const KEY = "zimankit-person-order";
+  const choices = [["both", "Accept both orders"], ["agent_last", "Agent last: گرتمی “he caught me”"], ["agent_first", "Agent first: گرتیم “he caught me”"], ["agent_last_3sg", "Agent last for he/she only: گرتمی, but گرتیانم “they caught me”"]];
+  const bound = [];
+  function get() {
+    let v = "both";
+    try { v = localStorage.getItem(KEY) || "both"; } catch (e) { /* storage blocked */ }
+    return choices.some(([c]) => c === v) ? v : "both";
+  }
+  function bind(select, onChange) {
+    select.value = get();
+    bound.push(select);
+    select.addEventListener("change", () => {
+      try { localStorage.setItem(KEY, select.value); } catch (e) { /* storage blocked */ }
+      bound.forEach((s) => { if (s !== select && s.isConnected) s.value = select.value; });
+      onChange();
+    });
+  }
+  return { choices, get, bind };
+})();
+
 (function () {
   const EXAMPLES = [
     ["Min pirtûka nû li dibistanê xwend.", "I read the new book at school."],
@@ -10,10 +33,11 @@
     ["من دەچمە ماڵەوە.", "I go home."],
     ["ئەو پیاوە باشە.", "That man is good."],
     ["من و تۆ دەچینە بازاڕ.", "You and I go to the market."],
+    ["گرتمیان.", "They caught me with the agent last; گرتیانم puts it first. Set the person-marker order."],
   ];
   const GROUP = {
     root: "root", nsubj: "nsubj", "nsubj:pass": "nsubj", obj: "obj", obl: "obl", case: "case", amod: "mod", nmod: "mod", "nmod:poss": "mod",
-    det: "det", nummod: "det", conj: "conj", cc: "conj", advmod: "adv", aux: "fn", cop: "fn", mark: "fn", punct: "fn", dep: "fn", "compound:prt": "fn", advcl: "conj", ccomp: "conj", "acl:relcl": "conj",
+    det: "det", nummod: "det", conj: "conj", cc: "conj", advmod: "adv", aux: "fn", cop: "fn", mark: "fn", punct: "fn", dep: "fn", "compound:prt": "fn", "compound:lvc": "fn", advcl: "conj", ccomp: "conj", "acl:relcl": "conj",
   };
   const SVG = "http://www.w3.org/2000/svg";
   const $ = (id) => document.getElementById(id);
@@ -377,6 +401,7 @@
     $("s-trans").textContent = known ? known[1] : "";
     if (!text) {
       parsed = null;
+      conllu();
       clearDetails();
       state("", "Type a sentence above, or pick an example.");
       document.dispatchEvent(new Event("zk-parsed"));
@@ -385,17 +410,20 @@
     try {
       py.globals.set("S_TEXT", text);
       py.globals.set("S_LANG", $("s-lang").value);
+      py.globals.set("S_ORDER", $("s-order").value);
       parsed = JSON.parse(py.runPython(`
 import json, zimankit
-json.dumps(zimankit.parse(S_TEXT, S_LANG or None).to_dict(), ensure_ascii=False)
+json.dumps(zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_dict(), ensure_ascii=False)
 `));
     } catch (e) {
       parsed = null;
+      conllu();
       clearDetails();
       state("", "This sentence could not be analysed. Please try another one, or tell us about it.");
       document.dispatchEvent(new Event("zk-parsed"));
       return;
     }
+    conllu();
     $("s-panel").hidden = false;
     draw();
     legend();
@@ -403,6 +431,33 @@ json.dumps(zimankit.parse(S_TEXT, S_LANG or None).to_dict(), ensure_ascii=False)
     overview();
     paint();
     document.dispatchEvent(new Event("zk-parsed"));
+  }
+
+  // The same parse as CoNLL-U (Parse.to_conllu), optionally with Sorani clitics as multiword tokens.
+  function conllu() {
+    const split = $("s-split").checked;
+    $("s-agent").disabled = !split;
+    if (!py || !parsed) { $("s-conllu-out").textContent = ""; return; }
+    try {
+      py.globals.set("S_SPLIT", split);
+      py.globals.set("S_AGENT", $("s-agent").value);
+      $("s-conllu-out").textContent = py.runPython(`
+import zimankit
+zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_conllu(S_SPLIT, S_AGENT)
+`);
+    } catch (e) {
+      $("s-conllu-out").textContent = "# This sentence could not be written as CoNLL-U.";
+    }
+  }
+
+  function downloadConllu() {
+    const text = $("s-conllu-out").textContent;
+    if (!text) return;
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([text], { type: "text/plain;charset=utf-8" }));
+    a.download = "sentence.conllu";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
 
   window.zkSentence = {
@@ -432,6 +487,10 @@ json.dumps(zimankit.parse(S_TEXT, S_LANG or None).to_dict(), ensure_ascii=False)
       });
       $("s-input").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 250); });
       $("s-lang").addEventListener("change", render);
+      $("s-split").addEventListener("change", conllu);
+      $("s-agent").addEventListener("change", conllu);
+      $("s-conllu-dl").addEventListener("click", downloadConllu);
+      window.zkPersonOrder.bind($("s-order"), render);
     },
     failed() { clearDetails(); state("", "The analyser could not start. Check your connection and reload the page."); },
     ready(instance) {
