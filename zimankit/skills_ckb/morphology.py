@@ -354,6 +354,9 @@ class CkbAnalyzer:
                     return True
         return False
 
+    def _known(self, word: str) -> bool:
+        return word in self.lexicon or word in self.fw or word in I_STEMS
+
     def _stem_score(self, stem: str) -> float:
         if self._ordinal(stem):  # above the accidental readings: دەیەم is "tenth" before "my decade"
             return 8.0
@@ -376,6 +379,10 @@ class CkbAnalyzer:
             score = self._stem_score(stem)
             if segs and segs[0][0] == "ی" and stem + "ی" in I_STEMS:
                 continue  # قوتابی is a stem: قوتاب+ی is never the reading, not even before a modifier
+            if any(af.after == "Y" and (k or not self._known(stem)) for k, (_, _, af) in enumerate(segs)):
+                continue  # the unwritten glide (کوردیە) only right on a known ی-word: not بار+زانی+ە, سۆز+ان+ی+ە
+            if prefix and any(af.after == "ADJ" for _, _, af in segs):
+                continue  # باش+ن "they are good" takes no preposition: بەتاڵن is بەتاڵ+ن, not بە+تاڵ+ن
             feats: dict[str, str] = {}
             pos_hint = None
             prev_slot = None
@@ -415,7 +422,9 @@ class CkbAnalyzer:
                     score -= 6.0  # a typo for لەگەڵ, not لە+گەل
                 k = segs.index((form, tag, af))
                 if (af.form == "ان" and af.tag == "PL" and k + 1 < len(segs) and segs[k + 1][1] in ("1PL", "2PL", "3PL", "1SG", "2SG", "3SG")
-                        and len(stem) >= 2 and not _ends_with_vowel(stem)):
+                        and len(stem) >= 2 and not _ends_with_vowel(stem) and stem not in self.fw
+                        and stem not in COMMON_ADJECTIVES and stem + "ان" not in self.verbs.verbs):
+                    # not on گوزەران, وەرگێڕان (verbal nouns), تاڵان, nor on خۆمان, ئەوان
                     score += 0.1  # plural and possessor stack: دۆست+ان+تان, ژن+ان+مان
                 if af.features and dict(af.features).get("spelling") == "informal":
                     score -= 1.0  # ranked below a listed or standard reading

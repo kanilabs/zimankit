@@ -697,6 +697,26 @@ def test_informal_copula_without_glide():
     assert an.best("کوردییە").segmentation == "کوردی+یە"  # the standard spelling ranks first
 
 
+def test_informal_copula_only_on_known_i_word():
+    lex = SimpleLexicon()
+    for w, p in (("بار", "NOUN"), ("ئاسایی", "ADJ"), ("بەتاڵ", "ADJ")):
+        lex.add(w, p)
+    an = CkbAnalyzer(lex)
+    assert an.best("ئاساییە").segmentation == "ئاسایی+ە"
+    assert all(a.lemma != "بار" for a in an.analyze("بارزانیە"))  # not بار+زانی+ە: بارزانی is not listed
+    assert all(a.lemma != "تاڵ" for a in an.analyze("بەتاڵن"))  # not بە+تاڵ+ن
+
+
 @pytest.mark.parametrize("word, seg", [("دۆستانتان", "دۆست+ان+تان"), ("ژنانمان", "ژن+ان+مان"), ("کوردستان", "کورد+ستان")])
 def test_plural_and_possessor_stack(word, seg):
     assert CkbAnalyzer().best(word).segmentation == seg
+
+
+def test_plural_stack_not_on_an_stems():
+    lex = SimpleLexicon()
+    for w, p in (("ژن", "NOUN"), ("ژنان", "NOUN"), ("تاڵ", "ADJ"), ("تاڵان", "NOUN"), ("سۆز", "NOUN"), ("سۆزانی", "ADJ")):
+        lex.add(w, p)
+    an = CkbAnalyzer(lex)
+    assert an.best("ژنانمان").segmentation == "ژن+ان+مان"
+    assert an.best("تاڵانیان").segmentation == "تاڵان+یان"  # loot, not the plural of تاڵ
+    assert an.best("سۆزانیە").segmentation == "سۆزانی+ە"  # the known ی-word, not سۆز+ان+ی+ە
