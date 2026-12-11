@@ -43,7 +43,7 @@ da,da,ADP,daː,"{""adptype"":""post"",""seg"":""da""}",دا,118884,"core,encyclo
 dijî,jiyan,VERB,dɪʒiː,"{""agreement"":""subject"",""mood"":""indicative"",""past_stem"":""jiya"",""person"":""3sg"",""present_stem"":""jî"",""seg"":""dijî"",""tense"":""present"",""transitivity"":""intransitive""}",دژی,113031,"core,encyclopedia,news",0.9
 ên,ên,NOUN,eːn,"{""seg"":""ên""}",ئێن,108541,"corpus,encyclopedia,news",0.4
 tirk,tirk,NOUN,tɪɾk,"{""gender"":""f|m"",""seg"":""tirk""}",ترک,107464,"encyclopedia,lexicon,news",0.85
-Kurdistanê,Kurdistan,PROPN,kʊɾdɪstaːneː,"{""case"":""obl"",""definite"":""def"",""gender"":""f"",""number"":""sg"",""seg"":""kurdistanê""}",کوردستانێ,106591,"encyclopedia,lexicon-form,news",0.85
+Kurdistanê,Kurdistan,PROPN,kʊɾdɪstaːneː,"{""case"":""obl"",""definite"":""def"",""gender"":""f"",""number"":""sg"",""seg"":""kurdistan+ê""}",کوردستانێ,106591,"encyclopedia,lexicon-form,news",0.85
 dest,dest,NOUN,dɛst,"{""gender"":""m"",""seg"":""dest""}",دەست,104268,"bilingual,encyclopedia,lexicon,news",1.0
 ew,ew,PRON,ɛw,"{""case"":""dir"",""deixis"":""distal"",""person"":""3sg"",""seg"":""ew""}",ئەو,98405,"core,encyclopedia,lexicon,news",0.85
 wiha,wiha,ADV,wɪhaː,"{""seg"":""wiha""}",وها,97489,"encyclopedia,lexicon,news",0.85
@@ -226,7 +226,7 @@ hezar,hezar,NUM,hɛzaːɾ,"{""numtype"":""card"",""seg"":""hezar""}",هەزار,
 Akp,Akp,PROPN,aːkp,"{""seg"":""akp""}",ئاکپ,22634,"corpus,encyclopedia,news",0.4
 girîng,girîng,ADJ,ɡɪɾiːnɡ,"{""seg"":""girîng""}",گرینگ,22614,"encyclopedia,lexicon,news",0.85
 qada,qad,NOUN,qaːdaː,"{""definite"":""def"",""ezafe"":""yes"",""gender"":""f"",""number"":""sg"",""seg"":""qad+a""}",قادا,22358,"encyclopedia,lexicon-form,news",0.85
-şervanên,şer,NOUN,ʃɛɾvaːneːn,"{""definite"":""def"",""ezafe"":""yes"",""gender"":""m"",""number"":""pl"",""seg"":""şer+van+ên""}",شەرڤانێن,22338,"encyclopedia,news",0.45
+şervanên,şervan,NOUN,ʃɛɾvaːneːn,"{""definite"":""def"",""ezafe"":""yes"",""gender"":""m"",""number"":""pl"",""seg"":""şervan+ên""}",شەرڤانێن,22338,"encyclopedia,news",0.45
 binçavkirin,binçavkirin,NOUN,bɪntʃaːvkɪɾɯn,"{""gender"":""f"",""seg"":""binçavkirin""}",بنچاڤکرن,22221,"encyclopedia,lexicon,news",0.85
 hin,hin,DET,hɪn,"{""prontype"":""ind"",""seg"":""hin""}",هن,22195,"core,encyclopedia,lexicon,news",0.85
 hezaran,hezar,NOUN,hɛzaːɾaːn,"{""case"":""obl"",""definite"":""def"",""gender"":""m"",""number"":""pl"",""seg"":""hezar+an""}",هەزاران,22067,"encyclopedia,lexicon-form,news",0.85
