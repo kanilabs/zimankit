@@ -4,7 +4,7 @@
 
 # Sentence structure
 
-**On this page:** [Command line](#command-line) · [Python](#python) · [Relations](#relations) · [How the rules work](#how-the-rules-work) · [Limits](#limits)
+**On this page:** [Command line](#command-line) · [Python](#python) · [CoNLL-U and split clitics](#conll-u-and-split-clitics) · [Relations](#relations) · [How the rules work](#how-the-rules-work) · [Limits](#limits)
 
 `zimankit parse` shows how the words of a sentence depend on each other. Every word gets a **head**, the word it depends on, and a **relation** to that head. The labels are those of [Universal Dependencies](https://universaldependencies.org/u/dep/).
 
@@ -51,9 +51,40 @@ w.position, w.detail        # where it stands, and what its form says
 w.explanation               # all of it as one text
 ```
 
-Sorani `parse()` also takes `person_order="both"|"agent_last"|"agent_first"` (CLI `--person-order`), which settles the contested order of two person markers on a past verb (`گرتمی` or `گرتیم` *he caught me*): see [chapter 10](10-ckb-verbs.md#two-person-markers-on-one-verb).
+Sorani `parse()` also takes `person_order="both"|"agent_last"|"agent_first"|"agent_last_3sg"` (CLI `--person-order`), which settles the contested order of two person markers on a past verb (`گرتمی` or `گرتیم` *he caught me*): see [chapter 10](10-ckb-verbs.md#two-person-markers-on-one-verb).
 
 `p.to_dict()` gives the same as plain data. The code is in [`zimankit/dependency.py`](../zimankit/dependency.py).
+
+## CoNLL-U and split clitics
+
+`parse --conllu` (Python: `p.to_conllu()`) prints the parse in [CoNLL-U](https://universaldependencies.org/format.html), one word per line, with UD features where zimankit's features have a UD equivalent and the gloss in the last column.
+
+In Sorani one written word often holds two syntactic words: a noun and its possessor clitic (کتێبەکە+م), a noun and the agent of the verb (نان+م خوارد), or a predicate and the copula (ماڵەوە+یە). UD treebanks split these into a **multiword token**: a range line with the written form, then one line per word. `parse --split-clitics` (Python: `p.to_conllu(split_clitics=True)`) does this:
+
+```
+$ zimankit parse "کتێبەکەم لە ماڵەوەیە." --split-clitics
+# text = کتێبەکەم لە ماڵەوەیە.
+# lang = ckb
+1-2	کتێبەکەم	_	_	_	_	_	_	_	_
+1	کتێبەکە	کتێب	NOUN	_	Definite=Def|Number=Sing	4	nsubj	_	Gloss=STEM+DEF.SG
+2	م	من	PRON	_	Number=Sing|Person=1|PronType=Prs	1	nmod:poss	_	Gloss=1SG
+3	لە	لە	ADP	_	_	4	case	_	Gloss=STEM
+4-5	ماڵەوەیە	_	_	_	_	_	_	_	SpaceAfter=No
+4	ماڵەوە	ماڵەوە	NOUN	_	_	0	root	_	Gloss=STEM
+5	یە	بوون	AUX	_	Number=Sing|Person=3	4	cop	_	Gloss=COP.3SG
+6	.	.	PUNCT	_	_	4	punct	_	_
+```
+
+| written word | split into | relation of the clitic |
+|---|---|---|
+| کتێبەکەم | کتێبەکە + م | `nmod:poss` of the noun |
+| نانم خوارد | نان + م | `nsubj` of the verb (the agent clitic) |
+| هەڵم گرت, نوێی (کتێبێکی نوێی خوێندەوە) | هەڵ + م, نوێ + ی | `nsubj` of the verb |
+| لێم پرسی | لێ + م | the pronoun is `obl`; لێ becomes its `case` |
+| ماڵەوەیە, باشن | ماڵەوە + یە, باش + ن | `cop` (AUX, lemma بوون) |
+| دەتبینم, هەڵیدەگرم, بیبە | دەبینم + ت, هەڵدەگرم + ی, ببە + ی | `obj` of the verb |
+
+The pronoun's lemma is the free pronoun (م → من, یان → ئەوان). The person markers of a past verb (خواردم, گرتمی, بینیمیت) are **not** split: zimankit treats them as the verb's inflection, recorded in its features and gloss, as the Kurmanji UD treebanks treat verb endings. An ambiguous ending (پێی: clitic or ezafe) is left whole. Kurmanji output is the same with or without the option.
 
 ## Relations
 
@@ -109,7 +140,7 @@ For Kurmanji, the agreement check is the same as `zimankit ergativity`. A plural
 - **Free word order.** A Sorani subject pronoun is found by its person, wherever it stands (نان من دەخۆم). With nouns only, the rule relies on order, so an object placed before the subject is read wrongly unless other marks decide it.
 - **Dropped subjects.** Kurdish often leaves out the subject. The verb ending and the Sorani person clitics show it, but no word is added to the structure.
 
-- **Sorani gaps.** The parser knows the core verbs only, so a compound verb outside that list (تێک دەچم) is read word by word, and the noun of `دەستم لێ دا` is labelled `obj`. Only کردن is a light verb for `compound:lvc`. A definite adjective phrase is recognised only without a transitive verb (پیاوە باشەکە هات), because before one it could be a subject and an object (قوتابخانە کتێبەکەی نارد). `notes` gives Sorani agreement warnings: no agent in a past transitive (من نان خوارد), a clitic on an intransitive (هاتمان), a pronoun that disagrees with the verb (من دەچیت), and a plural verb after a singular definite subject (پیاوەکە دەچن), which is worded as usage because no grammar checked states a rule. See [chapter 23](23-ckb-written-standard.md#not-implemented-yet).
+- **Sorani gaps.** The parser knows the core verbs only, so a compound verb outside that list (تێک دەچم) is read word by word, and the noun of `دەستم لێ دا` is labelled `obj`. کردن takes any bare noun as `compound:lvc`; the other light verbs only take the listed nouns. A definite adjective phrase is recognised only without a transitive verb (پیاوە باشەکە هات), because before one it could be a subject and an object (قوتابخانە کتێبەکەی نارد). `notes` gives Sorani agreement warnings: no agent in a past transitive (من نان خوارد), a clitic on an intransitive (هاتمان), a pronoun that disagrees with the verb (من دەچیت), and a plural verb after a singular definite subject (پیاوەکە دەچن), which is worded as usage because no grammar checked states a rule. See [chapter 23](23-ckb-written-standard.md#not-implemented-yet).
 
 If a simple sentence gets a wrong structure, please [open an issue](https://github.com/kanilabs/zimankit/issues) with the sentence.
 

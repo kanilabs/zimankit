@@ -104,6 +104,13 @@ class Parse:
     def to_dict(self) -> dict:
         return asdict(self)
 
+    def to_conllu(self, split_clitics: bool = False) -> str:
+        """The parse as CoNLL-U.  *split_clitics* (Sorani): a clitic pronoun or the enclitic copula becomes
+        its own syntactic word in a multiword token (کتێبەکە + م, ماڵەوە + یە); see zimankit/conllu.py."""
+        from .conllu import to_conllu
+
+        return to_conllu(self, split_clitics)
+
 
 def _analyzer(lang: str, person_order: str = "both"):
     if lang == "ckb":
@@ -342,7 +349,7 @@ def _explain_position(w: Word, words: list[Word], lang: str) -> str:
 
 
 def parse(sentence: str, lang: str | None = None, person_order: str = "both") -> Parse:
-    """*person_order* (Sorani only): see CkbAnalyzer; ``"both"``, ``"agent_last"`` or ``"agent_first"``."""
+    """*person_order* (Sorani only): see CkbAnalyzer; ``"both"``, ``"agent_last"``, ``"agent_first"`` or ``"agent_last_3sg"``."""
     from . import _lang
 
     lang = _lang(sentence, lang)

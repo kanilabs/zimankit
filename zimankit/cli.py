@@ -142,6 +142,9 @@ def cmd_parse(a) -> None:
         if a.json:
             print(json.dumps(p.to_dict(), ensure_ascii=False))
             continue
+        if a.conllu or a.split_clitics:
+            print(p.to_conllu(a.split_clitics), end="")
+            continue
         for w in p.tokens:
             print(f"{w.id}\t{w.text}\t{w.lemma}\t{w.upos}\t{w.head}\t{w.deprel}")
         print()
@@ -189,11 +192,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--syllables", action="store_true")
     add("translit", cmd_translit, "ckb Arabic->Latin, kmr Latin->Arabic")
     order_help = ("ckb: order of two person markers on a past verb, where sources disagree: "
-                  "agent_last (گرتمی 'he caught me'), agent_first (گرتیم), or both (default)")
+                  "agent_last (گرتمی 'he caught me'), agent_first (گرتیم), agent_last_3sg (Wirya Omer Amin: "
+                  "گرتمی but گرتیانم), or both (default)")
     p = add("analyze", cmd_analyze, "morphological analysis")
     p.add_argument("--top", type=int, default=1)
     p.add_argument("--json", action="store_true")
-    p.add_argument("--person-order", choices=["both", "agent_last", "agent_first"], default="both", help=order_help)
+    p.add_argument("--person-order", choices=["both", "agent_last", "agent_first", "agent_last_3sg"], default="both", help=order_help)
     p = add("conjugate", cmd_conjugate, "full verb paradigm", text=False)
     p.add_argument("infinitive")
     p.add_argument("--present", help="present stem for verbs not in the reference list")
@@ -202,7 +206,10 @@ def main(argv: list[str] | None = None) -> int:
     add("validate", cmd_validate, "orthographic validation of words")
     p = add("parse", cmd_parse, "sentence structure: head and relation of each word")
     p.add_argument("--json", action="store_true")
-    p.add_argument("--person-order", choices=["both", "agent_last", "agent_first"], default="both", help=order_help)
+    p.add_argument("--conllu", action="store_true", help="CoNLL-U output")
+    p.add_argument("--split-clitics", action="store_true",
+                   help="CoNLL-U with Sorani clitics and the enclitic copula as separate words (multiword tokens)")
+    p.add_argument("--person-order", choices=["both", "agent_last", "agent_first", "agent_last_3sg"], default="both", help=order_help)
     p = add("rules", cmd_rules, "export grammar_rules_<lang>.json", text=False)
     p.add_argument("--out")
     a = ap.parse_args(argv)

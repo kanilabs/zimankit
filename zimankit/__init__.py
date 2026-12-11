@@ -48,7 +48,8 @@ _ANALYZERS: dict = {}
 def analyze(word: str, lang: str | None = None, person_order: str = "both"):
     """Ranked analyses of *word*.  *person_order* (Sorani only) picks the order of two person markers
     on a past verb, where the sources disagree: ``"both"``, ``"agent_last"`` (گرتمی "he caught me")
-    or ``"agent_first"`` (گرتیم "he caught me"); see docs/10-ckb-verbs.md."""
+    ``"agent_first"`` (گرتیم "he caught me") or ``"agent_last_3sg"`` (agent last only for "he/she":
+    گرتمی "he caught me" but گرتیانم "they caught me"); see docs/10-ckb-verbs.md."""
     lg = _lang(word, lang)
     key = (lg, person_order if lg == "ckb" else "")
     if key not in _ANALYZERS:

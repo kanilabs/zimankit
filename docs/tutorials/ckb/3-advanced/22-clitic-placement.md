@@ -87,27 +87,31 @@ When a past transitive verb carries both the agent and a pronoun object, two per
 | بینیمیت | بینی + **م** (agent) + **یت** (object) | I saw you |
 | بینیتم | بینی + **ت** (agent) + **م** (object) | you saw me |
 
-With a **third person agent** (ی *he/she*, یان *they*) the sources disagree:
+With a **third person agent** (ی *he/she*, یان *they*) the sources disagree. This is a real puzzle, not a gap in zimankit, so all the views are shown here and you choose the one that matches your Kurdish:
 
-* **agent last.** The object comes first and the agent clitic last: **گرتمی** *he caught me*. Gharib & Pye (2018) record بینیتی *did he see you?* in this shape and call it puzzling, because it breaks the usual order. Many speakers, including the reviewer of this project, use it.
-* **agent first.** The agent clitic comes right after the stem, as with every other agent: **گرتیم** *he caught me*, **گرتیانم** *they caught me*. Ahmadi (2021, §5.1) describes this as the usual order.
+* **Agent last.** The object comes first and the agent clitic last: **گرتمی** *he caught me*, **گرتمیان** *they caught me*. Gharib & Pye (2018) record بینیتی *did he see you?* in this shape and call it puzzling, because it breaks the usual order. Many speakers use it, including the reviewer of this project (بینیمی *he saw me*). In speech the object can also be a clitic: گرتتی, گرتتانی.
+* **Agent last for he/she only.** Wirya Omer Amin (رێزمانی کار, pp. 22–23) gives the general rule *stem + agent clitic + object ending*: بینی+مان+یت **بینیمانیت** *we saw you*, بینی+یت+ین **بینیتین** *you saw us*. "Only if the agent is third person singular" is the order *stem + object ending + ی*: نارد+ن+ی **ناردنی** *he sent you (pl)*, ناسی+ین+ی **ناسینی** *he knew us*. A *they* agent therefore comes first (**گرتیانم**). In this grammar the object is always an ending (م یت ین ن), never a clitic.
+* **Agent first.** The agent clitic comes right after the stem, as with every other agent: **گرتیم** *he caught me*, **گرتیانم** *they caught me*. Ahmadi (2021, §5.1) describes this as the usual order.
 
-Every case, with the stem گرت *caught* (برد *took* in the last column of the 1pl row):
+Every case, with the stem گرت *caught* (برد *took*, نارد *sent*, ناسی *knew* where marked). A dash means the view has no such form; *not read* means zimankit does not recognise it in that view (see the notes below).
 
-| agent → object | agent last | agent first |
-|---|---|---|
-| he → me | گرت+م+ی **گرتمی** | گرت+ی+م **گرتیم** |
-| he → you | گرت+ت+ی **گرتتی** | گرت+ی+یت **گرتییت** |
-| he → us | گرت+ین+ی **گرتینی** | گرتین (not analysed: usually *we caught*) |
-| he → you (pl) | گرت+تان+ی **گرتتانی** | — |
-| they → me | گرت+م+یان **گرتمیان** | گرت+یان+م **گرتیانم** |
-| they → you | گرت+ت+یان **گرتتیان** | گرت+یان+یت **گرتیانیت** |
-| they → us | برد+ین+یان **بردینیان** | برد+یان+ین **بردیانین** |
-| they → you (pl) | گرت+تان+یان **گرتتانیان** | گرت+یان+ن **گرتیانن** |
+| agent → object | agent last | agent last for he/she only (Wirya) | agent first (Ahmadi) |
+|---|---|---|---|
+| he → me | گرت+م+ی **گرتمی** | گرت+م+ی **گرتمی** | گرت+ی+م **گرتیم** |
+| he → you | گرت+یت+ی **گرتیتی**, spoken گرت+ت+ی **گرتتی** | گرت+یت+ی **گرتیتی** | گرت+ی+یت **گرتییت** |
+| he → us | ناسی+ین+ی **ناسینی** | ناسی+ین+ی **ناسینی** | گرتین (not read: usually *we caught*) |
+| he → you (pl) / them | نارد+ن+ی **ناردنی** (alternative), spoken گرت+تان+ی **گرتتانی** | نارد+ن+ی **ناردنی** (alternative) | — (not read: ی+ن) |
+| they → me | گرت+م+یان **گرتمیان** | گرت+یان+م **گرتیانم** | گرت+یان+م **گرتیانم** |
+| they → you | گرت+یت+یان **گرتیتیان** | گرت+یان+یت **گرتیانیت** | گرت+یان+یت **گرتیانیت** |
+| they → us | برد+ین+یان **بردینیان** | برد+یان+ین **بردیانین** | برد+یان+ین **بردیانین** |
+| they → you (pl) / them | نارد+ن+یان **ناردنیان** (alternative) | گرت+یان+ن **گرتیانن** | گرت+یان+ن **گرتیانن** |
 
-After a stem in ی the agent clitic keeps its glide: بینی+یان+ین is written **بینییانین** *they saw us*, often with one ی (**بینیانین**). Both are recognised.
+Notes on the puzzling cells:
 
-One spelling has two meanings. **گرتمیان** is *they caught me* if the agent comes last, but *I caught them* if the agent comes first (گرت + م *I* + یان *them*). In the same way گرتتیان is *they caught you* or *you caught them*.
+* **One ی for two.** After a stem in ی the glide is written once: ناسی+ین+ی is **ناسینی**, بینی+یان+ین is **بینییانین** or **بینیانین**. zimankit restores the missing ی. Because of this, ناسینی is also *he knew them* (ناسی+ن+ی), and both readings are listed.
+* **ناردنی.** نارد+ن+ی *he sent you (pl) / them* is spelled exactly like the verbal noun with the ezafe: **ناردنی** پەیام *the sending of a message*. The verbal noun is far more frequent, so zimankit lists the verb reading only as an alternative. In a sentence such as ئەو ئێوەی نارد the object is on ئێوە, and the verb has no ending at all.
+* **گرتمیان** is *they caught me* if the agent comes last, but *I caught them* if the agent comes first (گرت + م *I* + یان *them*). In Wirya's system it is neither: *they caught me* is گرتیانم, and *I caught them* is گرت+م+ن **گرتمن**, with the ending ن. In the same way گرتتیان is *they caught you* or *you caught them*.
+* **Two clitic objects** on one word (من بۆم ناردن…) are described by Wirya as rare in speech.
 
 ### Choosing the reading in zimankit
 
@@ -115,8 +119,9 @@ zimankit cannot settle this for you, so it lets you choose. The setting is calle
 
 | setting | what is recognised |
 |---|---|
-| `both` (default) | both shapes. Where a spelling has two readings, agent last ranks first (گرتمیان → *they caught me*) and the other is still listed. |
+| `both` (default) | every shape. Where a spelling has two readings, agent last ranks first (گرتمیان → *they caught me*) and the other is still listed. |
 | `agent_last` | only the agent-last shape. گرتیم and گرتیانم are not read as he/they → me. |
+| `agent_last_3sg` | Wirya Omer Amin's rule: agent last for *he/she* (گرتمی, گرتیتی, ناسینی), agent first for *they* (گرتیانم, بردیانین). Clitic objects (گرتتی, گرتتانی) and گرتمیان are not read. |
 | `agent_first` | only the agent-first shape. گرتمی and بردینیان are not read as he/they → me/us, and گرتمیان is *I caught them*. |
 
 The first or second person forms (بینیمیت, بینیتم) are the same in every setting.
@@ -131,6 +136,8 @@ python -m zimankit parse "گرتیانم." --person-order agent_first
 from zimankit import analyze, parse
 analyze("گرتمیان", person_order="agent_last")   # they caught me
 analyze("گرتمیان", person_order="agent_first")  # I caught them
+analyze("گرتیانم", person_order="agent_last_3sg")  # they caught me
+analyze("ناسینی", person_order="agent_last_3sg")  # he knew us (also: he knew them)
 parse("گرتیانم.", person_order="agent_first")
 ```
 

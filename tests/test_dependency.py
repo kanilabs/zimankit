@@ -282,3 +282,36 @@ def test_sorani_unwritten_ezafe_before_adjective():
 def test_kmr_ezafe_adjective_including_badini(sentence):
     t = parse(sentence, "kmr").tokens
     assert (t[1].upos, t[1].deprel, t[1].head) == ("ADJ", "amod", 1)
+
+
+# CoNLL-U output and the UD split-clitic mode
+def _conllu_rows(text, split=True):
+    rows = [r.split("\t") for r in parse(text).to_conllu(split).splitlines() if r and not r.startswith("#")]
+    assert all(len(r) == 10 for r in rows)
+    return rows
+
+
+@pytest.mark.parametrize("text, rng, words", [
+    ("کتێبەکەم لە ماڵەوەیە.", "1-2", [("کتێبەکە", "NOUN", "4", "nsubj"), ("م", "PRON", "1", "nmod:poss")]),
+    ("نانم خوارد.", "1-2", [("نان", "NOUN", "3", "obj"), ("م", "PRON", "3", "nsubj")]),
+    ("هەڵم گرت.", "1-2", [("هەڵ", "PART", "3", "compound:prt"), ("م", "PRON", "3", "nsubj")]),
+    ("لێم پرسی.", "1-2", [("لێ", "ADP", "2", "case"), ("م", "PRON", "3", "obl")]),
+    ("دەتبینم.", "1-2", [("دەبینم", "VERB", "0", "root"), ("ت", "PRON", "1", "obj")]),
+    ("ئەو باشە.", "2-3", [("باش", "ADJ", "0", "root"), ("ە", "AUX", "2", "cop")]),
+])
+def test_split_clitics(text, rng, words):
+    rows = _conllu_rows(text)
+    i = [r[0] for r in rows].index(rng)
+    assert [(r[1], r[3], r[6], r[7]) for r in rows[i + 1 : i + 1 + len(words)]] == words
+
+
+def test_conllu_plain_and_kurmanji():
+    rows = _conllu_rows("کتێبەکەم لە ماڵەوەیە.", split=False)
+    assert [r[0] for r in rows] == ["1", "2", "3", "4"] and rows[2][9] == "Gloss=STEM+COP.3SG|SpaceAfter=No"
+    kmr = parse("Kurê min hat.")
+    assert kmr.to_conllu(True) == kmr.to_conllu(False)
+    assert "|" not in _conllu_rows("Kurê min hat.")[0][9].split("Gloss=")[1]  # EZ.M|OBL.F is escaped
+
+
+def test_past_verb_markers_are_not_split():
+    assert [r[0] for r in _conllu_rows("گرتمی.")] == ["1", "2"]

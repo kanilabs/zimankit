@@ -51,5 +51,12 @@ def test_parse_command(capsys):
 def test_person_order_option(capsys):
     assert "A.1SG+P.3PL" in run(capsys, "analyze", "گرتمیان", "--person-order", "agent_first")
     assert "P.1SG+A.3PL" in run(capsys, "analyze", "گرتمیان", "--person-order", "agent_last")
+    assert "A.3PL+P.1SG" in run(capsys, "analyze", "گرتیانم", "--person-order", "agent_last_3sg")
     out = run(capsys, "parse", "گرتیانم.", "--lang", "ckb", "--person-order", "agent_first")
     assert "گرتن" in out
+
+
+def test_parse_conllu_and_split_clitics(capsys):
+    out = run(capsys, "parse", "کتێبەکەم باشە.", "--split-clitics")
+    assert "1-2\tکتێبەکەم" in out and "\tم\tمن\tPRON\t" in out and "\tAUX\t" in out
+    assert "1-2" not in run(capsys, "parse", "کتێبەکەم باشە.", "--conllu")

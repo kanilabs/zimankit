@@ -625,6 +625,31 @@ def test_person_order_modes(word, last, first):
         assert _roles(CkbAnalyzer(), word) == last
 
 
+# Wirya Omer Amin, رێزمانی کار pp. 22-23: agent last only for a 3sg agent, objects are set-2 endings.
+@pytest.mark.parametrize("word, reading", [
+    ("گرتمی", ("3sg", "1sg")),
+    ("گرتیتی", ("3sg", "2sg")),
+    ("ناسینی", ("3sg", "1pl")),  # ناسی+ین+ی, one ی written for two
+    ("گرتیانم", ("3pl", "1sg")),
+    ("بردیانین", ("3pl", "1pl")),
+    ("بینیمانیت", ("1pl", "2sg")),
+    ("بینیتین", ("2sg", "1pl")),
+    ("گرتیم", None),  # 3sg agent first
+    ("گرتمیان", None),  # neither they -> me nor I -> them in this system
+    ("گرتتی", None),  # clitic object
+])
+def test_person_order_agent_last_3sg(word, reading):
+    assert _roles(CkbAnalyzer(person_order="agent_last_3sg"), word) == reading
+
+
+def test_object_ending_n_is_only_an_alternative():
+    an = CkbAnalyzer()
+    assert an.best("ناردنی").pos != "VERB"  # ناردنی پەیام: the verbal noun with the ezafe
+    readings = [(a.features.get("agent"), a.features.get("object")) for a in an.analyze("ناردنی") if a.pos == "VERB"]
+    assert ("3sg", "2pl|3pl") in readings
+    assert ("3sg", "2pl|3pl") in [(a.features.get("agent"), a.features.get("object")) for a in an.analyze("ناسینی")]
+
+
 def test_person_order_glosses_and_feature():
     a = CkbAnalyzer().best("گرتمی")
     assert (a.segmentation, a.gloss, a.features["order"]) == ("گرت+م+ی", "VERB+P.1SG+A.3SG", "agent_last")

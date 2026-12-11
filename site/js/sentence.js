@@ -3,7 +3,7 @@
 // The reader's choice for a contested Sorani form (guide.html#person-order), shared by every tool and kept in this browser.
 window.zkPersonOrder = (function () {
   const KEY = "zimankit-person-order";
-  const choices = [["both", "Accept both orders"], ["agent_last", "Agent last: گرتمی “he caught me”"], ["agent_first", "Agent first: گرتیم “he caught me”"]];
+  const choices = [["both", "Accept both orders"], ["agent_last", "Agent last: گرتمی “he caught me”"], ["agent_first", "Agent first: گرتیم “he caught me”"], ["agent_last_3sg", "Agent last for he/she only: گرتمی, but گرتیانم “they caught me”"]];
   const bound = [];
   function get() {
     let v = "both";

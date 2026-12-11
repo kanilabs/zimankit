@@ -300,7 +300,7 @@ def _without_b(form: str) -> list[str]:
     return out
 
 
-PERSON_ORDERS = ("both", "agent_last", "agent_first")
+PERSON_ORDERS = ("both", "agent_last", "agent_first", "agent_last_3sg")
 
 
 def _marker_segments(word: str, vf: VerbForm, obj: str) -> list[tuple[str, str]]:
@@ -328,8 +328,10 @@ class CkbAnalyzer:
     *person_order* settles a point the sources disagree on: which marker comes last when a third
     person agent and an object ending share a past verb with no other host (docs/10-ckb-verbs.md,
     "Two person markers on one verb").  ``"agent_last"``: گرت+م+ی, گرت+م+یان "he, they caught me";
-    ``"agent_first"``: گرت+ی+م, گرت+یان+م; ``"both"`` (the default) accepts either and ranks
-    agent-last first where one spelling allows both readings.
+    ``"agent_first"``: گرت+ی+م, گرت+یان+م; ``"agent_last_3sg"`` (Wirya Omer Amin, رێزمانی کار):
+    agent last only for a third person singular agent (نارد+ن+ی, گرت+م+ی), agent first otherwise
+    (گرت+یان+م), and the object always a set-2 ending; ``"both"`` (the default) accepts every order
+    and ranks agent-last first where one spelling allows both readings.
     """
 
     def __init__(self, lexicon: LexiconLike | None = None, verbs: FormIndex | None = None, person_order: str = "both"):
@@ -598,7 +600,7 @@ class CkbAnalyzer:
                     add(head + rest, obj, lambda ft, c=cl: present(ft, c), core_only=len(rest) < 4)
         for end, obj in (("یت", "2sg"), ("م", "1sg"), ("ین", "1pl"), ("یان", "3pl"), ("ن", "2pl|3pl")):  # بینیم+یت, ڕامهێنا+یت
             if word.endswith(end) and len(word) > len(end) + 2:
-                if end == "یان" and self.person_order == "agent_last":
+                if end == "یان" and self.person_order in ("agent_last", "agent_last_3sg"):
                     continue  # گرتم+یان is then only "they caught me", below
                 start = len(found)
                 # core verbs only: on guessed ones these match other words (بریتین, بریتانی, درامی)
@@ -616,19 +618,32 @@ class CkbAnalyzer:
         def external(stem: str) -> list[VerbForm]:
             return [f for f in transitive(stem, core_only=True) if past(f.features) and f.features.get("agent") == "external"]
 
-        if self.person_order != "agent_first":
-            for agent, cl3 in (("3sg", "ی"), ("3pl", "یان")):  # agent last: گرت+م+ی, برد+ین+یان
-                if word.endswith(cl3):
-                    bare = word[: -len(cl3)]
-                    for end, obj in (("مان", "1pl"), ("تان", "2pl"), ("م", "1sg"), ("ت", "2sg"), ("ین", "1pl"), ("یت", "2sg")):
-                        if bare.endswith(end) and len(bare) > len(end) + 1:
-                            for f in external(bare[: -len(end)]):
-                                found.append((VerbForm(f.form, f.lemma, {**f.features, "agent": agent, "order": "agent_last"}), obj))
-        if self.person_order != "agent_last":
+        order = self.person_order
+        if order != "agent_first":
+            # agent last: گرت+م+ی, برد+ین+یان.  Wirya Omer Amin (رێزمانی کار, pp. 22-23) allows it only for a
+            # third person singular agent, and only with a set-2 object ending: نارد+ن+ی, ناسی+ین+ی
+            ends = [("م", "1sg"), ("یت", "2sg"), ("ین", "1pl"), ("ن", "2pl|3pl")]
+            if order != "agent_last_3sg":
+                ends += [("مان", "1pl"), ("تان", "2pl"), ("ت", "2sg")]  # spoken clitic objects: گرتتی, گرتتانی
+            agents = (("3sg", "ی"),) if order == "agent_last_3sg" else (("3sg", "ی"), ("3pl", "یان"))
+            for agent, cl3 in agents:
+                if not word.endswith(cl3):
+                    continue
+                bare = word[: -len(cl3)]
+                for end, obj in sorted(ends, key=lambda e: -len(e[0])):
+                    stem = bare[: -len(end)]
+                    if bare.endswith(end) and len(stem) >= 2:
+                        # one ی written for two: ناسی+ین+ی is ناسینی
+                        forms = external(stem) or (external(stem + "ی") if end[0] == "ی" else [])
+                        for f in forms:
+                            found.append((VerbForm(f.form, f.lemma, {**f.features, "agent": agent, "order": "agent_last"}), obj))
+        if order != "agent_last":
             # agent first (Ahmadi 2021, 5.1): گرت+ی+م, گرت+یان+م, برد+یان+ین.  ی+ن is left out: گرتین, بینین
             # are other words far more often than "he caught them".
-            for agent, cl3, ends in (("3sg", "ی", (("م", "1sg"), ("یت", "2sg"), ("ین", "1pl"))),
-                                     ("3pl", "یان", (("م", "1sg"), ("یت", "2sg"), ("ین", "1pl"), ("ن", "2pl|3pl")))):
+            agents = [("3pl", "یان", (("م", "1sg"), ("یت", "2sg"), ("ین", "1pl"), ("ن", "2pl|3pl")))]
+            if order != "agent_last_3sg":
+                agents.insert(0, ("3sg", "ی", (("م", "1sg"), ("یت", "2sg"), ("ین", "1pl"))))
+            for agent, cl3, ends in agents:
                 for end, obj in ends:
                     stem = word[: -len(cl3 + end)]
                     if word.endswith(cl3 + end) and len(stem) >= 2:
@@ -734,6 +749,8 @@ class CkbAnalyzer:
                 score = 6.0 if self.verbs.verbs[vf.lemma].source == "core" else 4.5
                 if feats.get("order") == "agent_first" and self.person_order == "both":
                     score -= 0.1  # one spelling, both orders possible: agent-last ranks first
+                if obj == "2pl|3pl" and feats.get("order") == "agent_last":
+                    score = -4.5  # نارد+ن+ی is far more often the verbal noun ناردن+ی "the sending of": an alternative only
                 out.append(Analysis(word, vf.lemma, "VERB", {**feats, "object": obj, "transitivity": "transitive"},
                                     _marker_segments(word, vf, obj), score))
         if not out and len(word) >= 4 and not self.verbs.lookup(word) and word not in self.lexicon and word not in self.fw:

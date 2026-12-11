@@ -115,7 +115,9 @@ With a first or second person agent the agent clitic comes first and the object 
 * **agent last**: `گرت+م+ی` *he caught me*, `گرت+م+یان` *they caught me*, `برد+ین+یان` *they took us*. Gharib & Pye (2018) record بینیتی *did he see you?* in this shape and call it puzzling. The native-speaker review for this project gives بینیمی *he saw me*.
 * **agent first**: `گرت+ی+م`, `گرت+یان+م` (گرتیانم), `برد+یان+ین`. Ahmadi (2021, §5.1 and Table 3) gives the agent before the patient as the usual order.
 
-A third view treats agent-last as the written norm and agent-first (گرتیانم, بینییم) as colloquial Silêmanî speech. The sources disagree on which is usual, which is why this is a setting.
+* **agent last for he/she only**: Wirya Omer Amin (رێزمانی کار, pp. 22–23; rules ٦–٧ in the older edition) gives the general rule *stem + agent clitic + object ending* (بینی+مان+یت *we saw you*, بینی+یت+ین *you saw us*). Only when the agent is third person singular is the order *stem + object ending + ی*: نارد+ن+ی *he sent you (pl)*, ناسی+ین+ی *he knew us*. So a 3pl agent goes first (گرت+یان+م). In this grammar the object is always a set-2 ending (م یت ین ن), never a clitic (ت تان مان). He also notes that two clitic objects on one word (بۆم ناردن) are rare in speech.
+
+A further view treats agent-last as the written norm and agent-first (گرتیانم, بینییم) as colloquial Silêmanî speech. The sources disagree on which is usual, which is why this is a setting.
 
 `گرتمیان` is ambiguous: *they caught me* (agent last) or *I caught them* (agent first). The ی+ن agent-first combination is left out, because گرتین and بینین are usually other words.
 
@@ -126,6 +128,9 @@ The analyser therefore takes a **person-marker order** setting:
 | `both` (default) | both shapes; agent last ranks 0.1 higher where one spelling has both readings |
 | `agent_last` | only object-then-agent |
 | `agent_first` | only agent-then-object |
+| `agent_last_3sg` | Wirya Omer Amin: agent last only for a 3sg agent (گرتمی, گرتیتی, ناسینی), agent first for 3pl (گرتیانم); set-2 object endings only, so گرتتی and گرتمیان are not read |
+
+The 2pl/3pl object ending ن with a following ی (ناردنی *he sent you (pl) / them*) is spelled exactly like the verbal noun plus ezafe (ناردنی پەیام *the sending of a message*). The verbal noun is far more frequent, so the verb reading is listed only as an alternative.
 
 ```python
 from zimankit import analyze, parse
@@ -135,7 +140,7 @@ CkbAnalyzer(person_order="agent_last").best("گرتمی")
 parse("گرتیانم.", person_order="agent_first")
 ```
 
-On the command line, `analyze` and `parse` take `--person-order {both,agent_last,agent_first}`. The playground has the same choice as a menu. These readings carry `order=agent_last|agent_first`, and the gloss names the roles: `VERB+P.1SG+A.3SG` is object 1sg, agent 3sg. All cases are tabulated in [tutorial 22](tutorials/ckb/3-advanced/22-clitic-placement.md#two-person-markers-on-one-verb-choose-your-order).
+On the command line, `analyze` and `parse` take `--person-order {both,agent_last,agent_first,agent_last_3sg}`. The playground has the same choice as a menu. These readings carry `order=agent_last|agent_first`, and the gloss names the roles: `VERB+P.1SG+A.3SG` is object 1sg, agent 3sg. All cases are tabulated in [tutorial 22](tutorials/ckb/3-advanced/22-clitic-placement.md#two-person-markers-on-one-verb-choose-your-order).
 
 ## Elements stripped before lookup
 
