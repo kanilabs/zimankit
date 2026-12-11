@@ -33,7 +33,7 @@ window.zkPersonOrder = (function () {
     ["من دەچمە ماڵەوە.", "I go home."],
     ["ئەو پیاوە باشە.", "That man is good."],
     ["من و تۆ دەچینە بازاڕ.", "You and I go to the market."],
-    ["گرتمیان.", "They caught me (agent last) or I caught them (agent first): set the person-marker order."],
+    ["گرتمیان.", "They caught me with the agent last; گرتیانم puts it first. Set the person-marker order."],
   ];
   const GROUP = {
     root: "root", nsubj: "nsubj", "nsubj:pass": "nsubj", obj: "obj", obl: "obl", case: "case", amod: "mod", nmod: "mod", "nmod:poss": "mod",
@@ -401,6 +401,7 @@ window.zkPersonOrder = (function () {
     $("s-trans").textContent = known ? known[1] : "";
     if (!text) {
       parsed = null;
+      conllu();
       clearDetails();
       state("", "Type a sentence above, or pick an example.");
       document.dispatchEvent(new Event("zk-parsed"));
@@ -416,11 +417,13 @@ json.dumps(zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_dict(), ensure_asc
 `));
     } catch (e) {
       parsed = null;
+      conllu();
       clearDetails();
       state("", "This sentence could not be analysed. Please try another one, or tell us about it.");
       document.dispatchEvent(new Event("zk-parsed"));
       return;
     }
+    conllu();
     $("s-panel").hidden = false;
     draw();
     legend();
@@ -428,6 +431,33 @@ json.dumps(zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_dict(), ensure_asc
     overview();
     paint();
     document.dispatchEvent(new Event("zk-parsed"));
+  }
+
+  // The same parse as CoNLL-U (Parse.to_conllu), optionally with Sorani clitics as multiword tokens.
+  function conllu() {
+    const split = $("s-split").checked;
+    $("s-keep").disabled = !split;
+    if (!py || !parsed) { $("s-conllu-out").textContent = ""; return; }
+    try {
+      py.globals.set("S_SPLIT", split);
+      py.globals.set("S_KEEP", $("s-keep").checked);
+      $("s-conllu-out").textContent = py.runPython(`
+import zimankit
+zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_conllu(S_SPLIT, not S_KEEP)
+`);
+    } catch (e) {
+      $("s-conllu-out").textContent = "# This sentence could not be written as CoNLL-U.";
+    }
+  }
+
+  function downloadConllu() {
+    const text = $("s-conllu-out").textContent;
+    if (!text) return;
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([text], { type: "text/plain;charset=utf-8" }));
+    a.download = "sentence.conllu";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
 
   window.zkSentence = {
@@ -457,6 +487,9 @@ json.dumps(zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_dict(), ensure_asc
       });
       $("s-input").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 250); });
       $("s-lang").addEventListener("change", render);
+      $("s-split").addEventListener("change", conllu);
+      $("s-keep").addEventListener("change", conllu);
+      $("s-conllu-dl").addEventListener("click", downloadConllu);
       window.zkPersonOrder.bind($("s-order"), render);
     },
     failed() { clearDetails(); state("", "The analyser could not start. Check your connection and reload the page."); },

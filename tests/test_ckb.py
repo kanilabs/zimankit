@@ -372,7 +372,7 @@ def test_preverb_der_is_written_apart_and_solid_stays_accepted():
     ("نایناسم", "ناسین", {"person": "1sg", "object": "3sg"}), ("هەڵیدەگرم", "هەڵگرتن", {"person": "1sg", "object": "3sg"}),
     ("بمگرە", "گرتن", {"object": "1sg"}), ("بیگرە", "گرتن", {"object": "3sg"}), ("بینیمیت", "بینین", {"agent": "1sg", "object": "2sg"}),
     ("بینیتم", "بینین", {"agent": "2sg", "object": "1sg"}), ("گرتمی", "گرتن", {"agent": "3sg", "object": "1sg"}),
-    ("گرتمانی", "گرتن", {"agent": "3sg", "object": "1pl"}), ("بردینیان", "بردن", {"agent": "3pl", "object": "1pl"}),
+    ("گرتینی", "گرتن", {"agent": "3sg", "object": "1pl"}), ("بردینیان", "بردن", {"agent": "3pl", "object": "1pl"}),
 ])
 def test_object_clitics(word, lemma, features):
     a = CkbAnalyzer().best(word)
@@ -600,7 +600,8 @@ PERSON_ORDER_CASES = [
     ("گرتیانم", None, ("3pl", "1sg")),
     ("بردینیان", ("3pl", "1pl"), None),
     ("بردیانین", None, ("3pl", "1pl")),
-    ("گرتمیان", ("3pl", "1sg"), ("1sg", "3pl")),
+    ("گرتمیان", ("3pl", "1sg"), None),  # never "I caught them": that is گرتمن
+    ("گرتمن", ("1sg", "2pl|3pl"), ("1sg", "2pl|3pl")),
     ("بینیمیت", ("1sg", "2sg"), ("1sg", "2sg")),
     ("بینیتم", ("2sg", "1sg"), ("2sg", "1sg")),
 ]
@@ -640,6 +641,18 @@ def test_person_order_modes(word, last, first):
 ])
 def test_person_order_agent_last_3sg(word, reading):
     assert _roles(CkbAnalyzer(person_order="agent_last_3sg"), word) == reading
+
+
+@pytest.mark.parametrize("word", ["گرتتانی", "گرتمانی", "گرتتانیان"])
+def test_plural_clitics_are_not_past_objects(word):
+    # مان, تان, یان cannot be the object of a past verb: only the ending ن (گرتنی)
+    assert not [a for a in CkbAnalyzer().analyze(word) if "object" in a.features]
+
+
+def test_clitic_t_object_is_informal():
+    a = CkbAnalyzer().best("گرتتی")
+    assert (a.features["agent"], a.features["object"], a.features.get("spelling")) == ("3sg", "2sg", "informal")
+    assert "spelling" not in CkbAnalyzer().best("گرتیتی").features
 
 
 def test_object_ending_n_is_only_an_alternative():

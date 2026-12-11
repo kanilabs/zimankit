@@ -252,10 +252,18 @@ def test_sorani_demonstrative_is_not_a_verb():
     assert (t[1].upos, t[1].deprel) == ("ADJ", "root")
 
 
-@pytest.mark.parametrize("order, agent", [("agent_last", "3pl"), ("agent_first", "1sg"), ("both", "3pl")])
-def test_parse_person_order(order, agent):
-    w = parse("گرتمیان.", "ckb", order).tokens[0]
+@pytest.mark.parametrize("order, text, agent", [
+    ("agent_last", "گرتمیان.", "3pl"), ("both", "گرتمیان.", "3pl"), ("agent_first", "گرتیانم.", "3pl"), ("agent_last_3sg", "گرتیانم.", "3pl"),
+])
+def test_parse_person_order(order, text, agent):
+    w = parse(text, "ckb", order).tokens[0]
     assert w.features["agent"] == agent
+
+
+@pytest.mark.parametrize("text, upos", [("ناردنی.", "VERB"), ("باوکم ناردنی.", "VERB"), ("ناردنی پەیام گرنگە.", "NOUN")])
+def test_n_object_verb_at_clause_end(text, upos):
+    w = next(w for w in parse(text, "ckb").tokens if w.text == "ناردنی")
+    assert w.upos == upos
 
 
 @pytest.mark.parametrize("sentence, noun", [
@@ -313,5 +321,16 @@ def test_conllu_plain_and_kurmanji():
     assert "|" not in _conllu_rows("Kurê min hat.")[0][9].split("Gloss=")[1]  # EZ.M|OBL.F is escaped
 
 
-def test_past_verb_markers_are_not_split():
-    assert [r[0] for r in _conllu_rows("گرتمی.")] == ["1", "2"]
+@pytest.mark.parametrize("text, verb, clitic", [
+    ("خواردم.", "خوارد", "م"), ("نەمخوارد.", "نەخوارد", "م"), ("خواردوومە.", "خواردووە", "م"),
+    ("هەڵمگرت.", "هەڵگرت", "م"), ("گرتمی.", "گرتم", "ی"), ("گرتیانم.", "گرتم", "یان"), ("بینیمیت.", "بینییت", "م"),
+])
+def test_split_verb_agent(text, verb, clitic):
+    rows = _conllu_rows(text)
+    assert rows[0][0] == "1-2" and [(r[1], r[3], r[6], r[7]) for r in rows[1:3]] == [(verb, "VERB", "0", "root"), (clitic, "PRON", "1", "nsubj")]
+
+
+@pytest.mark.parametrize("text", ["هاتم.", "دەخۆم.", "خواردم."])
+def test_verb_endings_kept(text):
+    rows = [r.split("\t") for r in parse(text).to_conllu(True, verb_agents=text != "خواردم.").splitlines() if r[:1].isdigit()]
+    assert [r[0] for r in rows] == ["1", "2"]  # agreement endings, or verb_agents=False

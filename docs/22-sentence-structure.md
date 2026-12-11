@@ -83,8 +83,11 @@ $ zimankit parse "کتێبەکەم لە ماڵەوەیە." --split-clitics
 | لێم پرسی | لێ + م | the pronoun is `obl`; لێ becomes its `case` |
 | ماڵەوەیە, باشن | ماڵەوە + یە, باش + ن | `cop` (AUX, lemma بوون) |
 | دەتبینم, هەڵیدەگرم, بیبە | دەبینم + ت, هەڵدەگرم + ی, ببە + ی | `obj` of the verb |
+| خواردم, نەمخوارد, گرتمی | خوارد + م, نەخوارد + م, گرتم + ی | `nsubj` of the verb (the agent) |
 
-The pronoun's lemma is the free pronoun (م → من, یان → ئەوان). The person markers of a past verb (خواردم, گرتمی, بینیمیت) are **not** split: zimankit treats them as the verb's inflection, recorded in its features and gloss, as the Kurmanji UD treebanks treat verb endings. An ambiguous ending (پێی: clitic or ezafe) is left whole. Kurmanji output is the same with or without the option.
+The pronoun's lemma is the free pronoun (م → من, یان → ئەوان). The agent clitic on its own past verb is split too (خوارد + م, نە + م + خوارد gives نەخوارد + م, خواردوو + م + ە gives خواردووە + م, گرتم + ی), because it is the same pronoun that sits on نان in نانم خوارد. The object endings of a past verb (م یت ین ن in گرتمی, بینیمیت) and the person endings of present and intransitive verbs (دەخۆم, هاتم) are agreement and stay on the verb. If you prefer to keep the agent on the verb as inflection, add `--keep-verb-agents` (Python: `to_conllu(split_clitics=True, verb_agents=False)`). An ambiguous ending (پێی: clitic or ezafe) is left whole. Kurmanji output is the same with or without the option.
+
+In the [playground](https://kanilabs.github.io/zimankit/playground.html), open **CoNLL-U** under the diagram to see the same output for the sentence you typed. The two checkboxes there are the same as `--split-clitics` and `--keep-verb-agents`, and use "Download .conllu" to save the file.
 
 ## Relations
 

@@ -104,12 +104,13 @@ class Parse:
     def to_dict(self) -> dict:
         return asdict(self)
 
-    def to_conllu(self, split_clitics: bool = False) -> str:
+    def to_conllu(self, split_clitics: bool = False, verb_agents: bool = True) -> str:
         """The parse as CoNLL-U.  *split_clitics* (Sorani): a clitic pronoun or the enclitic copula becomes
-        its own syntactic word in a multiword token (کتێبەکە + م, ماڵەوە + یە); see zimankit/conllu.py."""
+        its own syntactic word in a multiword token (کتێبەکە + م, ماڵەوە + یە, خوارد + م); *verb_agents=False*
+        keeps the agent clitic of a past verb inside the verb.  See zimankit/conllu.py."""
         from .conllu import to_conllu
 
-        return to_conllu(self, split_clitics)
+        return to_conllu(self, split_clitics, verb_agents)
 
 
 def _analyzer(lang: str, person_order: str = "both"):
@@ -148,6 +149,9 @@ def _choose(cands: list[Analysis], nxt: list[Analysis] | None, after_prep: bool,
             found = simplest(lambda a: a.features.get("postposition"))
         if not found and nxt_pos & NOMINAL and nxt[0].pos != "VERB":  # قوتابی هات: هات is a verb, not a modifier
             found = simplest(lambda a: "ezafe" in a.features.get("enclitic", ""))
+        if not found and not nxt:  # ناردنی. at the end: no noun follows for the ezafe, so the verb نارد+ن+ی
+            found = next((a for a in cands if a.pos == "VERB" and a.features.get("object") == "2pl|3pl"
+                          and a.features.get("order") == "agent_last"), None)
     return found or best
 
 

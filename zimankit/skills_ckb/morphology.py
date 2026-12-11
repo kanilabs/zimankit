@@ -598,15 +598,11 @@ class CkbAnalyzer:
                 if word.startswith(head + cl) and len(rest) >= 2:
                     # a short remainder is too easily another word on a guessed verb: دەیلی
                     add(head + rest, obj, lambda ft, c=cl: present(ft, c), core_only=len(rest) < 4)
-        for end, obj in (("یت", "2sg"), ("م", "1sg"), ("ین", "1pl"), ("یان", "3pl"), ("ن", "2pl|3pl")):  # بینیم+یت, ڕامهێنا+یت
+        # یان is not an object here: "I caught them" is گرت+م+ن, never گرتمیان (Wirya Omer Amin; review answer)
+        for end, obj in (("یت", "2sg"), ("م", "1sg"), ("ین", "1pl"), ("ن", "2pl|3pl")):  # بینیم+یت, ڕامهێنا+یت
             if word.endswith(end) and len(word) > len(end) + 2:
-                if end == "یان" and self.person_order in ("agent_last", "agent_last_3sg"):
-                    continue  # گرتم+یان is then only "they caught me", below
-                start = len(found)
                 # core verbs only: on guessed ones these match other words (بریتین, بریتانی, درامی)
                 add(word[: -len(end)], obj, lambda ft: past(ft) and ft.get("agent") in ("1sg", "2sg", "1pl", "2pl"), core_only=True)
-                if end == "یان":  # one spelling, two orders: گرتم+یان "I caught them" or "they caught me"
-                    found[start:] = [(VerbForm(f.form, f.lemma, {**f.features, "order": "agent_first"}), o) for f, o in found[start:]]
         # the same endings in the other past tenses (the patient slot of Ahmadi 2021, Table 1)
         for end, obj in (("یت", "2sg"), ("م", "1sg"), ("ین", "1pl"), ("ن", "2pl|3pl")):
             if word.endswith(end) and len(word) > len(end) + 3:
@@ -624,7 +620,7 @@ class CkbAnalyzer:
             # third person singular agent, and only with a set-2 object ending: نارد+ن+ی, ناسی+ین+ی
             ends = [("م", "1sg"), ("یت", "2sg"), ("ین", "1pl"), ("ن", "2pl|3pl")]
             if order != "agent_last_3sg":
-                ends += [("مان", "1pl"), ("تان", "2pl"), ("ت", "2sg")]  # spoken clitic objects: گرتتی, گرتتانی
+                ends.append(("ت", "2sg"))  # گرتتی: spoken for گرتیتی (spelling=informal); مان, تان are never objects here
             agents = (("3sg", "ی"),) if order == "agent_last_3sg" else (("3sg", "ی"), ("3pl", "یان"))
             for agent, cl3 in agents:
                 if not word.endswith(cl3):
@@ -635,8 +631,9 @@ class CkbAnalyzer:
                     if bare.endswith(end) and len(stem) >= 2:
                         # one ی written for two: ناسی+ین+ی is ناسینی
                         forms = external(stem) or (external(stem + "ی") if end[0] == "ی" else [])
+                        extra = {"spelling": "informal"} if end == "ت" else {}
                         for f in forms:
-                            found.append((VerbForm(f.form, f.lemma, {**f.features, "agent": agent, "order": "agent_last"}), obj))
+                            found.append((VerbForm(f.form, f.lemma, {**f.features, **extra, "agent": agent, "order": "agent_last"}), obj))
         if order != "agent_last":
             # agent first (Ahmadi 2021, 5.1): گرت+ی+م, گرت+یان+م, برد+یان+ین.  ی+ن is left out: گرتین, بینین
             # are other words far more often than "he caught them".

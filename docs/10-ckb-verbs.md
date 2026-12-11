@@ -119,7 +119,7 @@ With a first or second person agent the agent clitic comes first and the object 
 
 A further view treats agent-last as the written norm and agent-first (گرتیانم, بینییم) as colloquial Silêmanî speech. The sources disagree on which is usual, which is why this is a setting.
 
-`گرتمیان` is ambiguous: *they caught me* (agent last) or *I caught them* (agent first). The ی+ن agent-first combination is left out, because گرتین and بینین are usually other words.
+`گرتمیان` is *they caught me* in the agent-last view and nothing in the others. It is never *I caught them* (that is گرت+م+ن `گرتمن`): Wirya and the native-speaker review agree that a plural clitic (مان تان یان) cannot be the object of a past verb, so *he caught you (pl)* is `گرتنی`, not گرتتانی. `گرتتی` for `گرتیتی` is read as an informal spelling (`spelling=informal`). The ی+ن agent-first combination is left out, because گرتین and بینین are usually other words.
 
 The analyser therefore takes a **person-marker order** setting:
 
@@ -128,9 +128,9 @@ The analyser therefore takes a **person-marker order** setting:
 | `both` (default) | both shapes; agent last ranks 0.1 higher where one spelling has both readings |
 | `agent_last` | only object-then-agent |
 | `agent_first` | only agent-then-object |
-| `agent_last_3sg` | Wirya Omer Amin: agent last only for a 3sg agent (گرتمی, گرتیتی, ناسینی), agent first for 3pl (گرتیانم); set-2 object endings only, so گرتتی and گرتمیان are not read |
+| `agent_last_3sg` | Wirya Omer Amin: agent last only for a 3sg agent (گرتمی, گرتیتی, ناسینی), agent first for 3pl (گرتیانم); set-2 object endings only, so the informal گرتتی and گرتمیان are not read |
 
-The 2pl/3pl object ending ن with a following ی (ناردنی *he sent you (pl) / them*) is spelled exactly like the verbal noun plus ezafe (ناردنی پەیام *the sending of a message*). The verbal noun is far more frequent, so the verb reading is listed only as an alternative.
+The 2pl/3pl object ending ن with a following ی (ناردنی *he sent you (pl) / them*) is spelled exactly like the verbal noun plus ezafe (ناردنی پەیام *the sending of a message*). The analyser ranks the verbal noun first; `parse()` picks the verb at the end of a clause (باوکم ناردنی.), where no noun follows for the ezafe.
 
 ```python
 from zimankit import analyze, parse

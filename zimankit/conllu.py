@@ -17,8 +17,11 @@ What is split, and how it attaches:
 * the enclitic copula: ``AUX cop`` of its host (ماڵەوە+یە, باش+ن);
 * an object clitic inside a present or imperative verb: ``obj`` (دە+ت+بینم gives دەبینم + ت, هەڵ+ی+دەگرم).
 
-Person markers that belong to a past verb (خواردم, گرتمی, بینیمیت) stay inside the verb as inflection,
-and the ezafe, definite and plural suffixes are never split.  Kurmanji has no such clitics, so its
+* the agent clitic on its own past verb: ``nsubj`` (خوارد+م, نە+م+خوارد, خواردوو+م+ە, گرتم+ی, بینی+م+یت
+  gives بینییت + م).  ``verb_agents=False`` keeps it inside the verb as inflection.
+
+The object endings of a past verb (م یت ین ن in گرتمی, بینیمیت) and all present-tense endings are
+agreement and stay on the verb; the ezafe, definite and plural suffixes are never split.  Kurmanji has no such clitics, so its
 output is the same in both modes.
 """
 
@@ -26,13 +29,14 @@ from __future__ import annotations
 
 import re
 
-from .skills_ckb.morphology import CLITICS, PERSONS
+from .skills_ckb.morphology import CLITICS, PERSONS, _marker_segments, default_index
 from .skills_ckb.verbs import PREVERBS
 
 _PRONOUNS = dict(zip(PERSONS, ("من", "تۆ", "ئەو", "ئێمە", "ئێوە", "ئەوان")))
 _CLITIC_OF = dict(zip(PERSONS, CLITICS))
 _PERSON_TAG = re.compile(r"^(A\.)?([123])(SG|PL)$")
 _VERB_HEADS = ("دە", "نا", "ب", "نە", "مە", *PREVERBS)
+_OBJECT_ENDINGS = {"1sg": "م", "2sg": "یت", "1pl": "ین", "2pl|3pl": "ن"}  # set 2, the object of a past verb
 
 _UD_FEATS = {
     "number": {"sg": "Number=Sing", "pl": "Number=Plur"},
@@ -84,12 +88,51 @@ def _clause_verb(w, words):
     return None
 
 
-def _split(w, words) -> tuple[str, str, list[tuple[str, str, str, str]]] | None:
+def _verb_agent(w) -> tuple[str, str] | None:
+    """(verb without the agent clitic, clitic) for a past transitive verb that carries its agent: خوارد+م, نە+م+خوارد."""
+    agent = w.features.get("agent", "")
+    if agent not in _CLITIC_OF:
+        return None
+    if w.features.get("order"):  # گرت+م+ی, گرت+یان+م: the analyser marked the agent
+        segs = _marker_segments(w.text, _Analysed(w), w.features["object"])
+        a = [f for f, t in segs if t.startswith("A.")]
+        return ("".join(f for f, t in segs if not t.startswith("A.")), a[0]) if a else None
+    cl, text, index = _CLITIC_OF[agent], w.text, default_index()
+
+    def bare(form: str) -> bool:  # the same verb with an external agent: خوارد, نەخوارد, خواردووە
+        return any(f.lemma == w.lemma and f.features.get("agent") == "external" for f in index.lookup(form))
+
+    obj = w.features.get("object")
+    if obj in _OBJECT_ENDINGS:  # بینی+م+یت: the clitic stands before the object ending
+        end = _OBJECT_ENDINGS[obj]
+        base = text[: -len(end)]
+        if text.endswith(end) and base.endswith(cl) and bare(base[: -len(cl)]):
+            return base[: -len(cl)] + end, cl
+        return None
+    for i in range(len(text) - len(cl), 0, -1):
+        if text.startswith(cl, i) and bare(text[:i] + text[i + len(cl) :]):
+            return text[:i] + text[i + len(cl) :], cl
+    return None
+
+
+class _Analysed:
+    """The two attributes of a VerbForm that _marker_segments reads, taken from a parsed word."""
+
+    def __init__(self, w):
+        self.features = w.features
+        stem = w.segmentation.split("+")[0]
+        self.form = stem if w.text.startswith(stem) else w.text
+
+
+def _split(w, words, verb_agents: bool = True) -> tuple[str, str, list[tuple[str, str, str, str]]] | None:
     """(host form, host gloss, [(clitic form, kind, person, gloss)]) for a Sorani token to split, or None.
 
-    kind is "clitic" (a set-1 pronoun) or "cop" (the copula).
+    kind is "clitic" (a set-1 pronoun), "agent" (one on its own verb), "obj" or "cop" (the copula).
     """
     if w.upos == "VERB":
+        if verb_agents and (va := _verb_agent(w)):
+            agent = w.features["agent"]
+            return va[0], w.gloss, [(va[1], "agent", agent, "A." + agent.upper())]
         obj = w.features.get("object", "")
         if obj in _CLITIC_OF and "order" not in w.features and "person" in w.features:
             cl = _CLITIC_OF[obj]
@@ -128,8 +171,12 @@ def _no_space_after(p) -> set[int]:
     return out
 
 
-def to_conllu(p, split_clitics: bool = False) -> str:
-    """The parse *p* as one CoNLL-U sentence block (ending in a blank line)."""
+def to_conllu(p, split_clitics: bool = False, verb_agents: bool = True) -> str:
+    """The parse *p* as one CoNLL-U sentence block (ending in a blank line).
+
+    With *split_clitics*, *verb_agents* also splits the agent clitic off its own past verb (خوارد + م);
+    set it to False to keep a verb's person markers as inflection.
+    """
     words = p.tokens
     outs: list[_Out] = []
     first: dict[int, _Out] = {}  # token id -> the word that takes the token's head and relation
@@ -137,7 +184,7 @@ def to_conllu(p, split_clitics: bool = False) -> str:
     ranges: dict[int, tuple[str, int]] = {}  # index of the first word -> (surface form, word count)
     pending: list[tuple[_Out, object]] = []  # clitic pronouns, attached once every token has its words
     for w in words:
-        sp = _split(w, words) if split_clitics and p.lang == "ckb" else None
+        sp = _split(w, words, verb_agents) if split_clitics and p.lang == "ckb" else None
         if not sp:
             o = _Out(w.text, w.lemma, w.upos, _feats(w.features), w.deprel, _gloss(w.gloss), w)
             outs.append(o)
@@ -154,8 +201,8 @@ def to_conllu(p, split_clitics: bool = False) -> str:
                 o.head = host
             else:
                 o = _Out(form, _PRONOUNS.get(person, form), "PRON", _join(["PronType=Prs", *_person_feats(person)]),
-                         "obj" if kind == "obj" else "", _gloss(tag), w)
-                if kind == "obj":
+                         {"obj": "obj", "agent": "nsubj"}.get(kind, ""), _gloss(tag), w)
+                if kind in ("obj", "agent"):
                     o.head = host
                 else:
                     pending.append((o, w))

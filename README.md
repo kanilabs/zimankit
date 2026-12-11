@@ -64,7 +64,7 @@ echo "Min tu dîtim." | python -m zimankit ergativity       # agreement_ok: fals
 python -m zimankit parse "Min pirtûka nû li dibistanê xwend."   # head and relation of each word
 python -m zimankit parse "کوڕەکە کتێبێکی نوێی لە قوتابخانە خوێندەوە."   # نوێ+ی carries the agent clitic
 python -m zimankit parse "کتێبەکەم لە ماڵەوەیە." --split-clitics   # CoNLL-U, clitics as UD multiword tokens
-python -m zimankit analyze گرتمیان --person-order agent_first   # contested order: I caught them (not they caught me)
+python -m zimankit analyze گرتیانم --person-order agent_first   # contested order: they caught me
 python -m zimankit lid "Ma yew roje şima ra vat ke ziwanê ma zaf rind o"   # zza
 python -m pytest -q
 ```

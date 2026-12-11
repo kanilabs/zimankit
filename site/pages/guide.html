@@ -61,11 +61,11 @@
 <table>
   <tr><th>setting</th><th>“he caught me”</th><th>“they caught me”</th><th>“they took us”</th><th><span dir="rtl">گرتمیان</span> means</th></tr>
   <tr><td><code>agent_last</code></td><td><span dir="rtl">گرت+م+ی</span></td><td><span dir="rtl">گرت+م+یان</span></td><td><span dir="rtl">برد+ین+یان</span></td><td>they caught me</td></tr>
-  <tr><td><code>agent_first</code></td><td><span dir="rtl">گرت+ی+م</span></td><td><span dir="rtl">گرت+یان+م</span></td><td><span dir="rtl">برد+یان+ین</span></td><td>I caught them</td></tr>
+  <tr><td><code>agent_first</code></td><td><span dir="rtl">گرت+ی+م</span></td><td><span dir="rtl">گرت+یان+م</span></td><td><span dir="rtl">برد+یان+ین</span></td><td>no reading</td></tr>
   <tr><td><code>agent_last_3sg</code></td><td><span dir="rtl">گرت+م+ی</span></td><td><span dir="rtl">گرت+یان+م</span></td><td><span dir="rtl">برد+یان+ین</span></td><td>not read (the object must be an ending, not یان)</td></tr>
-  <tr><td><code>both</code> (default)</td><td>either</td><td>either</td><td>either</td><td>they caught me first, I caught them second</td></tr>
+  <tr><td><code>both</code> (default)</td><td>either</td><td>either</td><td>either</td><td>they caught me</td></tr>
 </table>
-<p>Why it is puzzling: Ahmadi (2021, §5.1) says the agent marker usually comes before the object marker in most subdialects, which gives <span dir="rtl">گرتیانم</span>. Speakers of other varieties put a third person agent last (<span dir="rtl">بینیمی</span> “he saw me”), and Gharib &amp; Pye (2018) record <span dir="rtl">بینیتی</span> “did he see you?” with the agent last and call it puzzling. Wirya Omer Amin (<span dir="rtl">رێزمانی کار</span>, pp. 22–23) gives a split rule: the agent comes first (<span dir="rtl">بینی+مان+یت</span> “we saw you”) except when it is third person <em>singular</em>, which comes last (<span dir="rtl">نارد+ن+ی</span> “he sent you (pl)”, <span dir="rtl">ناسی+ین+ی</span> “he knew us”); the object is always an ending (<span dir="rtl">م یت ین ن</span>). That is the <code>agent_last_3sg</code> setting. The same spelling <span dir="rtl">گرتمیان</span> is “they caught me” in one system and “I caught them” in the other.</p>
+<p>Why it is puzzling: Ahmadi (2021, §5.1) says the agent marker usually comes before the object marker in most subdialects, which gives <span dir="rtl">گرتیانم</span>. Speakers of other varieties put a third person agent last (<span dir="rtl">بینیمی</span> “he saw me”), and Gharib &amp; Pye (2018) record <span dir="rtl">بینیتی</span> “did he see you?” with the agent last and call it puzzling. Wirya Omer Amin (<span dir="rtl">رێزمانی کار</span>, pp. 22–23) gives a split rule: the agent comes first (<span dir="rtl">بینی+مان+یت</span> “we saw you”) except when it is third person <em>singular</em>, which comes last (<span dir="rtl">نارد+ن+ی</span> “he sent you (pl)”, <span dir="rtl">ناسی+ین+ی</span> “he knew us”); the object is always an ending (<span dir="rtl">م یت ین ن</span>). That is the <code>agent_last_3sg</code> setting. <span dir="rtl">گرتمیان</span> is never “I caught them”: that is <span dir="rtl">گرتمن</span>, because a plural clitic cannot be the object of a past verb.</p>
 <pre><span class="p">$</span> zimankit analyze گرتیانم --person-order agent_first
 گرتیانم	گرتن	VERB	گرت+یان+م	VERB+A.3PL+P.1SG	{"agent": "3pl", "object": "1sg", "order": "agent_first", …}	6.0
 
@@ -87,7 +87,7 @@ parse("گرتمیان.", person_order="agent_last")</pre>
   <tr><td><code>analyze</code></td><td>morphological analysis</td><td><code>--top N</code>, <code>--json</code></td></tr>
   <tr><td><code>conjugate</code></td><td>full verb paradigm</td><td><code>--present STEM</code>, <code>--transitive yes|no</code></td></tr>
   <tr><td><code>ergativity</code></td><td>Kurmanji clause alignment and agreement check</td><td></td></tr>
-  <tr><td><code>parse</code></td><td>sentence structure: the head and relation of each word</td><td><code>--lang</code>, <code>--json</code>, <code>--conllu</code>, <code>--split-clitics</code> (Sorani clitics as UD multiword tokens), <code>--person-order</code></td></tr>
+  <tr><td><code>parse</code></td><td>sentence structure: the head and relation of each word</td><td><code>--lang</code>, <code>--json</code>, <code>--conllu</code>, <code>--split-clitics</code> (Sorani clitics as UD multiword tokens), <code>--keep-verb-agents</code>, <code>--person-order</code></td></tr>
   <tr><td><code>rules</code></td><td>exports <code>grammar_rules_&lt;lang&gt;.json</code></td><td><code>--lang</code> (required), <code>--out</code></td></tr>
 </table>
 

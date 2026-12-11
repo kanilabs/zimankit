@@ -142,8 +142,8 @@ def cmd_parse(a) -> None:
         if a.json:
             print(json.dumps(p.to_dict(), ensure_ascii=False))
             continue
-        if a.conllu or a.split_clitics:
-            print(p.to_conllu(a.split_clitics), end="")
+        if a.conllu or a.split_clitics or a.keep_verb_agents:
+            print(p.to_conllu(a.split_clitics or a.keep_verb_agents, not a.keep_verb_agents), end="")
             continue
         for w in p.tokens:
             print(f"{w.id}\t{w.text}\t{w.lemma}\t{w.upos}\t{w.head}\t{w.deprel}")
@@ -209,6 +209,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--conllu", action="store_true", help="CoNLL-U output")
     p.add_argument("--split-clitics", action="store_true",
                    help="CoNLL-U with Sorani clitics and the enclitic copula as separate words (multiword tokens)")
+    p.add_argument("--keep-verb-agents", action="store_true",
+                   help="with --split-clitics: keep the agent clitic of a past verb inside the verb (خواردم as one word)")
     p.add_argument("--person-order", choices=["both", "agent_last", "agent_first", "agent_last_3sg"], default="both", help=order_help)
     p = add("rules", cmd_rules, "export grammar_rules_<lang>.json", text=False)
     p.add_argument("--out")
