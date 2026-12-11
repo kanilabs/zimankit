@@ -6,7 +6,7 @@ grapheme,lemma,pos,ipa,morph_meta,translit,frequency,sources,confidence
 بۆ,بۆ,ADP,boː,"{""adptype"":""prep"",""seg"":""بۆ""}",bo,1487146,"bilingual,core,dictionary,encyclopedia,lexicon,news,web",1.0
 ئەو,ئەو,PRON,ʔæw,"{""deixis"":""distal"",""person"":""3sg"",""seg"":""ئەو""}",ew,983371,"bilingual,core,dictionary,encyclopedia,lexicon,news,web",1.0
 ئەم,ئەم,DET,ʔæm,"{""deixis"":""proximal"",""seg"":""ئەم""}",em,505147,"bilingual,core,dictionary,encyclopedia,lexicon,news,web",1.0
-کوردستان,کوردستان,PROPN,kuɾd(ɯ)staːn,"{""seg"":""کوردستان""}",kurdistan,489814,"bilingual,dictionary,encyclopedia,lexicon,news,web",1.0
+کوردستان,کوردستان,PROPN,kuɾd(ɯ)staːn,"{""derivation"":""place"",""seg"":""کوردستان""}",kurdistan,489814,"bilingual,dictionary,encyclopedia,lexicon,news,web",1.0
 ی,ی,PART,iː,"{""ezafe"":""yes"",""seg"":""ی""}",î,382437,"bilingual,core,dictionary,encyclopedia,news,web",1.0
 لەسەر,لەسەر,ADP,læsæɾ,"{""adptype"":""prep"",""seg"":""لەسەر""}",leser,329076,"bilingual,core,dictionary,encyclopedia,news,web",1.0
 لەگەڵ,لەگەڵ,ADP,læɡæɫ,"{""adptype"":""prep"",""seg"":""لەگەڵ""}",legell,320227,"bilingual,core,dictionary,encyclopedia,news,web",1.0
@@ -99,7 +99,7 @@ grapheme,lemma,pos,ipa,morph_meta,translit,frequency,sources,confidence
 دەستی,دەستی,ADJ,dæstiː,"{""seg"":""دەستی""}",destî,73628,"bilingual,dictionary,encyclopedia,news,web",0.55
 بەسەر,بەسەر,ADP,bæsæɾ,"{""adptype"":""prep"",""seg"":""بەسەر""}",beser,73137,"bilingual,core,dictionary,encyclopedia,news,web",1.0
 جار,جار,NOUN,dʒaːɾ,"{""seg"":""جار""}",car,72903,"bilingual,dictionary,encyclopedia,lexicon,news,web",1.0
-کوردستانی,کوردستان,PROPN,kuɾd(ɯ)staːniː,"{""enclitic"":""3sg|ezafe"",""seg"":""کوردستان+ی""}",kurdistanî,69912,"dictionary,encyclopedia,news,web",0.45
+کوردستانی,کوردستان,PROPN,kuɾd(ɯ)staːniː,"{""derivation"":""place"",""enclitic"":""3sg|ezafe"",""seg"":""کورد+ستان+ی""}",kurdistanî,69912,"dictionary,encyclopedia,news,web",0.45
 پێویستە,پێویستە,AUX,peːwiːstæ,"{""mood"":""necessitative"",""seg"":""پێویستە""}",pêwîste,69706,"bilingual,core,dictionary,encyclopedia,news,web",1.0
 پێ,پێ,ADP,peː,"{""adptype"":""bare"",""seg"":""پێ""}",pê,68141,"bilingual,core,dictionary,encyclopedia,lexicon,news,web",1.0
 بەڵکو,بەڵکو,CCONJ,bæɫku,"{""seg"":""بەڵکو""}",bellku,67987,"bilingual,core,dictionary,encyclopedia,news,web",1.0
