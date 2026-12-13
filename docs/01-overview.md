@@ -13,6 +13,16 @@ zimankit turns raw Kurdish data (compiled dictionaries, offline wiki dumps, plai
 | `ckb` | Central Kurdish (Sorani) | Arabic-based, 34 letters | no grammatical gender, suffixed definiteness (`-eke`), pronominal enclitics, unwritten short vowel (*bizroke*) |
 | `kmr` | Northern Kurdish (Kurmanji) | Hawar Latin, 31 letters | masculine/feminine gender, direct/oblique case, ezafe, split ergativity |
 
+These are two of the six variety groups in the *Oxford Handbook of Kurdish Linguistics* (2026); the others are Southern Kurdish, Laki, Gorani-Hawrami and Zazaki. The README lists [speaker estimates for each](../README.md#kurdish-and-its-varieties), and [chapter 5](05-language-identification.md#other-kurdish-varieties) explains what language identification does with each one.
+
+<p align="center"><img src="../assets/maps/northern-kurdish-dialects.jpg" width="720" alt="Map of the Northern Kurdish (Kurmanji) speaking areas in Turkey, Syria, Iraq, Iran, the Caucasus and Khorasan, with the dialect zones SWK, WK, SCK, SEK, NK and the transition dialects"></p>
+
+<p align="center"><sub><em>Northern Kurdish (Kurmanji)–speaking areas and its major dialect zones</em>. Ch. 2, Ergin Öpengin and Geoffrey Haig; map © 2024 Mahîr Dogan. Figure 2.1 of <em>The Oxford Handbook of Kurdish Linguistics</em> (OUP), reproduced unmodified under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>; see <a href="../assets/maps/README.md">assets/maps</a>.</sub></p>
+
+<p align="center"><img src="../assets/maps/central-kurdish-dialects.jpg" width="720" alt="Map of the five Central Kurdish dialect areas: Mukriyani, Hewleri, Silemani, Erdelani and Germiyani, with Hawrami near Halabja and Paveh"></p>
+
+<p align="center"><sub><em>Five-way division of Central Kurdish dialects</em>. Ch. 3, Ergin Öpengin. Figure 3.1 of <em>The Oxford Handbook of Kurdish Linguistics</em> (OUP), reproduced unmodified under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>; see <a href="../assets/maps/README.md">assets/maps</a>.</sub></p>
+
 ## Design principles
 
 1. **One source of truth per rule.** Alphabets, character maps, suffix inventories and verb paradigms are tables in code. Documentation, `grammar_rules_<lang>.json`, the regex cookbook and the cross-language examples are derived from them.

@@ -8,6 +8,7 @@ Grammars and linguistic descriptions that the rules follow (general scholarship;
 
 * W. M. Thackston, *Sorani Kurdish: A Reference Grammar with Selected Readings* (Harvard).
 * W. M. Thackston, *Kurmanji Kurdish: A Reference Grammar with Selected Readings* (Harvard).
+* J. Sheyholislami, G. Haig, H. Khezri, S. Akin & E. Öpengin (eds.), *The Oxford Handbook of Kurdish Linguistics* (Oxford University Press, 2026), open access, CC BY-NC-ND 4.0, <https://fdslive.oup.com/www.oup.com/academic/pdf/openaccess/9780197788936.pdf>. Used for the speaker estimates and the six-variety classification (ch. 1–7), the existential *he-*/*nî-* person forms (ch. 3 §3.4.4.1), the سەر-/هەڵ- verbs with کەوتن (ch. 11), the Kurmanji dotted transcription letters (ch. 8) and the Zazaki and Gorani language-ID notes (ch. 5, ch. 6). Facts only; no text was copied.
 * E. N. McCarus, *A Kurdish Grammar: Descriptive Analysis of the Kurdish of Sulaimaniya, Iraq* (1958).
 * G. Haig, *Alignment Change in Iranian Languages: A Construction Grammar Approach* (2008) — split ergativity.
 * G. Haig & E. Öpengin, "Kurmanji Kurdish in Turkey: structure, varieties, and status" (2018).

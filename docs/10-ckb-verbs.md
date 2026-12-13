@@ -16,6 +16,16 @@
 * a preverb verb with `-ەوە` keeps its base's preverb and transitivity: `هەڵسانەوە` is built on `هەڵسان`. A preverb added to a preverb verb joins it, as in a compound: `لێ` + `وەرگرتن` gives `لێوەربگرە`.
 * `ڕاکردن` means "run" but takes the agent clitics (`ڕام کرد`), so it is listed as transitive and has no passive.
 
+The Handbook (ch. 11) describes the same pieces in Latin script: the person clitics, the inflectional prefixes, and the derivational affixes that build stems. Its root-based view takes `ک` as the root of کردن, کران, کردنەوە and هەڵکردن; zimankit stores the past and present stems instead, which gives the same forms.
+
+<p align="center"><img src="../assets/figures/ckb-bound-morphemes.png" width="640" alt="Diagram: Central Kurdish bound morphemes split into clitics (enclitics and endoclitics) and affixes (inflectional and derivational), with their Latin-script forms"></p>
+
+<p align="center"><sub><em>A classification of Central Kurdish verbal grammatical bound morphemes in the Latin-based script of Kurdish</em>. Ch. 11, Sina Ahmadi and Geoffrey Haig. Figure 11.1 of <em>The Oxford Handbook of Kurdish Linguistics</em> (OUP), reproduced unmodified under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>; see <a href="../assets/figures/README.md">assets/figures</a>.</sub></p>
+
+<p align="center"><img src="../assets/figures/ckb-root-trees-kirdin.png" width="720" alt="Four morphological trees: kirdin, kiran, kirdinewe and hełkirdin, each built from the root k, a stem affix and the infinitive -in"></p>
+
+<p align="center"><sub><em>Root-based morphological trees for verbs derived from kirdin (to do)</em>. Ch. 11, Sina Ahmadi and Geoffrey Haig. Figure 11.2 of <em>The Oxford Handbook of Kurdish Linguistics</em> (OUP), reproduced unmodified under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>; see <a href="../assets/figures/README.md">assets/figures</a>.</sub></p>
+
 ## Agreement
 
 Kurdish grammars number the person markers differently, so readers of them should map the names:
@@ -58,6 +68,12 @@ Recognised but never shown first: dropped `ت` in speech and poetry (`دەکا`,
 Kurdish grammars name these: ناوی بکەر (doer), ناوی بەرکار (thing done), چاوگ (infinitive), ناوی جێگا (place) and ناوی ئامێر (tool). Only the infinitive and the participles are generated, including the negative `نەهاتوو`. Endings such as `ەر`, `گە`, `ەک`, `ۆک` are treated as part of the lexicon, because they do not apply regularly.
 
 ## Tenses and negatives
+
+The Handbook's map of the Sorani paradigms: which stem each tense is built on, and its aspect and mood.
+
+<p align="center"><img src="../assets/figures/ckb-verb-paradigms.png" width="560" alt="Tree of Sorani verb forms by tense, aspect and mood: past-stem forms (simple past, past perfect, past progressive, past subjunctive, past conditional, present perfect) and present-stem forms (present progressive, present subjunctive, imperative), each intransitive and transitive"></p>
+
+<p align="center"><sub><em>Stems and the creation of different tense, aspect, and transitivity paradigms</em>. Ch. 11, Sina Ahmadi and Geoffrey Haig. Figure 11.3 of <em>The Oxford Handbook of Kurdish Linguistics</em> (OUP), reproduced unmodified under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>; see <a href="../assets/figures/README.md">assets/figures</a>.</sub></p>
 
 Every verb also generates these:
 
@@ -135,7 +151,7 @@ The 2pl/3pl object ending ن with a following ی (ناردنی *he sent you (pl)
 ```python
 from zimankit import analyze, parse
 from zimankit.skills_ckb.morphology import CkbAnalyzer
-analyze("گرتمیان", person_order="agent_first")   # 1sg agent, 3pl object
+analyze("گرتیانم", person_order="agent_first")   # 3pl agent, 1sg object: they caught me
 CkbAnalyzer(person_order="agent_last").best("گرتمی")
 parse("گرتیانم.", person_order="agent_first")
 ```
