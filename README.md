@@ -29,11 +29,32 @@
 | Skills | orthography · IPA / G2P · syllabification · transliteration · morphology · verb paradigms · split-ergativity checking · sentence structure · language identification |
 | Data readers | `.mdx` dictionaries (in-process via `mdict-utils`) · `.zim` wiki dumps (`libzim`) · plain-text corpora |
 | Kaggle dataset | `output/kaggle/` — one row per word, 59 flat columns (features, IPA, syllables, both scripts, definitions, frequency) as CSV · Parquet · SQLite + data card |
-| Outputs | `clean_wordlist_ckb.csv` (329 190 forms) · `clean_wordlist_kmr.csv` (506 407 forms) · lemma tables · variant maps · grammar-rule JSON |
-| Quality | 530+ tests incl. the ground-truth matrix and the tutorial drift check · IPA agrees 96.5 % (ckb) / 97.8 % (kmr) with reference transcriptions in the data |
+| Outputs | `clean_wordlist_ckb.csv` (374 478 forms) · `clean_wordlist_kmr.csv` (507 034 forms) · lemma tables · variant maps · grammar-rule JSON |
+| Quality | 640+ tests incl. the ground-truth matrix and the tutorial drift check · IPA agrees 96.5 % (ckb) / 97.8 % (kmr) with reference transcriptions in the data |
 | Dependencies | standard library only for the skills; `mdict-utils`, `libzim` for data ingestion |
 
 <p align="center"><a href="https://kanilabs.github.io/zimankit/playground.html"><img src="https://raw.githubusercontent.com/kanilabs/zimankit/main/assets/brand/screenshots/website-sentence-word.png" width="820" alt="the zimankit playground: a Kurmanji sentence drawn as coloured arrows between its words, with one word explained"></a></p>
+
+## Kurdish and its varieties
+
+<p align="center"><img src="https://raw.githubusercontent.com/kanilabs/zimankit/main/assets/maps/kurdish-geographic-overview.jpg" width="900" alt="Map of where the six Kurdish variety groups are spoken: Zazaki, Northern Kurdish (Kurmanji), Central Kurdish (Sorani), Gorani (Hawrami), Southern Kurdish and Laki, with an inset of Kurdish in Khorasan"></p>
+
+<p align="center"><sub><em>Geographic overview of Kurdish</em>. Map research: Jaffer Sheyholislami and Erik Anonby. Map construction: Adam Stone. © 2024–2026, version 2026/07/17, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Figure 1.1 of <em><a href="https://fdslive.oup.com/www.oup.com/academic/pdf/openaccess/9780197788936.pdf">The Oxford Handbook of Kurdish Linguistics</a></em> (Oxford University Press), p. 2. Reproduced unmodified.</sub></p>
+
+zimankit analyses the two largest varieties fully. Of the other four, it recognises Zazaki and Gorani-Hawrami only in language identification.
+
+| Variety | Speakers (estimate) | Main areas | In zimankit |
+|---|---|---|---|
+| Northern Kurdish (Kurmanji) | 16–19 million traditionally Kurmanji-speaking: ≈12 M Turkey, 2 M Iraq, 2 M Syria, 1 M Iran, 2 M elsewhere | Turkey, Syria, Iraq (Badini), Iran, Caucasus, Khorasan | full (`kmr`) |
+| Central Kurdish (Sorani) | ≈7.25 million: ≈4 M Iraq, ≈3 M Iran, 250 000 diaspora | Kurdistan Region of Iraq, Kurdistan of Iran | full (`ckb`) |
+| Southern Kurdish | ≈3–4 million, no reliable census | Kermanshah, Ilam, eastern Iraq | not yet (`sdh` code reserved) |
+| Zazaki | 1.5–3 million, no reliable data | Turkey | language ID (`zza`) |
+| Laki | 1–2 million often quoted, "probably overstated" | Lorestan, Kermanshah, Ilam | not yet |
+| Gorani-Hawrami | no figure given | Hawraman (Iraq–Iran border), Shabak and Bajalan near Mosul | language ID (`hac`, Arabic script) |
+
+The number of Kurds is estimated at 35.4–41.2 million, with 1.5–2 million in the diaspora. Not all of them speak Kurdish. Whether Zazaki, Gorani and Laki count as "Kurdish" is disputed. The handbook includes them on sociolinguistic grounds, while its Gorani chapter treats Gorani as a separate Northwestern Iranic language. Northern Kurdish and Zazaki are written in the 31-letter Hawar Latin alphabet. Central and Southern Kurdish, and the Badini variety of Northern Kurdish, are written in an Arabic-based script.
+
+Source: J. Sheyholislami, G. Haig, H. Khezri, S. Akin and E. Öpengin (eds.), *[The Oxford Handbook of Kurdish Linguistics](https://fdslive.oup.com/www.oup.com/academic/pdf/openaccess/9780197788936.pdf)*, Oxford University Press, 2026. Open access under CC BY-NC-ND 4.0. See ch. 1 (Table 1.1, p. 2, and p. 3–4), ch. 2 (p. 17–18), ch. 3 (p. 50), ch. 4 (p. 87), ch. 5, ch. 6 (p. 161–162) and ch. 7 (p. 185). The figures above are the book's estimates, not census counts. The map above is the book's Figure 1.1. The book's dialect maps of Kurmanji, Sorani, Southern Kurdish, Zazaki and Laki are in [assets/maps](https://github.com/kanilabs/zimankit/blob/main/assets/maps/README.md), each with its own credit and licence.
 
 ## Install
 

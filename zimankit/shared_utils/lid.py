@@ -89,6 +89,9 @@ LATIN_SCRIPT_PROFILES: Final[dict[str, dict]] = {
             "ke yew zî xo ma do yo nê seba kerd ci hetê vat ame înan sey mi ca no ameyî xeylî "
             "amedî ganî wina zaf yeno yena tewrê kerdene la şarê qisey kenê dima bikerê bêro "
             "ziwan ziwanê derheqê kirmanckî kurdkî bîyo kerdo ameyo beno benê dano vato vano esto nîyo"
+            # Oxford Handbook of Kurdish Linguistics ch06, Table 6.11 and the continuative =wo
+            # (p. 172-180); kept only those absent from the Kurmanji word list.
+            " çita çiçî nye cinî hawt jew dewe wo"
             .split()
         ),
         "strong": 2.0,
@@ -133,6 +136,12 @@ REGEX_FEATURES: Final[dict[str, list[tuple[re.Pattern[str], float]]]] = {
 }
 
 
+# Letters of scholarly transcription that no practical Kurdish, Zazaki or Turkish orthography
+# uses. The Oxford Handbook prints Gorani only in such transcription (ch05 p. 128, Table 5.1);
+# without this guard ř scored it as Latin-script Sorani.
+TRANSCRIPTION_CHARS: Final[frozenset[str]] = frozenset("āēīōūǰʕɛħđɣə")
+
+
 @dataclass
 class LidResult:
     lang: str
@@ -173,6 +182,10 @@ def identify(text: str, margin: float = 0.15, min_words: int = 3) -> LidResult:
         default = "ckb" if script == "arabic" else "kmr"
         return LidResult(default, script, 0.1)
     scores = _score(text.lower() if script == "latin" else text, tokens, profiles)
+    if script == "latin":
+        marked = sum(1 for t in tokens if TRANSCRIPTION_CHARS.intersection(t.lower()))
+        if marked >= max(2, 0.2 * len(tokens)):
+            return LidResult("und", script, 0.0, scores)
     ranked = sorted(scores.items(), key=lambda kv: kv[1], reverse=True)
     (best, top), (_, second) = ranked[0], ranked[1]
     if top <= 0 or top - second < margin * max(top, 1e-9):

@@ -147,6 +147,8 @@ def main() -> int:
     shutil.copytree(BRAND, OUT / "brand", ignore=shutil.ignore_patterns("src", "README.md"))
     for f in (BRAND / "icons").iterdir():  # favicons and the manifest at the site root
         shutil.copy(f, OUT / f.name)
+    # Maps of the Kurdish varieties, each credited where a page shows or links it.
+    shutil.copytree(ROOT / "assets" / "maps", OUT / "maps", ignore=shutil.ignore_patterns("README.md"))
 
     # The wheel for the playground (Pyodide unpacks it in the browser).
     pkg = OUT / "pkg"

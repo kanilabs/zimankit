@@ -16,6 +16,8 @@ Hawar spelling is close to phonemic, so the work is mostly in the details:
   convention of phonetic dictionaries: ``p'ir`` -> [pɪɾ].
 * **Extended letters**: ``ḧ`` /ħ/, ``ẍ`` /ɣ/, word-initial or post-vowel
   apostrophe /ʕ/ (``'erd`` -> /ʕɛɾd/).
+* **Dotted letters** of dialect transcription: ``ṛ`` /r/, ``ḷ`` /ɫ/, and ``ṭ ṣ ẓ``
+  (emphatic; [tˤ sˤ zˤ] in narrow mode).
 """
 
 from __future__ import annotations
@@ -34,7 +36,12 @@ CONSONANTS: Final[dict[str, str]] = {
     "k": "k", "l": "l", "m": "m", "n": "n", "p": "p", "q": "q", "r": "ɾ", "s": "s",
     "ş": "ʃ", "t": "t", "v": "v", "w": "w", "x": "x", "y": "j", "z": "z",
     "ḧ": "ħ", "ẍ": "ɣ",
+    # Dotted letters of dialect and linguistic transcription, not Hawar (Oxford Handbook of
+    # Kurdish Linguistics ch08, p. 229-234): dark ṛ is the trill, as written rr is (keṛ 'deaf'
+    # vs ker 'piece'), dark ḷ is ɫ (zeḷam), and ṭ ṣ ẓ are the emphatic t s z.
+    "ṛ": "r", "ḷ": "ɫ", "ṭ": "t", "ṣ": "s", "ẓ": "z",
 }
+EMPHATIC: Final[frozenset[str]] = frozenset("ṭṣẓ")  # narrow mode marks them pharyngealised: [tˤ]
 ASPIRABLE: Final[frozenset[str]] = frozenset("ptkç")
 
 
@@ -80,6 +87,8 @@ def segments(word: str, options: KmrG2POptions | None = None, normalized: bool =
             sym = CONSONANTS[ch]
             if ch == "r" and i == 0:
                 sym = "r"
+            if ch in EMPHATIC and opt.narrow:
+                sym += "ˤ"
             segs.append((sym, "C"))
         i += 1
     # reduced suffix vowel: last vowel is short i, in a closed final syllable

@@ -1,3 +1,5 @@
+import pytest
+
 from zimankit.shared_utils.lid import identify
 from zimankit.shared_utils.normalizer import normalize_text
 from zimankit.shared_utils.phonology_core import break_clusters
@@ -71,3 +73,15 @@ def test_text_without_letters_goes_by_its_digits():
     assert zimankit.normalize("١٢٪") == zimankit.normalize("١٢٪", lang="ckb")
     assert zimankit.normalize("12%") == zimankit.normalize("12%", lang="kmr")
     assert zimankit.parse("١٢٪").lang == "ckb"
+
+
+@pytest.mark.parametrize("text", [
+    "pan(ǰ)šama-y ǰimʕa-ya āmā=w kawt-ē řā=w lwɛ=wa pay dagɛ",  # Oxford Handbook ch05 p. 154
+    "ba nāmo ʕalī=ū sārɛ، kuř=ū knāčēwa",  # ch05 p. 153
+])
+def test_lid_transcribed_gorani_is_not_sorani(text):
+    assert identify(text).lang == "und"
+
+
+def test_lid_zazaki_continuative_wo():
+    assert identify("o na=wo son-o").lang == "zza"  # Oxford Handbook ch06 p. 172
