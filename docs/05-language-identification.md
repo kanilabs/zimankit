@@ -64,6 +64,18 @@ The Oxford Handbook of Kurdish Linguistics (2026, ch. 1) groups Kurdish into six
 
 Southern Kurdish and Laki have no profile. On ten Handbook sentences (ch. 4, ch. 7), eight came out as `ckb` and one as `fas`. The book's diagnostics are the SK plural ‑gal, 2pl ئیوە *īwa* (Laki *homa*), Laki past agent clitics and the Laki reflexive *wiž*. These markers alone would collide with Central Kurdish and Persian, so they have not been added.
 
+<p align="center"><img src="../assets/maps/southern-kurdish-dialects.jpg" width="640" alt="Map of the Southern Kurdish dialect groups around Kermanshah and Ilam: SKZ, MAL, KOR, BAD, LAK-K, KOL and BIJ"></p>
+
+<p align="center"><sub><em>Approximate distribution of SK dialect groups (based on Fattah, 2000, and Belelli, 2019)</em>. Ch. 4, Masoud Mohammadirad and Gholamhosein Karimi-Doostan. Figure 4.1 of <em>The Oxford Handbook of Kurdish Linguistics</em> (OUP), reproduced unmodified under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>; see <a href="../assets/maps/README.md">assets/maps</a>.</sub></p>
+
+<p align="center"><img src="../assets/maps/laki-area.png" width="640" alt="Map of the speech zones of Laki, Laki-Kermanshahi, Southern Kurdish and Lori in western Iran"></p>
+
+<p align="center"><sub><em>The speech zones of Laki and neighbouring varieties</em>. Ch. 7, Sara Belelli; © 2023, map construction Salvatore Colella. Figure 7.1 of <em>The Oxford Handbook of Kurdish Linguistics</em> (OUP), reproduced unmodified under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>; see <a href="../assets/maps/README.md">assets/maps</a>.</sub></p>
+
+<p align="center"><img src="../assets/maps/zazaki-area.png" width="640" alt="Map of the area in eastern Turkey where Zazaki is spoken, around Tunceli, Bingöl, Elazığ and Diyarbakır"></p>
+
+<p align="center"><sub><em>Approximate speaker area of Zazakî</em>. Ch. 6, Mahîr Dogan and Ludwig Paul. Figure 6.1 of <em>The Oxford Handbook of Kurdish Linguistics</em> (OUP), reproduced unmodified under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>; see <a href="../assets/maps/README.md">assets/maps</a>.</sub></p>
+
 Gorani-Hawrami in Latin script exists mostly as scholarly transcription; the Handbook prints Gorani only that way (ch. 5, Table 5.1, p. 128). A Latin text in which at least two tokens, or a fifth of all tokens, carry a transcription-only letter (ā ē ī ō ū ǰ ʕ ɛ ħ đ ɣ ə) is returned as `und`, because no practical Kurdish orthography uses those letters. Before this rule, the letter ř made such text score as Latin-script Sorani with confidence 1.0.
 
 Any block in these varieties may still be accepted as `ckb` or `kmr`. For real coverage, use the fastText models of KurdishLID (Ahmadi et al. 2023, MIT licence), which were trained on 2,400 lines for each of the labels `ku`, `ckb`, `sdh`, `hac` and `zza`. The KurdishLexicography word lists are under CC BY-NC-SA 4.0 and cannot be copied into a GPL toolkit. Hassani & Medjedovic (2016) also show that Kurmanji and Sorani can be told apart from short texts.

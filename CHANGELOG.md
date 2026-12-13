@@ -13,6 +13,10 @@ Checked against *The Oxford Handbook of Kurdish Linguistics* (OUP 2026, open acc
 - **Kurmanji IPA for the dotted transcription letters**: `ṛ` is the trill /r/ (`keṛ` /kɛr/ *deaf* against `ker` /kɛɾ/), `ḷ` is /ɫ/, and `ṭ ṣ ẓ` are emphatic, `[tˤ sˤ zˤ]` in narrow mode (Handbook ch. 8). Before this change ṛ and the emphatics were dropped from the output.
 - **Zazaki language-ID words** from Handbook ch. 6, Table 6.11, kept only where they are absent from the Kurmanji word list (`çita`, `çiçî`, `nye`, `cinî`, `hawt`, `jew`, `dewe`, continuative `wo`).
 - **README: Kurdish and its varieties**, with the Handbook's speaker estimates for all six variety groups and what zimankit does with each, and the Handbook's Figure 1.1 map (CC BY 4.0, unmodified, with credit) in `assets/maps/`.
+- **Dialect maps** from the Handbook (Figures 2.1, 3.1, 4.1, 6.1, 7.1; CC BY-NC-ND 4.0, unmodified, with credit) in `assets/maps/`: Kurmanji and Sorani in [chapter 1](docs/01-overview.md), Southern Kurdish, Laki and Zazaki in [chapter 5](docs/05-language-identification.md). Figures 5.1 and 9.1 and the chapter 15 maps are left out, because they are third-party material ([assets/maps](assets/maps/README.md)).
+- **Sorani verb diagrams** from Handbook ch. 11 (Figures 11.1–11.3; CC BY-NC-ND 4.0) in `assets/figures/` and [chapter 10](docs/10-ckb-verbs.md): the bound morphemes, root-based trees for کردن, and the tense, aspect and mood paradigms.
+- **Website: Kurdish and its varieties**, a home-page section with Figure 1.1, the six variety groups, what zimankit does with each, and links to the maps.
+- **Rules for images** in [CONTRIBUTING.md](CONTRIBUTING.md#images-screenshots-and-figures): when to retake the screenshots, how to link images, and how to check and credit a figure. `tests/test_images.py` checks that every image the README, the docs and the site use exists, and that every map and figure has a credit.
 
 ### Fixed
 
@@ -20,6 +24,7 @@ Checked against *The Oxford Handbook of Kurdish Linguistics* (OUP 2026, open acc
 - **Docs example**: chapter 10 and the guide used `گرتمیان` for *they caught me* in agent-first order. The correct form is `گرتیانم`.
 - **Chapter 5** said zimankit has no rules for Gorani-Hawrami and Zazaki. It now lists what `lid.py` covers for each variety.
 - README counts: 374 478 Sorani forms, 507 034 Kurmanji forms, 640+ tests.
+- **Screenshots** in `assets/brand/screenshots/` retaken from the current site.
 
 ## [0.7.0] - 2026-12-10
 

@@ -21,7 +21,7 @@ git switch develop && git merge --no-ff feature/my-change
 
 1. `git switch -c release/X.Y.Z develop`
 2. Set `__version__` in `zimankit/__init__.py`, and move the `[Unreleased]` notes in `CHANGELOG.md` under a new `[X.Y.Z] - YYYY-MM-DD` heading.
-3. Check it: `python -m pytest -q && scripts/build_release.sh`
+3. Check it: `python -m pytest -q && scripts/build_release.sh`. Retake the screenshots too (see [Images, screenshots and figures](#images-screenshots-and-figures)), so the README and the site show the released version.
 4. Merge it into `main` with `--no-ff` and tag it there: `git tag -a vX.Y.Z -m "zimankit X.Y.Z"`
 5. Merge `main` back into `develop`, delete the release branch, and push `main`, `develop` and the tag.
 
@@ -75,3 +75,12 @@ Continuous integration builds the package and checks its metadata and classifier
 - The website lives in [`site/`](site/). Build and preview it with `scripts/build_site.sh && python3 -m http.server -d _site 8123`.
 - `uv run --no-project --with playwright python scripts/check_site.py` checks the built site in a browser at phone to desktop widths: errors, sideways scrolling, broken images, tap targets and the playground. Add `--shots assets/brand/screenshots` to retake the screenshots.
 - Site colours are tokens at the top of `site/css/site.css`; a test keeps text at 4.5:1 contrast in both themes. Icons are [Lucide](https://lucide.dev) (ISC, see `site/icons/LICENSE`). Fonts are hosted in `site/fonts/` under the Open Font License: Manrope for Latin text and Sahel for the Arabic-based script, with Estedad and Vazirmatn as choices for the reader.
+
+## Images, screenshots and figures
+
+- **Screenshots** in `assets/brand/screenshots/` come from the real site. Retake them after any change to `site/pages/`, `site/js/` or `site/css/`, and before every release: `scripts/build_site.sh && uv run --no-project --with playwright python scripts/check_site.py --shots assets/brand/screenshots`. Commit them in the same commit as the change, and look at a couple before committing.
+- **README images** use absolute `https://raw.githubusercontent.com/kanilabs/zimankit/main/...` links, because PyPI shows the README without the repository. The file must exist in the repository; a test checks this.
+- **Docs and site images** use relative paths: `../assets/...` from `docs/`, and `brand/...` or `maps/...` from `site/pages/` (the site build copies `assets/brand` and `assets/maps`; add a copy step in `scripts/build_site.py` before using another folder). A test checks that every referenced image exists.
+- **Figures from books and papers** go in `assets/maps/` (maps) or `assets/figures/` (other diagrams), unchanged: extract the embedded image itself (`pdfimages -j` or `-png`), never a re-drawn or cropped copy. Each file needs a row in that folder's `README.md` with its source, page, credit line and licence; a test checks that every image is listed.
+- **Check the licence before adding a figure.** A figure marked as third-party, reproduced "with permission", or "based on" such a figure is not covered by the book's licence: leave it out. Show the credit wherever the figure is shown (README, docs and site).
+- **NoDerivatives and NonCommercial figures** (such as CC BY-NC-ND) stay out of the PyPI package, the lexicon bundle and the Kaggle dataset; they live in the repository and on the website only, with their credit.
