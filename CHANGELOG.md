@@ -4,11 +4,13 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-13
+
 Checked against *The Oxford Handbook of Kurdish Linguistics* (OUP 2026, open access).
 
 ### Added
 
-- **Sorani existential person forms**: `نیم`, `نیت`, `نین`, `نیە`, `هەیت`, `هەین`, `هەن` are `VERB` with `existential=yes` and their person (Handbook ch. 3 §3.4.4.1). `هەم` is left out because it is also the conjunction هەم … هەم.
+- **Sorani existential person forms**: `نیم`, `نیت`, `نین`, `نیە`, `هەیت`, `هەین`, `هەن` are `VERB` with `existential=yes` and their person (Handbook ch. 3 §3.4.4.1). `هەم` is left out because it is also the conjunction هەم … هەم. They are the existential only standing alone: `هەنێک` stays *some* and `نیەکان` a noun, and the lexicon build does not take `هەین`, `هەن` or `نین` for infinitives.
 - **Sorani verbs سەرکەوتن and هەڵکەوتن** in the core verb table: `سەرکەوتم`, `سەردەکەوین`, `هەڵکەوت`, `سەرکەوتوو` (Handbook ch. 11).
 - **Kurmanji IPA for the dotted transcription letters**: `ṛ` is the trill /r/ (`keṛ` /kɛr/ *deaf* against `ker` /kɛɾ/), `ḷ` is /ɫ/, and `ṭ ṣ ẓ` are emphatic, `[tˤ sˤ zˤ]` in narrow mode (Handbook ch. 8). Before this change ṛ and the emphatics were dropped from the output.
 - **Zazaki language-ID words** from Handbook ch. 6, Table 6.11, kept only where they are absent from the Kurmanji word list (`çita`, `çiçî`, `nye`, `cinî`, `hawt`, `jew`, `dewe`, continuative `wo`).
@@ -23,7 +25,7 @@ Checked against *The Oxford Handbook of Kurdish Linguistics* (OUP 2026, open acc
 - **Language ID**: Latin text written in scholarly transcription (ā ē ū ǰ ʕ ɛ …), which is how the Handbook prints Gorani, is now `und`. It used to be scored as Latin-script Sorani with confidence 1.0.
 - **Docs example**: chapter 10 and the guide used `گرتمیان` for *they caught me* in agent-first order. The correct form is `گرتیانم`.
 - **Chapter 5** said zimankit has no rules for Gorani-Hawrami and Zazaki. It now lists what `lid.py` covers for each variety.
-- README counts: 374 478 Sorani forms, 507 034 Kurmanji forms, 640+ tests.
+- README counts: 374 494 Sorani forms, 507 034 Kurmanji forms, 650+ tests.
 - **Screenshots** in `assets/brand/screenshots/` retaken from the current site.
 
 ## [0.7.0] - 2026-12-10
@@ -223,7 +225,8 @@ The first release.
 - **Releases**: wheel, sdist, a Debian package and source archives, built by `scripts/build_release.sh` and published by GitHub Actions when a version tag is pushed. Continuous integration runs the tests on Python 3.11 to 3.13.
 - **Website**: <https://kanilabs.github.io/zimankit/> has the guide, the story of the logo, the brand kit and a live playground that runs zimankit in the browser.
 
-[Unreleased]: https://github.com/kanilabs/zimankit/compare/v0.7.0...develop
+[Unreleased]: https://github.com/kanilabs/zimankit/compare/v0.7.1...develop
+[0.7.1]: https://github.com/kanilabs/zimankit/compare/v0.7.0...v0.7.1
 [0.7.0]: https://github.com/kanilabs/zimankit/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/kanilabs/zimankit/compare/v0.5.1...v0.6.0
 [0.5.1]: https://github.com/kanilabs/zimankit/compare/v0.5.0...v0.5.1

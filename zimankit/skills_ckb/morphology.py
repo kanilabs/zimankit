@@ -152,6 +152,9 @@ PROCLITICS = (("لە", "PREP.LE"), ("بە", "PREP.BE"), ("بۆ", "PREP.BO"))
 DERIV_PREFIXES = (("بێ", "PRIV"), ("نا", "NEG"), ("هاو", "CO"))  # بێکار, نادیار, هاوکار
 INTERFIXES = ("ەو", "او", "بە", "ە", "و", "")  # compound linkers: گوڵ+ە+گەنم, دەم+و+چاو
 FULL_SCORE_WORDS = frozenset({"تر", "دیکە", "برا"})  # they inflect like any other word: تریش, دیکەوە, براکەم
+# هەیە and نییە are the existential in running text. Its person forms (هەن, نیم, نیە …) are a verb only
+# standing alone: هەنێک, نیەکان and بە+هەن are read as if the person forms were not listed.
+BASE_EXISTENTIALS = frozenset({"هەیە", "نییە"})
 # Nouns whose final ی belongs to the stem: never stem + ezafe or clitic ی (قوتابی هات, not قوتاب+ی).
 # Their ezafe is written یی: قوتابیی باش.  Without a lexicon these must be listed.
 I_STEMS = frozenset({"قوتابی", "ماسی", "چای", "برسی", "کوردی", "کورسی", "زەوی", "ئاشتی", "دیاری"})
@@ -189,6 +192,12 @@ def function_words() -> dict[str, tuple[str, dict[str, str]]]:
         feats = dict(kv.split("=", 1) for kv in cols[2].split("|") if "=" in kv)
         out.setdefault(cols[0], (cols[1], feats))
     return out
+
+
+def existential_person_forms() -> frozenset[str]:
+    """هەیت, هەین, هەن, نیم, نیت, نین, نیە: a verb only standing alone, and never an infinitive."""
+    return frozenset(w for w, (_, f) in function_words().items()
+                     if f.get("existential") == "yes" and w not in BASE_EXISTENTIALS)
 
 
 def _ends_with_vowel(stem: str) -> bool:
@@ -341,6 +350,7 @@ class CkbAnalyzer:
         self.lexicon = lexicon or EmptyLexicon()
         self.verbs = verbs or default_index()
         self.fw = function_words()
+        self.bare_fw = existential_person_forms()
 
     # -- scoring ----------------------------------------------------------
     def _ordinal(self, stem: str) -> bool:
@@ -376,93 +386,109 @@ class CkbAnalyzer:
         _peel(word, 0, [], cands)
         results = []
         for stem, segs in cands:
-            score = self._stem_score(stem)
-            if segs and segs[0][0] == "ی" and stem + "ی" in I_STEMS:
-                continue  # قوتابی is a stem: قوتاب+ی is never the reading, not even before a modifier
-            if any(af.after == "Y" and (k or not self._known(stem)) for k, (_, _, af) in enumerate(segs)):
-                continue  # the unwritten glide (کوردیە) only right on a known ی-word: not بار+زانی+ە, سۆز+ان+ی+ە
-            if prefix and any(af.after == "ADJ" for _, _, af in segs):
-                continue  # باش+ن "they are good" takes no preposition: بەتاڵن is بەتاڵ+ن, not بە+تاڵ+ن
-            feats: dict[str, str] = {}
-            pos_hint = None
-            prev_slot = None
-            for form, tag, af in segs:
-                score -= 0.4 + (0.5 if len(form) == 1 and stem not in self.lexicon else 0.0)
-                # Long affixes are rarely accidental string matches.
-                score += 0.9 if len(form) >= 3 else 0.4 if len(form) == 2 else 0.0
-                if len(form) == 1 and prev_slot == "NUMDEF":
-                    score += 0.6  # ەکە+م, ەکان+ی: enclitic after a definite suffix
-                prev_slot = next(n for n, afs in SLOTS if af in afs)
-                if af.tag in ("NISBA", "ABST", "ADVZ", "SCIENCE", "DIM") and stem not in self.lexicon:
-                    score -= 1.5
-                if af.form in ("گەر", "چی", "وان", "ساز", "مەند", "ناک", "خانە") and stem not in self.lexicon:
-                    score -= 3.0  # short and easily accidental
-                if af.tag in ("AGENT", "POSSR", "DIM", "SCIENCE", "PLACE") and af.form != "کار" and af.form != "دار" and len(stem) < 3:
-                    score -= 12.0  # سە+یلە+م is not a diminutive
-                if af.form in ("ێکە", "ێکان") and stem + "ی" not in self.lexicon:
-                    score -= 12.0  # پیاوێکە is پیاو+ێک+ە
-                if af.tag in DERIVED_TAGS and stem in self.fw:
-                    score -= 6.0  # بێ+کار is the prefix, not a preposition with an agent suffix
-                inner = stem + "".join(s[0] for s in segs[: segs.index((form, tag, af)) + 1])
-                if prev_slot in ("DERIV", "PL0") and inner in self.lexicon:
-                    score -= 3.0  # a listed word stays whole: کوردستان+ە, not کورد+ستان+ە
-                if inner in self.fw and stem not in self.fw:
-                    score -= 3.0  # هەندێک+یش, not هەند+ێک+یش
-                if af.form in ("ێ", "ەک"):
-                    score -= 1.5 if stem in self.lexicon else 3.5  # short and easily accidental: لە+سێ, not لەس+ێ
-                if af.form == "ەک" and af is not segs[-1][2]:
-                    score -= 6.0  # final only: سەرەک+ی, not سەر+ەک+ی
-                if af.form == "یی" and stem.endswith("ا"):
-                    score -= 12.0  # after ا it is ایی or a listed word: کۆتایی; یی follows ە ۆ ێ: سنەیی, شنۆیی
-                if af.form == "ایی" and "ADJ" not in self.lexicon.pos_of(stem):
-                    score -= 12.0  # ڕەش+ایی, not کۆت+ایی
-                if af.tag == "ORD" and not (af is segs[0][2] and self._ordinal(stem)):
-                    score -= 12.0  # ین makes the attributive ordinal only: شەشەمین ساڵ
-                if af.tag == "PL.GEL" and stem in self.fw:
-                    score -= 6.0  # a typo for لەگەڵ, not لە+گەل
-                k = segs.index((form, tag, af))
-                if (af.form == "ان" and af.tag == "PL" and k + 1 < len(segs) and segs[k + 1][1] in ("1PL", "2PL", "3PL", "1SG", "2SG", "3SG")
-                        and len(stem) >= 2 and not _ends_with_vowel(stem) and stem not in self.fw
-                        and stem not in COMMON_ADJECTIVES and stem + "ان" not in self.verbs.verbs):
-                    # not on گوزەران, وەرگێڕان (verbal nouns), تاڵان, nor on خۆمان, ئەوان
-                    score += 0.1  # plural and possessor stack: دۆست+ان+تان, ژن+ان+مان
-                if af.features and dict(af.features).get("spelling") == "informal":
-                    score -= 1.0  # ranked below a listed or standard reading
-                if af.tag in ("E", "PL+E") and (word in self.lexicon or word in self.fw):
-                    score -= 3.0  # a listed word stays whole
-                if af.tag == "E" and segs.index((form, tag, af)) > 0 and segs[segs.index((form, tag, af)) - 1][0] == "یەک":
-                    score -= 0.5  # مامۆستایەکە reads first as the definite allomorph یەکە (Rêzman sample, the -کە / -یەکە section)
-                if af.form in ("ەکە", "ەکان") and len(stem) > 2 and stem[-1] == "ی" and stem[-2] in "اۆێوە":
-                    if stem not in self.lexicon:
-                        score -= 0.2  # unlisted مامۆستای+ەکە: the glide reading مامۆستا+یەکە comes first
-                    elif stem[:-1] in self.lexicon:
-                        score -= 0.5  # نامەی (an ezafe form listed from corpora) loses to نامە+یەکە
-                if af.tag.startswith("VOC"):
-                    # only on a listed word, alone: کچ+ینە, but not شیرینە (listed); ێ stays behind the indefinite
-                    if stem not in self.lexicon or len(segs) > 1:
-                        score -= 12.0
-                    elif af.tag == "VOC.PL" and self._not_plural_vocative(word, stem):
-                        score -= 12.0
-                    score -= 0.2 if af.tag == "VOC" else 3.0  # ینە is rare in running text: ranked low, still returned
-                if (af.tag == "E" or af.tag.startswith("COP")) and (self.verbs.lookup(word) or self.verbs.lookup(word[: -len(form)])):
-                    score -= 12.0  # a verb is a verb: بووە, کردە, نیشاندام
-                feats.update(dict(af.features))
-                pos_hint = pos_hint or af.pos_hint
-            # the listed word behind a changed stem: ماس+ێکە is ماسی, پەنجەر+ان is پەنجەرە
-            if any(f in ("ێکە", "ێکان") for f, _, _ in segs) and stem + "ی" in self.lexicon:
-                stem += "ی"
-            elif stem + "ە" in self.lexicon and any(t == "PL" for _, t, _ in segs):
-                gain = self._stem_score(stem + "ە") - self._stem_score(stem)
+            if stem in self.bare_fw and (segs or prefix):
+                results.extend(self._without_fw(stem, lambda: self._nominal_one(word, prefix, stem, segs)))
+                continue
+            results.extend(self._nominal_one(word, prefix, stem, segs))
+        return results
+
+    def _without_fw(self, stem: str, fn):
+        """Run fn with stem not listed as a function word."""
+        entry = self.fw.pop(stem)
+        try:
+            return fn()
+        finally:
+            self.fw[stem] = entry
+
+    def _nominal_one(self, word: str, prefix: list[tuple[str, str]], stem: str, segs: list) -> list[Analysis]:
+        results: list[Analysis] = []
+        score = self._stem_score(stem)
+        if segs and segs[0][0] == "ی" and stem + "ی" in I_STEMS:
+            return results  # قوتابی is a stem: قوتاب+ی is never the reading, not even before a modifier
+        if any(af.after == "Y" and (k or not self._known(stem)) for k, (_, _, af) in enumerate(segs)):
+            return results  # the unwritten glide (کوردیە) only right on a known ی-word: not بار+زانی+ە, سۆز+ان+ی+ە
+        if prefix and any(af.after == "ADJ" for _, _, af in segs):
+            return results  # باش+ن "they are good" takes no preposition: بەتاڵن is بەتاڵ+ن, not بە+تاڵ+ن
+        feats: dict[str, str] = {}
+        pos_hint = None
+        prev_slot = None
+        for form, tag, af in segs:
+            score -= 0.4 + (0.5 if len(form) == 1 and stem not in self.lexicon else 0.0)
+            # Long affixes are rarely accidental string matches.
+            score += 0.9 if len(form) >= 3 else 0.4 if len(form) == 2 else 0.0
+            if len(form) == 1 and prev_slot == "NUMDEF":
+                score += 0.6  # ەکە+م, ەکان+ی: enclitic after a definite suffix
+            prev_slot = next(n for n, afs in SLOTS if af in afs)
+            if af.tag in ("NISBA", "ABST", "ADVZ", "SCIENCE", "DIM") and stem not in self.lexicon:
+                score -= 1.5
+            if af.form in ("گەر", "چی", "وان", "ساز", "مەند", "ناک", "خانە") and stem not in self.lexicon:
+                score -= 3.0  # short and easily accidental
+            if af.tag in ("AGENT", "POSSR", "DIM", "SCIENCE", "PLACE") and af.form != "کار" and af.form != "دار" and len(stem) < 3:
+                score -= 12.0  # سە+یلە+م is not a diminutive
+            if af.form in ("ێکە", "ێکان") and stem + "ی" not in self.lexicon:
+                score -= 12.0  # پیاوێکە is پیاو+ێک+ە
+            if af.tag in DERIVED_TAGS and stem in self.fw:
+                score -= 6.0  # بێ+کار is the prefix, not a preposition with an agent suffix
+            inner = stem + "".join(s[0] for s in segs[: segs.index((form, tag, af)) + 1])
+            if prev_slot in ("DERIV", "PL0") and inner in self.lexicon:
+                score -= 3.0  # a listed word stays whole: کوردستان+ە, not کورد+ستان+ە
+            if inner in self.fw and stem not in self.fw:
+                score -= 3.0  # هەندێک+یش, not هەند+ێک+یش
+            if af.form in ("ێ", "ەک"):
+                score -= 1.5 if stem in self.lexicon else 3.5  # short and easily accidental: لە+سێ, not لەس+ێ
+            if af.form == "ەک" and af is not segs[-1][2]:
+                score -= 6.0  # final only: سەرەک+ی, not سەر+ەک+ی
+            if af.form == "یی" and stem.endswith("ا"):
+                score -= 12.0  # after ا it is ایی or a listed word: کۆتایی; یی follows ە ۆ ێ: سنەیی, شنۆیی
+            if af.form == "ایی" and "ADJ" not in self.lexicon.pos_of(stem):
+                score -= 12.0  # ڕەش+ایی, not کۆت+ایی
+            if af.tag == "ORD" and not (af is segs[0][2] and self._ordinal(stem)):
+                score -= 12.0  # ین makes the attributive ordinal only: شەشەمین ساڵ
+            if af.tag == "PL.GEL" and stem in self.fw:
+                score -= 6.0  # a typo for لەگەڵ, not لە+گەل
+            k = segs.index((form, tag, af))
+            if (af.form == "ان" and af.tag == "PL" and k + 1 < len(segs) and segs[k + 1][1] in ("1PL", "2PL", "3PL", "1SG", "2SG", "3SG")
+                    and len(stem) >= 2 and not _ends_with_vowel(stem) and stem not in self.fw
+                    and stem not in COMMON_ADJECTIVES and stem + "ان" not in self.verbs.verbs):
+                # not on گوزەران, وەرگێڕان (verbal nouns), تاڵان, nor on خۆمان, ئەوان
+                score += 0.1  # plural and possessor stack: دۆست+ان+تان, ژن+ان+مان
+            if af.features and dict(af.features).get("spelling") == "informal":
+                score -= 1.0  # ranked below a listed or standard reading
+            if af.tag in ("E", "PL+E") and (word in self.lexicon or word in self.fw):
+                score -= 3.0  # a listed word stays whole
+            if af.tag == "E" and segs.index((form, tag, af)) > 0 and segs[segs.index((form, tag, af)) - 1][0] == "یەک":
+                score -= 0.5  # مامۆستایەکە reads first as the definite allomorph یەکە (Rêzman sample, the -کە / -یەکە section)
+            if af.form in ("ەکە", "ەکان") and len(stem) > 2 and stem[-1] == "ی" and stem[-2] in "اۆێوە":
                 if stem not in self.lexicon:
-                    score += gain
-                    stem += "ە"
-                elif (any(f == "ان" and t == "PL" for f, t, _ in segs) and not _ends_with_vowel(stem)
-                      and stem not in self.fw and stem + "ان" not in self.lexicon and word not in self.lexicon and not self.verbs.lookup(word)):
-                    # both listed: پەنجەر+ان or پەنجەرە with ە dropped; the commoner word wins (پەنجەرە, but شار).
-                    # Not after a vowel (خۆیان), not for a verb (نامان, دایان), and not when the plural or the
-                    # whole word is listed (پلان, کێشان, کۆبانی).
-                    results.append(self._nominal_result(word, prefix, stem + "ە", segs, dict(feats), pos_hint, score + gain - 0.3))
-            results.append(self._nominal_result(word, prefix, stem, segs, feats, pos_hint, score))
+                    score -= 0.2  # unlisted مامۆستای+ەکە: the glide reading مامۆستا+یەکە comes first
+                elif stem[:-1] in self.lexicon:
+                    score -= 0.5  # نامەی (an ezafe form listed from corpora) loses to نامە+یەکە
+            if af.tag.startswith("VOC"):
+                # only on a listed word, alone: کچ+ینە, but not شیرینە (listed); ێ stays behind the indefinite
+                if stem not in self.lexicon or len(segs) > 1:
+                    score -= 12.0
+                elif af.tag == "VOC.PL" and self._not_plural_vocative(word, stem):
+                    score -= 12.0
+                score -= 0.2 if af.tag == "VOC" else 3.0  # ینە is rare in running text: ranked low, still returned
+            if (af.tag == "E" or af.tag.startswith("COP")) and (self.verbs.lookup(word) or self.verbs.lookup(word[: -len(form)])):
+                score -= 12.0  # a verb is a verb: بووە, کردە, نیشاندام
+            feats.update(dict(af.features))
+            pos_hint = pos_hint or af.pos_hint
+        # the listed word behind a changed stem: ماس+ێکە is ماسی, پەنجەر+ان is پەنجەرە
+        if any(f in ("ێکە", "ێکان") for f, _, _ in segs) and stem + "ی" in self.lexicon:
+            stem += "ی"
+        elif stem + "ە" in self.lexicon and any(t == "PL" for _, t, _ in segs):
+            gain = self._stem_score(stem + "ە") - self._stem_score(stem)
+            if stem not in self.lexicon:
+                score += gain
+                stem += "ە"
+            elif (any(f == "ان" and t == "PL" for f, t, _ in segs) and not _ends_with_vowel(stem)
+                  and stem not in self.fw and stem + "ان" not in self.lexicon and word not in self.lexicon and not self.verbs.lookup(word)):
+                # both listed: پەنجەر+ان or پەنجەرە with ە dropped; the commoner word wins (پەنجەرە, but شار).
+                # Not after a vowel (خۆیان), not for a verb (نامان, دایان), and not when the plural or the
+                # whole word is listed (پلان, کێشان, کۆبانی).
+                results.append(self._nominal_result(word, prefix, stem + "ە", segs, dict(feats), pos_hint, score + gain - 0.3))
+        results.append(self._nominal_result(word, prefix, stem, segs, feats, pos_hint, score))
         return results
 
     def _not_plural_vocative(self, word: str, stem: str) -> bool:
