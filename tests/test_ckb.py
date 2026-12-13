@@ -737,6 +737,15 @@ def test_existential_person_forms(word, feats):
     assert all(best.features.get(k) == v for k, v in feats.items())
 
 
+@pytest.mark.parametrize("word", ["هەنێک", "هەنێکیان", "نیەکان", "هەیتێکی", "بەهەن", "هەینیان"])
+def test_existential_person_forms_stand_alone(word):
+    # a suffix or a preposition on هەن, نیە … is not the existential: هەنێک is "some", not هەن+ێک
+    lex = SimpleLexicon(freqs={"هەن": 50, "نیە": 50})
+    lex.add("هەن", "ADV")
+    lex.add("نیە", "ADJ")
+    assert all(a.pos != "VERB" for a in CkbAnalyzer(lex).analyze(word))
+
+
 @pytest.mark.parametrize("word, lemma, tense", [
     ("سەرکەوتم", "سەرکەوتن", "past"),  # Oxford Handbook ch11 Rule 4, p. 318
     ("سەردەکەوین", "سەرکەوتن", "present"),
@@ -745,3 +754,12 @@ def test_existential_person_forms(word, feats):
 def test_preverb_kewtin_verbs(word, lemma, tense):
     best = CkbAnalyzer(SimpleLexicon()).best(word)
     assert (best.pos, best.lemma, best.features.get("tense")) == ("VERB", lemma, tense)
+
+
+def test_function_word_verbs_get_no_paradigm():
+    # هەین, هەن, نین end in ن like an infinitive; a paradigm for them read دەهاتە and ناهات as هەین
+    from zimankit.lexicon.builder import Dialect, Lemma, lexicon_verbs
+    d = Dialect("ckb")
+    lemmas = {w: Lemma(w, {"VERB"}) for w in ("هەین", "هەن", "نین", "گەیاندن")}
+    verbs = lexicon_verbs(lemmas, [], d)
+    assert [v.infinitive for v in verbs] == ["گەیاندن"]

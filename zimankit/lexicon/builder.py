@@ -93,6 +93,7 @@ class Dialect:
             self.verbs = verbs
             self.Analyzer = morphology.CkbAnalyzer
             self.fw = morphology.function_words()
+            self.not_infinitives = morphology.existential_person_forms()
         else:
             from ..skills_kmr import morphology, orthography, phonology_ipa, translit, verbs
 
@@ -103,6 +104,7 @@ class Dialect:
             self.verbs = verbs
             self.Analyzer = morphology.KmrAnalyzer
             self.fw = morphology.function_words()
+            self.not_infinitives = frozenset()
 
 
 # ---------------------------------------------------------------------------
@@ -244,6 +246,20 @@ def _propn_display(w: str, lemmas: dict[str, Lemma]) -> str:
 # ---------------------------------------------------------------------------
 
 
+def lexicon_verbs(lemmas: dict[str, Lemma], core: list, d: Dialect) -> list:
+    """The verb index: core verbs and every verb lemma we know."""
+    known = {v.infinitive: v for v in core}  # preverb rows too: هەڵسانەوە is built on هەڵسان
+    verbs = list(core)
+    for w, e in lemmas.items():
+        # the existential هەین, هەن, نین end in ن but are not infinitives: هەین would get a paradigm (دەهاتە)
+        if "VERB" in e.pos and w not in known and w not in d.not_infinitives:
+            tr = None if e.transitivity is None else e.transitivity == "transitive"
+            v = d.verbs.make_verb(w, tr, e.present_stem, "lexicon", known)
+            if v is not None:
+                verbs.append(v)
+    return verbs
+
+
 def build(cfg: Config, lang: str) -> dict:
     t0 = time.time()
     d = Dialect(lang)
@@ -280,16 +296,7 @@ def build(cfg: Config, lang: str) -> dict:
                 e.pos.add(pos)
             e.sources |= dtags
 
-    # verb index: core verbs + every verb lemma we know
-    known = {v.infinitive: v for v in core}  # preverb rows too: هەڵسانەوە is built on هەڵسان
-    verbs = list(core)
-    for w, e in lemmas.items():
-        if "VERB" in e.pos and w not in known:
-            tr = None if e.transitivity is None else e.transitivity == "transitive"
-            v = d.verbs.make_verb(w, tr, e.present_stem, "lexicon", known)
-            if v is not None:
-                verbs.append(v)
-    index = d.verbs.FormIndex(verbs)
+    index = d.verbs.FormIndex(lexicon_verbs(lemmas, core, d))
     _log(f"[{lang}] verbs={len(index.verbs)} verb forms={len(index)}")
 
     lex = SimpleLexicon(freqs=counts)
