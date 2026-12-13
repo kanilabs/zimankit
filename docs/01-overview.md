@@ -13,6 +13,8 @@ zimankit turns raw Kurdish data (compiled dictionaries, offline wiki dumps, plai
 | `ckb` | Central Kurdish (Sorani) | Arabic-based, 34 letters | no grammatical gender, suffixed definiteness (`-eke`), pronominal enclitics, unwritten short vowel (*bizroke*) |
 | `kmr` | Northern Kurdish (Kurmanji) | Hawar Latin, 31 letters | masculine/feminine gender, direct/oblique case, ezafe, split ergativity |
 
+These are two of the six variety groups in the *Oxford Handbook of Kurdish Linguistics* (2026); the others are Southern Kurdish, Laki, Gorani-Hawrami and Zazaki. The README lists [speaker estimates for each](../README.md#kurdish-and-its-varieties), and [chapter 5](05-language-identification.md#other-kurdish-varieties) explains what language identification does with each one.
+
 ## Design principles
 
 1. **One source of truth per rule.** Alphabets, character maps, suffix inventories and verb paradigms are tables in code. Documentation, `grammar_rules_<lang>.json`, the regex cookbook and the cross-language examples are derived from them.

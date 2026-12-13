@@ -137,4 +137,6 @@ Every verb below is conjugated in full on its own page: all tenses, moods, negat
 | [**لێستن**](lestin.md) | lêstin | to lick | transitive | دەلێسم | لێستی |
 | [**هەڵکردن**](hellkirdin.md) | hellkirdin | to light, to switch on; to put up with | transitive | هەڵدەکەم | هەڵی کرد |
 | [**هەڵکشان**](hellkisan.md) | hellkişan | to climb, to rise | intransitive | هەڵدەکشێم | هەڵکشا |
+| [**سەرکەوتن**](serkewtin.md) | serkewtin | to succeed, to climb up | intransitive | سەر دەکەوم | سەر کەوت |
+| [**هەڵکەوتن**](hellkewtin.md) | hellkewtin | to happen, to occur | intransitive | هەڵدەکەوم | هەڵکەوت |
 <!-- /gen -->

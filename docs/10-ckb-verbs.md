@@ -135,7 +135,7 @@ The 2pl/3pl object ending ن with a following ی (ناردنی *he sent you (pl)
 ```python
 from zimankit import analyze, parse
 from zimankit.skills_ckb.morphology import CkbAnalyzer
-analyze("گرتمیان", person_order="agent_first")   # 1sg agent, 3pl object
+analyze("گرتیانم", person_order="agent_first")   # 3pl agent, 1sg object: they caught me
 CkbAnalyzer(person_order="agent_last").best("گرتمی")
 parse("گرتیانم.", person_order="agent_first")
 ```

@@ -720,3 +720,28 @@ def test_plural_stack_not_on_an_stems():
     assert an.best("ژنانمان").segmentation == "ژن+ان+مان"
     assert an.best("تاڵانیان").segmentation == "تاڵان+یان"  # loot, not the plural of تاڵ
     assert an.best("سۆزانیە").segmentation == "سۆزانی+ە"  # the known ی-word, not سۆز+ان+ی+ە
+
+
+@pytest.mark.parametrize("word, feats", [
+    ("نیم", {"polarity": "neg", "person": "1sg"}),
+    ("نیت", {"polarity": "neg", "person": "2sg"}),
+    ("نین", {"polarity": "neg", "number": "pl"}),
+    ("نیە", {"polarity": "neg"}),
+    ("هەین", {"polarity": "pos", "person": "1pl"}),
+    ("هەن", {"polarity": "pos", "number": "pl"}),
+])
+def test_existential_person_forms(word, feats):
+    # Oxford Handbook of Kurdish Linguistics ch03 §3.4.4.1, p. 70: he-/nî- take the copular endings
+    best = CkbAnalyzer(SimpleLexicon()).best(word)
+    assert best.pos == "VERB" and best.features.get("existential") == "yes"
+    assert all(best.features.get(k) == v for k, v in feats.items())
+
+
+@pytest.mark.parametrize("word, lemma, tense", [
+    ("سەرکەوتم", "سەرکەوتن", "past"),  # Oxford Handbook ch11 Rule 4, p. 318
+    ("سەردەکەوین", "سەرکەوتن", "present"),
+    ("هەڵکەوت", "هەڵکەوتن", "past"),  # Oxford Handbook ch11 Table 11.11, p. 322
+])
+def test_preverb_kewtin_verbs(word, lemma, tense):
+    best = CkbAnalyzer(SimpleLexicon()).best(word)
+    assert (best.pos, best.lemma, best.features.get("tense")) == ("VERB", lemma, tense)

@@ -4,6 +4,23 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+Checked against *The Oxford Handbook of Kurdish Linguistics* (OUP 2026, open access).
+
+### Added
+
+- **Sorani existential person forms**: `نیم`, `نیت`, `نین`, `نیە`, `هەیت`, `هەین`, `هەن` are `VERB` with `existential=yes` and their person (Handbook ch. 3 §3.4.4.1). `هەم` is left out because it is also the conjunction هەم … هەم.
+- **Sorani verbs سەرکەوتن and هەڵکەوتن** in the core verb table: `سەرکەوتم`, `سەردەکەوین`, `هەڵکەوت`, `سەرکەوتوو` (Handbook ch. 11).
+- **Kurmanji IPA for the dotted transcription letters**: `ṛ` is the trill /r/ (`keṛ` /kɛr/ *deaf* against `ker` /kɛɾ/), `ḷ` is /ɫ/, and `ṭ ṣ ẓ` are emphatic, `[tˤ sˤ zˤ]` in narrow mode (Handbook ch. 8). Before this change ṛ and the emphatics were dropped from the output.
+- **Zazaki language-ID words** from Handbook ch. 6, Table 6.11, kept only where they are absent from the Kurmanji word list (`çita`, `çiçî`, `nye`, `cinî`, `hawt`, `jew`, `dewe`, continuative `wo`).
+- **README: Kurdish and its varieties**, with the Handbook's speaker estimates for all six variety groups and what zimankit does with each, and the Handbook's Figure 1.1 map (CC BY 4.0, unmodified, with credit) in `assets/maps/`.
+
+### Fixed
+
+- **Language ID**: Latin text written in scholarly transcription (ā ē ū ǰ ʕ ɛ …), which is how the Handbook prints Gorani, is now `und`. It used to be scored as Latin-script Sorani with confidence 1.0.
+- **Docs example**: chapter 10 and the guide used `گرتمیان` for *they caught me* in agent-first order. The correct form is `گرتیانم`.
+- **Chapter 5** said zimankit has no rules for Gorani-Hawrami and Zazaki. It now lists what `lid.py` covers for each variety.
+- README counts: 374 478 Sorani forms, 507 034 Kurmanji forms, 640+ tests.
+
 ## [0.7.0] - 2026-12-10
 
 ### Added

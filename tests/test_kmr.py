@@ -255,3 +255,14 @@ def test_pronoun_with_future_e(word, person):
     # Ibrahim Osman, Rêzimana Kurdî p. 102: "Ezê biçim deştê"; ê is the future, not the oblique ending
     best = KmrAnalyzer(SimpleLexicon()).best(word)
     assert (best.pos, best.features.get("person"), best.features.get("case"), best.features.get("tense")) == ("PRON", person, "dir", "fut")
+
+
+@pytest.mark.parametrize("word, broad, narrow", [
+    ("kiṛî", "kɪriː", "kʰɪriː"),  # dark ṛ is the trill, like rr (Oxford Handbook ch08, p. 229-234)
+    ("keṛ", "kɛr", "kʰɛr"),
+    ("zeḷam", "zɛɫaːm", "zɛɫaːm"),  # dark ḷ
+    ("ṭarî", "taːɾiː", "tˤaːɾiː"),  # emphatic, pharyngealised only in narrow mode
+])
+def test_dotted_transcription_letters(word, broad, narrow):
+    assert to_ipa(word) == broad
+    assert to_ipa(word, KmrG2POptions(narrow=True)) == narrow

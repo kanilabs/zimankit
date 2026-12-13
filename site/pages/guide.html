@@ -71,7 +71,7 @@
 
 <span class="p">$</span> zimankit parse "گرتمیان." --person-order agent_last</pre>
 <pre>from zimankit import analyze, parse
-analyze("گرتمیان", person_order="agent_first")[0].gloss   <span class="c"># 'VERB+A.1SG+P.3PL'</span>
+analyze("گرتیانم", person_order="agent_first")[0].gloss   <span class="c"># 'VERB+A.3PL+P.1SG'</span>
 parse("گرتمیان.", person_order="agent_last")</pre>
 <p>In the <a href="playground.html">playground</a>, pick <em>Person-marker order</em> under the Sentence and Analyze tools; your choice is remembered in this browser. The reading's <code>order</code> feature says which order it used, and the gloss shows the agent as <code>A.</code> and the object as <code>P.</code>. <a href="https://github.com/kanilabs/zimankit/blob/main/docs/10-ckb-verbs.md#two-person-markers-on-one-verb">Chapter 10</a> and the tutorial lesson <a href="https://github.com/kanilabs/zimankit/blob/main/docs/tutorials/ckb/3-advanced/22-clitic-placement.md">Clitic placement</a> give all the forms.</p>
 
