@@ -69,15 +69,15 @@ python run_pipeline.py --langs kmr --force     # recompute everything for one va
 |---|---|---|
 | corpus tokens after LID | 98.9 M | 43.4 M |
 | corpus types | 2.12 M | 0.57 M |
-| lexicon / dictionary lemmas | 76 902 | 122 729 |
+| lexicon / dictionary lemmas | 76 905 | 122 735 |
 | lexicon declension forms | — | 387 582 |
-| verbs in the paradigm index | 7 041 | 6 317 |
-| **accepted forms** | **329 190** | **506 407** |
-| **accepted lemmas** | **≈ 100 800** | **≈ 122 100** |
-| spelling variants mapped | 24 924 | — |
-| IPA vs. reference transcriptions | 0.965 (n = 178) | 0.978 (n = 18 473) |
+| verbs in the paradigm index | 7 045 | 6 317 |
+| **accepted forms** | **374 494** | **507 034** |
+| **accepted lemmas** | **95 165** | **122 023** |
+| spelling variants mapped | 23 741 | — |
+| IPA vs. reference transcriptions | 0.970 (n = 178) | 0.978 (n = 18 476) |
 
-Largest rejection reasons — ckb: unknown rare stems (342 k), Arabic-only letters (4.9 k); kmr: unknown rare stems (60 k), rare proper nouns (33 k), non-Hawar characters (9.4 k, mostly scraped JavaScript and English).
+Largest rejection reasons — ckb: unknown rare stems (300 k), Arabic-only letters (4.9 k); kmr: unknown rare stems (59 k), rare proper nouns (33 k), non-Hawar characters (9.4 k, mostly scraped JavaScript and English).
 
 ## Real rows
 

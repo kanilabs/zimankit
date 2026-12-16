@@ -36,7 +36,7 @@ These are two of the six variety groups in the *Oxford Handbook of Kurdish Lingu
 
 ```
 zimankit/
-├── run_pipeline.py              orchestration: lexicon → dictionaries → corpus → build → rules
+├── run_pipeline.py              orchestration: lexicon → dictionaries → corpus → build → rules → export (→ bundle)
 ├── config/
 │   ├── pipeline.toml            thresholds (committed)
 │   ├── sources.example.toml     source format (committed)
@@ -44,14 +44,21 @@ zimankit/
 ├── zimankit/
 │   ├── cli.py                   `python -m zimankit <command>`
 │   ├── dependency.py            sentence structure: head and relation of each word
+│   ├── conllu.py                CoNLL-U output, with UD split clitics
+│   ├── config.py                reads config/*.toml
 │   ├── rules.py                 grammar_rules_<lang>.json exporter
 │   ├── tools/                   mdx_extractor.py, zim_cleaner.py
 │   ├── shared_utils/            unicode_tables, normalizer, tokenizer, lid, phonology_core, text_helpers, schema
-│   ├── skills_ckb/              orthography, phonology_ipa, morphology, verbs, config.toml
+│   ├── skills_ckb/              orthography, phonology_ipa, morphology, verbs, syntax, config.toml
 │   ├── skills_kmr/              orthography, phonology_ipa, morphology, verbs, syntax, translit, config.toml
-│   ├── lexicon/                 wiki_lexicon, corpus, harvest, builder
+│   ├── lexicon/                 wiki_lexicon, corpus, harvest, builder, export, bundle
 │   └── data/                    authored reference tables (core verbs, function words)
 ├── output/{ckb,kmr}/            generated wordlists, lemma tables, rules, reports
+├── output/kaggle/               flat Kaggle dataset (export stage)
+├── output/bundle/               lexicon archive for a GitHub release (bundle stage)
+├── assets/                      brand files, maps and figures
+├── site/                        website source (GitHub Pages, deployed from main)
+├── scripts/                     generators, checks and release builds
 ├── docs/                        this documentation
 ├── examples/                    shell, Python, TypeScript, C#, F#, Rust, Go, Java
 ├── skills/                      agent skill definitions (SKILL.md)
