@@ -151,6 +151,15 @@ In the [playground](https://kanilabs.github.io/zimankit/playground.html), open *
 
 For Kurmanji, the agreement check is the same as `zimankit ergativity`. A plural verb with coordinated arguments (*Ez û tu diçin*) is not reported as an error.
 
+For Sorani, `parse` adds a warning to `notes` (shown with `--json` and in the playground) when a clause looks wrong. They are warnings, not verdicts, and appear only when the words needed to judge are there:
+
+| sentence | warning |
+|---|---|
+| من نان خوارد | a past transitive verb with no agent clitic (نانم خوارد) |
+| نان خواردم | the agent clitic is on the verb although an object comes before it (نانم خوارد) |
+| من دەچیت | the subject is 1st person and the verb 2nd person |
+| پیاوەکە دەچن | a singular subject with a plural verb; common usage, so it is worded as a note on usage |
+
 ## Limits
 
 - **Unknown words.** The parser runs without the lexicon, so an unknown verb can be read as a noun, and adjectives often have the word class `NOUN`. A short list of common adjectives (Kurmanji *baş, nû, mezin…*; Sorani باش, نوێ, گەورە…) and, for Sorani, the degree endings -تر/-ترین make `amod`; any other word after the ezafe stays `nmod`, so a place name is not taken for an adjective (پیاوێکی **هەولێر**). See [chapter 9](09-ckb-morphology.md#without-a-lexicon).

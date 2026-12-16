@@ -4,6 +4,24 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+## [0.7.2] - 2026-12-15
+
+Documentation only: the toolkit and the lexicon are those of 0.7.1, and the lexicon bundle stays on the [0.7.1 release](https://github.com/kanilabs/zimankit/releases/tag/v0.7.1).
+
+### Added
+
+- **Rules for keeping the docs in step with the code** in [CONTRIBUTING.md](CONTRIBUTING.md#keeping-the-docs-in-step-with-the-code): which pages to update for each kind of change, and a docs step in the release list. `tests/test_docs.py` checks links and anchors, generated pages, counts, the command table, the layouts, and that the website's examples print what they show.
+- `scripts/docs_nav.py` and `scripts/gen_regex_doc.py` take `--check`.
+- **Chapter 22** describes the Sorani agreement warnings in the notes of `parse`.
+
+### Fixed
+
+- **Website**: 23 documentation chapters, not 22. The guide's command table has `--person-order` for `analyze`, and the guide lists the `bundle` stage, the F# example and the modules `syntax`, `dependency` and `conllu`.
+- **Chapter 16**: the results of the current build were those of an earlier one (Sorani has 374 494 forms, not 329 190).
+- **README**: IPA agreement for Sorani is 97.0 %, and the layout lists every module, here and in chapter 1.
+- **Chapter 19** lists every test file and the current number of tests.
+- Page contents in the chapters are rebuilt; a misplaced navigation bar is gone from the middle of chapter 9.
+
 ## [0.7.1] - 2026-12-13
 
 Checked against *The Oxford Handbook of Kurdish Linguistics* (OUP 2026, open access).
@@ -225,7 +243,8 @@ The first release.
 - **Releases**: wheel, sdist, a Debian package and source archives, built by `scripts/build_release.sh` and published by GitHub Actions when a version tag is pushed. Continuous integration runs the tests on Python 3.11 to 3.13.
 - **Website**: <https://kanilabs.github.io/zimankit/> has the guide, the story of the logo, the brand kit and a live playground that runs zimankit in the browser.
 
-[Unreleased]: https://github.com/kanilabs/zimankit/compare/v0.7.1...develop
+[Unreleased]: https://github.com/kanilabs/zimankit/compare/v0.7.2...develop
+[0.7.2]: https://github.com/kanilabs/zimankit/compare/v0.7.1...v0.7.2
 [0.7.1]: https://github.com/kanilabs/zimankit/compare/v0.7.0...v0.7.1
 [0.7.0]: https://github.com/kanilabs/zimankit/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/kanilabs/zimankit/compare/v0.5.1...v0.6.0

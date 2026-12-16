@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
-"""(Re)build docs/00-index.md and the previous/next navigation of every chapter. Idempotent."""
+"""(Re)build docs/00-index.md and the previous/next navigation of every chapter. Idempotent.
+
+    python scripts/docs_nav.py           # write
+    python scripts/docs_nav.py --check   # write nothing; fail if a page is out of date
+"""
 import re
+import sys
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parents[1] / "docs"
@@ -25,6 +30,7 @@ def strip_nav(text: str) -> str:
     return re.sub(rf"\n*{BOTTOM}.*?{BOTTOM}\n?", "\n", text, flags=re.S).rstrip() + "\n"
 
 
+pages: dict[Path, str] = {}
 for i, p in enumerate(chapters):
     prev_ = chapters[i - 1] if i else None
     next_ = chapters[i + 1] if i + 1 < len(chapters) else None
@@ -43,7 +49,7 @@ for i, p in enumerate(chapters):
         toc = "\n**On this page:** " + " · ".join(f"[{h}](#{slug(h)})" for h in heads) + "\n"
     top = f"{TOP}\n{bar}\n{TOP}\n\n"
     body = re.sub(r"^(# .+\n)", lambda m: m.group(1) + toc, body, count=1, flags=re.M)
-    p.write_text(f"{top}{body}\n{BOTTOM}\n---\n{bar}\n{BOTTOM}\n", encoding="utf-8")
+    pages[p] = f"{top}{body}\n{BOTTOM}\n---\n{bar}\n{BOTTOM}\n"
 
 lines = ['<p align="center"><img src="../assets/brand/logo/png/zimankit-logo-128.png" width="96" alt="zimankit logo"></p>', "",
          "# zimankit documentation", "", "Kurdish (Central / Sorani `ckb` and Northern / Kurmanji `kmr`) language skills: "
@@ -59,5 +65,17 @@ for part, nums in PARTS:
         if p.name[:2] in nums:
             lines.append(f"{int(p.name[:2])}. [{titles[p.name]}]({p.name})")
     lines.append("")
-(DOCS / "00-index.md").write_text("\n".join(lines), encoding="utf-8")
-print(f"navigation updated for {len(chapters)} chapters")
+pages[DOCS / "00-index.md"] = "\n".join(lines)
+
+listed = [n for _, nums in PARTS for n in nums]
+unlisted = [p.name for p in chapters if p.name[:2] not in listed]
+if unlisted:
+    sys.exit(f"add these chapters to PARTS in scripts/docs_nav.py: {unlisted}")
+stale = [p for p, text in pages.items() if not p.exists() or p.read_text(encoding="utf-8") != text]
+if "--check" in sys.argv[1:]:
+    if stale:
+        sys.exit(f"run `python scripts/docs_nav.py`: out of date: {[p.name for p in stale]}")
+else:
+    for p in stale:
+        p.write_text(pages[p], encoding="utf-8")
+    print(f"navigation updated for {len(stale)} of {len(pages)} pages")

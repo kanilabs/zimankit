@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Generate docs/17-regex-cookbook.md from zimankit.shared_utils.text_helpers.PATTERNS."""
+"""Generate docs/17-regex-cookbook.md from zimankit.shared_utils.text_helpers.PATTERNS, with its navigation.
+
+    python scripts/gen_regex_doc.py           # write
+    python scripts/gen_regex_doc.py --check   # write nothing; fail if the chapter is out of date
+"""
+import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -63,5 +69,14 @@ lines += ["## Using the patterns", "",
           "```csharp", 'var ckbDefinite = new Regex("(?:ەکە|کە|ەکان|کان)$");', 'ckbDefinite.IsMatch("پیاوەکە"); // true', "```", "",
           "```rust", 'let re = regex::Regex::new("(?:ەکە|کە|ەکان|کان)$").unwrap();', 'assert!(re.is_match("پیاوەکە"));', "```", "",
           "```go", 're := regexp.MustCompile(`(?:ەکە|کە|ەکان|کان)$`)', 're.MatchString("پیاوەکە") // true', "```", ""]
-(ROOT / "docs" / "17-regex-cookbook.md").write_text("\n".join(lines), encoding="utf-8")
-print("wrote docs/17-regex-cookbook.md")
+DOC = ROOT / "docs" / "17-regex-cookbook.md"
+if "--check" in sys.argv[1:]:
+    # the navigation and the page contents belong to docs_nav.py
+    body = re.sub(r"<!-- nav:(top|bottom) -->.*?<!-- nav:\1 -->", "", DOC.read_text(encoding="utf-8"), flags=re.S)
+    body = re.sub(r"\n\*\*On this page:\*\*[^\n]*\n", "", body)
+    if body.strip() != "\n".join(lines).strip():
+        sys.exit("run `python scripts/gen_regex_doc.py`: docs/17-regex-cookbook.md is out of date")
+else:
+    DOC.write_text("\n".join(lines), encoding="utf-8")
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "docs_nav.py")], check=True)
+    print("wrote docs/17-regex-cookbook.md")

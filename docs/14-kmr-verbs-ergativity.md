@@ -4,7 +4,7 @@
 
 # Northern Kurdish: verbs and split ergativity
 
-**On this page:** [Stems and endings](#stems-and-endings) · [Paradigm of dîtin (excerpt, `python -m zimankit conjugate dîtin`)](#paradigm-of-dîtin-excerpt-python--m-zimankit-conjugate-dîtin) · [Split ergativity](#split-ergativity)
+**On this page:** [Stems and endings](#stems-and-endings) · [Paradigm of dîtin (excerpt, `python -m zimankit conjugate dîtin`)](#paradigm-of-dîtin-excerpt-python--m-zimankit-conjugate-dîtin) · [Split ergativity](#split-ergativity) · [Stems in -art and the imperative of gotin](#stems-in--art-and-the-imperative-of-gotin)
 
 ## Stems and endings
 

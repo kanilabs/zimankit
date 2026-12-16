@@ -7,7 +7,7 @@
 **On this page:** [Ground-truth matrix (`tests/test_ground_truth.py`)](#ground-truth-matrix-teststest_ground_truthpy) · [What else is covered](#what-else-is-covered) · [Data-level checks (build report)](#data-level-checks-build-report) · [Known limitations](#known-limitations)
 
 ```bash
-python -m pytest -q          # 120+ tests
+python -m pytest -q          # 650+ tests
 ./scripts/check_examples.sh  # cross-language examples vs expected_output.txt
 ```
 
@@ -29,6 +29,16 @@ All four pass **without** any lexicon (pure rules), and stay correct with the fu
 | test_ckb.py | normalisation (kaf/yeh, heh doachashmee, legacy ZWNJ, initial r, digits, punctuation), validation, IPA + epenthesis, Latin, syllables, paradigms (present, ergative past, preverbs, irregular هاتن), stacked suffixes, enclitic/definite helpers, spelling variants |
 | test_kmr.py | look-alike folding, Turkish-safe casing, validation, IPA broad/narrow, paradigms (irregular hatin, ni-negation, preverbs), gender-driven -ê disambiguation, split-ergativity agreement (5 sentences), Arabic-script transliteration |
 | test_shared.py | LID (ckb, kmr, zza, eng), tokenizer, bidi/space cleaning, edit distances, regex cookbook, epenthesis core |
+| test_dependency.py | sentence structure: heads and relations, agent clitics, compound verbs, CoNLL-U and split clitics |
+| test_cli.py | every `zimankit` subcommand |
+| test_export.py | the Kaggle export: cleaned definitions, rows, columns, data card |
+| test_bundle.py | the lexicon bundle of a release |
+| test_publish_kaggle.py | the resumable Kaggle upload, against a local server |
+| test_tutorials.py | the tutorials match the code and have levels and navigation |
+| test_docs.py | links, anchors, counts, commands and layouts in the README, the chapters and the website match the code |
+| test_images.py | every image used exists, and every map and figure has a credit |
+| test_site.py | website contrast, fonts, playground tools and lesson links |
+| test_packaging.py | the README and metadata are fit for PyPI |
 
 ## Data-level checks (build report)
 

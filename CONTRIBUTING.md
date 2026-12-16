@@ -21,11 +21,44 @@ git switch develop && git merge --no-ff feature/my-change
 
 1. `git switch -c release/X.Y.Z develop`
 2. Set `__version__` in `zimankit/__init__.py`, and move the `[Unreleased]` notes in `CHANGELOG.md` under a new `[X.Y.Z] - YYYY-MM-DD` heading.
-3. Check it: `python -m pytest -q && scripts/build_release.sh`. Retake the screenshots too (see [Images, screenshots and figures](#images-screenshots-and-figures)), so the README and the site show the released version.
-4. Merge it into `main` with `--no-ff` and tag it there: `git tag -a vX.Y.Z -m "zimankit X.Y.Z"`
-5. Merge `main` back into `develop`, delete the release branch, and push `main`, `develop` and the tag.
+3. Go through `git diff main...develop --stat` and the new changelog section against the table in [Keeping the docs in step with the code](#keeping-the-docs-in-step-with-the-code): every entry must be described in the docs, and in the README and the website if it is a main feature.
+4. Check it: `python -m pytest -q && scripts/build_release.sh`. Retake the screenshots too (see [Images, screenshots and figures](#images-screenshots-and-figures)), so the README and the site show the released version.
+5. Merge it into `main` with `--no-ff` and tag it there: `git tag -a vX.Y.Z -m "zimankit X.Y.Z"`
+6. Merge `main` back into `develop`, delete the release branch, and push `main`, `develop` and the tag.
+7. When the workflows finish, open the [website](https://kanilabs.github.io/zimankit/), the [PyPI page](https://pypi.org/project/zimankit/) and the [release](https://github.com/kanilabs/zimankit/releases/latest), and check that all three show the new version.
 
 Pushing the tag starts [`.github/workflows/release.yml`](.github/workflows/release.yml). It runs the tests and builds the wheel, sdist, `.deb` and source archives. It then publishes the wheel and sdist to PyPI, and all the files on a GitHub release with the changelog section as its notes. The two publishing jobs are separate, so one can be re-run if the other fails. A version number can be uploaded to PyPI only once; a mistake needs a new version.
+
+## Keeping the docs in step with the code
+
+A change is finished when every page that describes it is right. Update the pages **in the same commit** as the code, not at release time. The same facts appear in the README (also the PyPI page), the website, the chapters, the skills and the GitHub repository page, so check each place in the row:
+
+| when you change… | update |
+|---|---|
+| anything a user can notice | `CHANGELOG.md` under `[Unreleased]`, and the chapter in `docs/` that explains it |
+| a `zimankit` command or option | the command table and section in `site/pages/guide.html`, the matching `skills/*/SKILL.md`, and the README quick start if it is a main feature |
+| the output of a command | the examples in `site/pages/guide.html` and `index.html`, `docs/02-getting-started.md`, and the chapter |
+| the Python API (`zimankit.__all__`, a public module) | the Python section of the guide, the chapter, and the README |
+| a grammar rule | the chapter, then `python scripts/gen_tutorials.py`; for a regex, `python scripts/gen_regex_doc.py`; and `zimankit rules` for `output/<lang>/grammar_rules_<lang>.json` |
+| what zimankit can do (a new skill, variety or feature) | the README summary table, the feature cards in `site/pages/index.html`, `skills/README.md`, `description` in `pyproject.toml`, and the description and topics of the GitHub repository |
+| a module, folder or pipeline stage | the layouts in the README and `docs/01-overview.md`, the `README.md` in that package folder, and for a stage also `docs/16-lexicon-pipeline.md` and the guide |
+| a chapter or lesson, added, renamed or removed | `PARTS` in `scripts/docs_nav.py`, then run it; the README chapter table; the counts in the guide and the home page; `site/js/learn.js` if the playground links to it |
+| a heading | every link to its anchor, then `python scripts/docs_nav.py` for the page contents |
+| the lexicon data | the README counts and "Results of the current build" in `docs/16-lexicon-pipeline.md`, from `output/<lang>/build_report_<lang>.json` |
+| the Kaggle columns | the column count in the README, the guide, the home page and `docs/16-lexicon-pipeline.md` |
+| an example program | `examples/README.md`, `docs/18-multi-language-examples.md` and the guide |
+| a test file | the table in `docs/19-testing.md` |
+| a site page, script or style | the screenshots (see [below](#images-screenshots-and-figures)) |
+| the supported Python versions | `pyproject.toml`, `ci.yml`, the README, the guide and the home page |
+
+`tests/test_docs.py` checks what can be checked by machine: links and anchors, generated pages, counts, the command table, the layouts, and that the examples on the website print what they show. When it fails, correct the page. It cannot tell whether the prose is still true or whether a new feature is described at all, so read the row above as well.
+
+Conventions:
+
+- Write the version as `{{version}}` in `site/pages/`. Do not write a version number in the README.
+- In the README and the site, link to files with `https://github.com/kanilabs/zimankit/blob/main/…`. In `docs/`, use relative links.
+- Copy examples from real output, and mark anything left out with `…`.
+- GitHub Pages is deployed only from `main`, and PyPI shows the README of the last upload. A correction on `develop` reaches both with the next release.
 
 ## The lexicon bundle
 
@@ -70,6 +103,7 @@ Continuous integration builds the package and checks its metadata and classifier
 ## Tests and generated files
 
 - `python -m pytest -q` runs the whole suite, including the ground-truth matrix and the tutorial drift check.
+- `python scripts/docs_nav.py` rebuilds the documentation index, the previous/next links and the page contents of the chapters. `python scripts/gen_regex_doc.py` rebuilds chapter 17. Both take `--check`.
 - Tutorial tables are generated: run `python scripts/gen_tutorials.py` after changing a skill.
 - Brand files are generated: run `uv run python scripts/make_brand.py` after changing the logo (needs Inkscape, ImageMagick, and the Manrope and Sahel fonts).
 - The website lives in [`site/`](site/). Build and preview it with `scripts/build_site.sh && python3 -m http.server -d _site 8123`.

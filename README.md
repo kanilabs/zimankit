@@ -30,7 +30,7 @@
 | Data readers | `.mdx` dictionaries (in-process via `mdict-utils`) · `.zim` wiki dumps (`libzim`) · plain-text corpora |
 | Kaggle dataset | `output/kaggle/` — one row per word, 59 flat columns (features, IPA, syllables, both scripts, definitions, frequency) as CSV · Parquet · SQLite + data card |
 | Outputs | `clean_wordlist_ckb.csv` (374 494 forms) · `clean_wordlist_kmr.csv` (507 034 forms) · lemma tables · variant maps · grammar-rule JSON |
-| Quality | 650+ tests incl. the ground-truth matrix and the tutorial drift check · IPA agrees 96.5 % (ckb) / 97.8 % (kmr) with reference transcriptions in the data |
+| Quality | 650+ tests incl. the ground-truth matrix and the tutorial drift check · IPA agrees 97.0 % (ckb) / 97.8 % (kmr) with reference transcriptions in the data |
 | Dependencies | standard library only for the skills; `mdict-utils`, `libzim` for data ingestion |
 
 <p align="center"><a href="https://kanilabs.github.io/zimankit/playground.html"><img src="https://raw.githubusercontent.com/kanilabs/zimankit/main/assets/brand/screenshots/website-sentence-word.png" width="820" alt="the zimankit playground: a Kurmanji sentence drawn as coloured arrows between its words, with one word explained"></a></p>
@@ -128,24 +128,28 @@ Also: [agent skills](https://github.com/kanilabs/zimankit/blob/main/skills/READM
 
 ```
 zimankit/
-├── run_pipeline.py          lexicon → dictionaries → corpus → build → rules → export
+├── run_pipeline.py          lexicon → dictionaries → corpus → build → rules → export (→ bundle, for a release)
 ├── config/                  pipeline.toml · sources.example.toml · sources.local.toml (ignored)
 ├── zimankit/
 │   ├── tools/               mdx_extractor.py · zim_cleaner.py
 │   ├── shared_utils/        normalizer · tokenizer · lid · phonology_core · text_helpers · unicode_tables · schema
-│   ├── skills_ckb/          orthography · phonology_ipa · morphology · verbs · config.toml
+│   ├── skills_ckb/          orthography · phonology_ipa · morphology · verbs · syntax · config.toml
 │   ├── skills_kmr/          orthography · phonology_ipa · morphology · verbs · syntax · translit · config.toml
-│   ├── lexicon/             wiki_lexicon · corpus · harvest · builder · export
+│   ├── lexicon/             wiki_lexicon · corpus · harvest · builder · export · bundle
 │   ├── data/                authored reference tables (core verbs, function words)
 │   ├── dependency.py        sentence structure: head and relation of each word
+│   ├── conllu.py            CoNLL-U output, with UD split clitics
+│   ├── config.py            reads config/*.toml
 │   ├── rules.py             grammar_rules_<lang>.json exporter
 │   └── cli.py               python -m zimankit …
 ├── output/{ckb,kmr}/        generated wordlists and reports
 ├── output/kaggle/           flat Kaggle dataset (export stage)
+├── output/bundle/           lexicon archive for a GitHub release (bundle stage)
 ├── docs/                    developer chapters · tutorials/{ckb,kmr} (generated tables)
-├── assets/brand/           logo, icons, social, ads, print, screenshots (scripts/make_brand.py)
-├── site/                   website source (scripts/build_site.sh → _site/, deployed from main)
-├── .github/workflows/      CI · release (on vX.Y.Z tags) · website
+├── assets/brand/            logo, icons, social, ads, print, screenshots (scripts/make_brand.py)
+├── assets/{maps,figures}/   figures from books, each with its credit and licence
+├── site/                    website source (scripts/build_site.sh → _site/, deployed from main)
+├── .github/workflows/       CI · release (on vX.Y.Z tags) · website
 ├── examples/  skills/  scripts/  tests/
 ```
 

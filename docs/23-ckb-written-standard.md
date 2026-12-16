@@ -4,7 +4,7 @@
 
 # The Central Kurdish written standard
 
-**On this page:** [Letters and sounds](#letters-and-sounds) · [Ezafe and the three ی](#ezafe-and-the-three-ی) · [Verbs: the third person](#verbs-the-third-person) · [Word spacing](#word-spacing) · [Agent clitic placement](#agent-clitic-placement) · [Punctuation](#punctuation) · [Where the sources disagree](#where-the-sources-disagree) · [Not implemented yet](#not-implemented-yet)
+**On this page:** [Letters and sounds](#letters-and-sounds) · [Ezafe and the three ی](#ezafe-and-the-three-ی) · [Verbs: the third person](#verbs-the-third-person) · [Word spacing](#word-spacing) · [Agent clitic placement](#agent-clitic-placement) · [Punctuation](#punctuation) · [Where the sources disagree](#where-the-sources-disagree) · [Not implemented yet](#not-implemented-yet) · [Regional variation](#regional-variation)
 
 This chapter records the Central Kurdish spelling and grammar rules that zimankit is checked against, how much of each is implemented, and where the authorities disagree. The sources are listed in [References](21-references.md). Coverage of them is uneven: the spelling standard and the verb chapters were read closely, while several school books and handouts were read only in part.
 

@@ -67,7 +67,7 @@
 </table>
 <p>Why it is puzzling: Ahmadi (2021, §5.1) says the agent marker usually comes before the object marker in most subdialects, which gives <span dir="rtl">گرتیانم</span>. Speakers of other varieties put a third person agent last (<span dir="rtl">بینیمی</span> “he saw me”), and Gharib &amp; Pye (2018) record <span dir="rtl">بینیتی</span> “did he see you?” with the agent last and call it puzzling. Wirya Omer Amin (<span dir="rtl">رێزمانی کار</span>, pp. 22–23) gives a split rule: the agent comes first (<span dir="rtl">بینی+مان+یت</span> “we saw you”) except when it is third person <em>singular</em>, which comes last (<span dir="rtl">نارد+ن+ی</span> “he sent you (pl)”, <span dir="rtl">ناسی+ین+ی</span> “he knew us”); the object is always an ending (<span dir="rtl">م یت ین ن</span>). That is the <code>agent_last_3sg</code> setting. <span dir="rtl">گرتمیان</span> is never “I caught them”: that is <span dir="rtl">گرتمن</span>, because a plural clitic cannot be the object of a past verb.</p>
 <pre><span class="p">$</span> zimankit analyze گرتیانم --person-order agent_first
-گرتیانم	گرتن	VERB	گرت+یان+م	VERB+A.3PL+P.1SG	{"agent": "3pl", "object": "1sg", "order": "agent_first", …}	6.0
+گرتیانم	گرتن	VERB	گرت+یان+م	VERB+A.3PL+P.1SG	{…, "agent": "3pl", …, "order": "agent_first", "object": "1sg", …}	6.0
 
 <span class="p">$</span> zimankit parse "گرتمیان." --person-order agent_last</pre>
 <pre>from zimankit import analyze, parse
@@ -90,10 +90,10 @@ parse("گرتمیان.", person_order="agent_last")</pre>
   <tr><td><code>validate</code></td><td>normalises each word and reports spelling problems</td><td><code>--lang</code></td></tr>
   <tr><td><code>tokenize</code></td><td>splits text into words and punctuation</td><td><code>--json</code></td></tr>
   <tr><td><code>lid</code></td><td>language identification</td><td><code>--json</code></td></tr>
-  <tr><td><code>ipa</code></td><td>grapheme to phoneme (IPA)</td><td><code>--syllables</code>, <code>--narrow</code> (kmr), <code>--plain</code> (ckb)</td></tr>
+  <tr><td><code>ipa</code></td><td>grapheme to phoneme (IPA)</td><td><code>--lang</code>, <code>--syllables</code>, <code>--narrow</code> (kmr), <code>--plain</code> (ckb)</td></tr>
   <tr><td><code>translit</code></td><td>Sorani Arabic script → Latin, Kurmanji Latin → Arabic script</td><td><code>--lang</code></td></tr>
-  <tr><td><code>analyze</code></td><td>morphological analysis</td><td><code>--top N</code>, <code>--json</code></td></tr>
-  <tr><td><code>conjugate</code></td><td>full verb paradigm</td><td><code>--present STEM</code>, <code>--transitive yes|no</code></td></tr>
+  <tr><td><code>analyze</code></td><td>morphological analysis</td><td><code>--lang</code>, <code>--top N</code>, <code>--json</code>, <code>--person-order</code></td></tr>
+  <tr><td><code>conjugate</code></td><td>full verb paradigm</td><td><code>--lang</code>, <code>--present STEM</code>, <code>--transitive yes|no</code></td></tr>
   <tr><td><code>ergativity</code></td><td>Kurmanji clause alignment and agreement check</td><td></td></tr>
   <tr><td><code>parse</code></td><td>sentence structure: the head and relation of each word</td><td><code>--lang</code>, <code>--json</code>, <code>--conllu</code>, <code>--split-clitics</code> (Sorani clitics as UD multiword tokens), <code>--agent-clitic</code>, <code>--person-order</code></td></tr>
   <tr><td><code>rules</code></td><td>exports <code>grammar_rules_&lt;lang&gt;.json</code></td><td><code>--lang</code> (required), <code>--out</code></td></tr>
@@ -163,8 +163,8 @@ nakim	tense=present,mood=indicative,person=1sg,polarity=neg,agreement=subject</p
 <p>Kurmanji is split-ergative: in the present the verb agrees with the subject, but in past transitive clauses the agent takes the oblique case and the verb agrees with the <em>object</em>. <code>ergativity</code> finds the verb, agent and object and checks the agreement.</p>
 <pre><span class="p">$</span> echo "Min tu dîtim." | zimankit ergativity
 {"sentence": "Min tu dîtim.", "verb": "dîtim", "lemma": "dîtin", "tense_stem": "past", "transitive": true,
- "alignment": "ergative", "agent": {"token": "Min", "case": "obl", "person": "1sg", …},
- "object": {"token": "tu", "case": "dir", "person": "2sg", …}, "verb_person": "1sg", "controller": "object",
+ "alignment": "ergative", "agent": {"token": "Min", …, "case": "obl", "person": "1sg"},
+ "object": {"token": "tu", …, "case": "dir", "person": "2sg"}, "verb_person": "1sg", "controller": "object",
  "agreement_ok": false, "notes": ["verb ending marks 1sg but object 'tu' is 2sg"]}</pre>
 <p>The correct sentence is <em>Min tu dîtî</em> (“I saw you”), where the verb agrees with <em>tu</em>.</p>
 
@@ -200,9 +200,10 @@ r.lang, r.confidence                      <span class="c"># ('kmr', 1.0)</span><
 <p>Every function takes an optional <code>lang="ckb"</code> or <code>lang="kmr"</code>; <code>analyze</code> and <code>parse</code> also take <code>person_order</code> (<a href="#person-order">contested forms</a>). The full skills are in the subpackages:</p>
 <table>
   <tr><th>module</th><th>contents</th></tr>
-  <tr><td><code>zimankit.skills_ckb</code></td><td><code>orthography</code>, <code>phonology_ipa</code> (<code>text_to_ipa</code>, <code>to_latin</code>), <code>morphology</code> (<code>CkbAnalyzer</code>), <code>verbs</code> (<code>conjugate</code>)</td></tr>
+  <tr><td><code>zimankit.skills_ckb</code></td><td><code>orthography</code>, <code>phonology_ipa</code> (<code>text_to_ipa</code>, <code>to_latin</code>), <code>morphology</code> (<code>CkbAnalyzer</code>), <code>verbs</code> (<code>conjugate</code>), <code>syntax</code> (<code>agreement_warnings</code>)</td></tr>
   <tr><td><code>zimankit.skills_kmr</code></td><td><code>orthography</code>, <code>phonology_ipa</code>, <code>translit</code> (<code>to_arabic</code>), <code>morphology</code> (<code>KmrAnalyzer</code>), <code>verbs</code>, <code>syntax</code> (<code>detect_alignment</code>)</td></tr>
-  <tr><td><code>zimankit.shared_utils</code></td><td><code>normalizer</code>, <code>tokenizer</code>, <code>lid</code>, <code>phonology_core</code>, <code>text_helpers</code>, <code>unicode_tables</code></td></tr>
+  <tr><td><code>zimankit.shared_utils</code></td><td><code>normalizer</code>, <code>tokenizer</code>, <code>lid</code>, <code>phonology_core</code>, <code>text_helpers</code>, <code>unicode_tables</code>, <code>schema</code></td></tr>
+  <tr><td><code>zimankit.dependency</code>, <code>zimankit.conllu</code></td><td><code>parse</code> and its result; <code>to_conllu</code></td></tr>
 </table>
 <pre>from zimankit.skills_kmr.syntax import detect_alignment
 detect_alignment("Min tu dîtî.").to_dict()["agreement_ok"]   <span class="c"># True</span>
@@ -219,7 +220,7 @@ cp config/sources.example.toml config/sources.local.toml   <span class="c"># set
 python run_pipeline.py                 <span class="c"># all stages; cached stages are reused</span>
 python run_pipeline.py --stages build  <span class="c"># only rebuild the outputs</span>
 python run_pipeline.py --force         <span class="c"># recompute every stage</span></pre>
-<p>Stages: <code>lexicon</code>, <code>dictionaries</code>, <code>corpus</code>, <code>build</code>, <code>rules</code>, <code>export</code>. The outputs in <code>output/ckb/</code> and <code>output/kmr/</code> are <code>clean_wordlist_&lt;lang&gt;.csv</code> (grapheme, lemma, pos, ipa, morph_meta, translit, frequency, sources, confidence), lemma tables, spelling-variant maps and <code>grammar_rules_&lt;lang&gt;.json</code>. See <a href="https://github.com/kanilabs/zimankit/blob/main/docs/16-lexicon-pipeline.md">chapter 16</a>.</p>
+<p>Stages: <code>lexicon</code>, <code>dictionaries</code>, <code>corpus</code>, <code>build</code>, <code>rules</code>, <code>export</code>. A seventh stage, <code>bundle</code>, packs the lexicon for a release and runs only when you ask for it. The outputs in <code>output/ckb/</code> and <code>output/kmr/</code> are <code>clean_wordlist_&lt;lang&gt;.csv</code> (grapheme, lemma, pos, ipa, morph_meta, translit, frequency, sources, confidence), lemma tables, spelling-variant maps and <code>grammar_rules_&lt;lang&gt;.json</code>. See <a href="https://github.com/kanilabs/zimankit/blob/main/docs/16-lexicon-pipeline.md">chapter 16</a>.</p>
 
 <h2 id="kaggle">Kaggle dataset</h2>
 <p>The <code>export</code> stage flattens the outputs into a dataset with one row per word and 59 columns (features, IPA, syllables, both scripts, definitions, frequency), as CSV, Parquet and SQLite, with a data card and cover, in <code>output/kaggle/</code>:</p>
@@ -230,14 +231,14 @@ python run_pipeline.py --stages export</pre>
 <h2 id="learn">Tutorials and docs</h2>
 <ul>
   <li><a href="https://github.com/kanilabs/zimankit/blob/main/docs/tutorials/README.md"><strong>Tutorials</strong></a>: two complete courses, <a href="https://github.com/kanilabs/zimankit/blob/main/docs/tutorials/ckb/README.md">Sorani</a> and <a href="https://github.com/kanilabs/zimankit/blob/main/docs/tutorials/kmr/README.md">Kurmanji</a>, 23 lessons each from the alphabet to ergativity, tagged beginner, intermediate and advanced. Their tables are generated by zimankit and tested.</li>
-  <li><a href="https://github.com/kanilabs/zimankit/blob/main/docs/00-index.md"><strong>Developer documentation</strong></a>: 22 chapters on data ingestion, Unicode, language identification, tokenisation, the orthography, phonology, morphology and verbs of each variety, transliteration, sentence structure, the pipeline, a regex cookbook, testing, a glossary and references.</li>
+  <li><a href="https://github.com/kanilabs/zimankit/blob/main/docs/00-index.md"><strong>Developer documentation</strong></a>: 23 chapters on data ingestion, Unicode, language identification, tokenisation, the orthography, phonology, morphology and verbs of each variety, transliteration, sentence structure, the pipeline, a regex cookbook, testing, a glossary and references.</li>
 </ul>
 
 <h2 id="skills">Agent skills</h2>
 <p>The <a href="https://github.com/kanilabs/zimankit/blob/main/skills/README.md"><code>skills/</code></a> folder has eleven self-contained skills (<code>SKILL.md</code> with front matter) that an AI agent can load to work with Kurdish: orthography, IPA, morphology and verbs for each variety, sentence structure, language identification and the wordlist builder. They call the zimankit package.</p>
 
 <h2 id="ports">Other languages</h2>
-<p><a href="https://github.com/kanilabs/zimankit/blob/main/examples/README.md"><code>examples/</code></a> implements the same portable core (normalisation and suffix segmentation) in shell, Python, TypeScript, Rust, Go, Java and C#, with the same expected output, so you can port the rules to any stack.</p>
+<p><a href="https://github.com/kanilabs/zimankit/blob/main/examples/README.md"><code>examples/</code></a> implements the same portable core (normalisation and suffix segmentation) in shell, Python, TypeScript, Rust, Go, Java, C# and F#, with the same expected output, so you can port the rules to any stack.</p>
 
 <h2 id="versions">Versions and releases</h2>
 <p>zimankit follows <a href="https://semver.org/">Semantic Versioning</a>; changes are listed in the <a href="https://github.com/kanilabs/zimankit/blob/main/CHANGELOG.md">changelog</a>. Development follows git flow: features are merged into <code>develop</code>, and each release is merged into <code>main</code> and tagged <code>vX.Y.Z</code>. The tag publishes the wheel and sdist to <a href="https://pypi.org/project/zimankit/">PyPI</a>, and the wheel, sdist, <code>.deb</code> and source archives to a GitHub release. See <a href="https://github.com/kanilabs/zimankit/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>.</p>
