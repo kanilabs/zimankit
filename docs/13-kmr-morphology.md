@@ -4,7 +4,7 @@
 
 # Northern Kurdish: nominal morphology (gender, case, ezafe)
 
-**On this page:** [The inflection table (`skills_kmr/morphology.py: INFLECTIONS`)](#the-inflection-table-skills_kmrmorphologypy-inflections) · [The -ê ambiguity](#the--ê-ambiguity) · [Gender inferred from the data](#gender-inferred-from-the-data)
+**On this page:** [The inflection table (`skills_kmr/morphology.py: INFLECTIONS`)](#the-inflection-table-skills_kmrmorphologypy-inflections) · [The -ê ambiguity](#the--ê-ambiguity) · [Gender inferred from the data](#gender-inferred-from-the-data) · [Comparative after t](#comparative-after-t) · [Listed derived words](#listed-derived-words)
 
 Kurmanji fuses gender, number, definiteness and case into **one suffix slot** after an optional derivational suffix.
 

@@ -4,6 +4,8 @@
 
 # References and further reading
 
+**On this page:** [Grammar PDFs checked in the 0.6.0 audit](#grammar-pdfs-checked-in-the-060-audit) · [Articles used in the literature audit](#articles-used-in-the-literature-audit) · [The logo](#the-logo)
+
 Grammars and linguistic descriptions that the rules follow (general scholarship; no data was copied from them):
 
 * W. M. Thackston, *Sorani Kurdish: A Reference Grammar with Selected Readings* (Harvard).

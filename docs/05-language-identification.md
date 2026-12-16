@@ -4,6 +4,8 @@
 
 # Language identification
 
+**On this page:** [Method (`shared_utils/lid.py`)](#method-shared_utilslidpy) · [Measured on the full training corpora (blocks of ~2 kB, `cache/corpus_stats.json`)](#measured-on-the-full-training-corpora-blocks-of-2-kb-cachecorpus_statsjson) · [Other Kurdish varieties](#other-kurdish-varieties)
+
 Script is not language. The Arabic-script news data used for training contains **Gurani/Hawrami** sections, the Latin-script data contains whole sections of **Zazaki** — both are closely related varieties, counted by many speakers as part of Kurdish, that share most letters with Sorani and Kurmanji but have their own grammar and vocabulary, and both would silently pollute a wordlist.
 
 ## Method (`shared_utils/lid.py`)

@@ -4,7 +4,7 @@
 
 # Central Kurdish: morphology
 
-**On this page:** [Nominal template](#nominal-template) · [Scoring](#scoring) · [Ambiguities kept on purpose](#ambiguities-kept-on-purpose) · [Without a lexicon](#without-a-lexicon)
+**On this page:** [Nominal template](#nominal-template) · [Scoring](#scoring) · [Ambiguities kept on purpose](#ambiguities-kept-on-purpose) · [Ordinal numerals](#ordinal-numerals) · [Without a lexicon](#without-a-lexicon)
 
 `skills_ckb/morphology.py` — a generate-and-rank analyzer.
 
@@ -83,11 +83,6 @@ a.segmentation, a.gloss, a.features
 
 A cardinal numeral with `ەم` (after a consonant) or `یەم` (after a vowel) is an ordinal: `شەش` → `شەشەم`, `سێ` → `سێیەم`, `دە` → `دەیەم`, `نۆزدە` → `نۆزدەیەم`. The attributive form adds `ین`, which only an ordinal takes: `شەشەمین ساڵ`. The result is `ADJ` with `numtype=ord`, and the lemma is the form with `ەم`. The numeral must be in the function-word list or the lexicon, so `زەمین`, `شیرین` and `دەم` are not read as ordinals. An ordinal outranks an accidental reading: `دەیەم` is "tenth", not `دەیە` + `م` "my decade". The rule is the one in the reference grammars (Thackston, *Sorani Kurdish*); none of the audited articles describes it.
 
-<!-- nav:bottom -->
----
-[← Central Kurdish: phonology and IPA (G2P)](08-ckb-phonology-ipa.md) · [⌂ Contents](00-index.md) · [Central Kurdish: verbs →](10-ckb-verbs.md)
-<!-- nav:bottom -->
-
 ## Without a lexicon
 
 `zimankit.analyze` and `zimankit.parse` build the analyser with no lexicon, so every stem is unknown. A few rules keep common words right anyway:
@@ -96,3 +91,7 @@ A cardinal numeral with `ەم` (after a consonant) or `یەم` (after a vowel) i
 * **Stems in ی** (`قوتابی`, `ماسی`, `چای`, `برسی`, `کوردی`, `کورسی`, `زەوی`, `ئاشتی`, `دیاری`) are never stem + ezafe or clitic ی: `قوتابی هات`. Their ezafe is written `یی` (`قوتابیی باش`). Words like `نەخۆشی` are left out because both readings are real ("illness", "his patient").
 * **Common adjectives** (`باش`, `نوێ`, `گەورە`, `جوان`, `سوور`… about 40 words, `COMMON_ADJECTIVES`) get the word class `ADJ`.
 
+<!-- nav:bottom -->
+---
+[← Central Kurdish: phonology and IPA (G2P)](08-ckb-phonology-ipa.md) · [⌂ Contents](00-index.md) · [Central Kurdish: verbs →](10-ckb-verbs.md)
+<!-- nav:bottom -->

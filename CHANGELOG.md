@@ -4,6 +4,20 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+### Added
+
+- **Rules for keeping the docs in step with the code** in [CONTRIBUTING.md](CONTRIBUTING.md#keeping-the-docs-in-step-with-the-code): which pages to update for each kind of change, and a docs step in the release list. `tests/test_docs.py` checks links and anchors, generated pages, counts, the command table, the layouts, and that the website's examples print what they show.
+- `scripts/docs_nav.py` and `scripts/gen_regex_doc.py` take `--check`.
+- **Chapter 22** describes the Sorani agreement warnings in the notes of `parse`.
+
+### Fixed
+
+- **Website**: 23 documentation chapters, not 22. The guide's command table has `--person-order` for `analyze`, and the guide lists the `bundle` stage, the F# example and the modules `syntax`, `dependency` and `conllu`.
+- **Chapter 16**: the results of the current build were those of an earlier one (Sorani has 374 494 forms, not 329 190).
+- **README**: IPA agreement for Sorani is 97.0 %, and the layout lists every module, here and in chapter 1.
+- **Chapter 19** lists every test file and the current number of tests.
+- Page contents in the chapters are rebuilt; a misplaced navigation bar is gone from the middle of chapter 9.
+
 ## [0.7.1] - 2026-12-13
 
 Checked against *The Oxford Handbook of Kurdish Linguistics* (OUP 2026, open access).

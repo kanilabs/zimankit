@@ -1,7 +1,7 @@
 [project]
 name = "zimankit"
 dynamic = ["version"]
-description = "Kurdish (Central / Sorani ckb and Northern / Kurmanji kmr) NLP skills: orthography, IPA, morphology, verbs, ergativity, language ID and wordlist building"
+description = "Kurdish (Central / Sorani ckb and Northern / Kurmanji kmr) NLP skills: orthography, IPA, morphology, verbs, ergativity, sentence structure, language ID and wordlist building"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "GPL-3.0-or-later"
