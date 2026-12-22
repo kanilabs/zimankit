@@ -278,6 +278,12 @@ textarea:focus-visible, input[type="text"]:focus-visible, select:focus-visible {
   .ex-list { flex: none; flex-wrap: nowrap; }
 }
 #s-trans { min-height: 1.5em; margin: .75rem 0 0; font-size: .9375rem; color: var(--muted-foreground); }
+.s-check { margin: .75rem 0 0; padding: .75rem 1rem; border: 1px solid color-mix(in srgb, var(--destructive) 35%, transparent); border-radius: var(--radius); background: color-mix(in srgb, var(--destructive) 6%, transparent); font-size: .9375rem; }
+.s-check .s-check-title { margin: 0 0 .25rem; font-weight: 600; color: var(--destructive); }
+.s-check ul { margin: 0 0 .5rem; padding-inline-start: 1.25rem; }
+.s-check .s-check-fix { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 0; }
+.diagram .w.err .t { text-decoration: underline wavy var(--destructive); text-decoration-thickness: 1.5px; }
+.diagram .w.err rect { stroke: color-mix(in srgb, var(--destructive) 60%, transparent); stroke-dasharray: 4 3; }
 .play { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin-bottom: var(--section); }
 .play > * { min-width: 0; }
 @media (max-width: 860px) { .play { grid-template-columns: minmax(0, 1fr); } }

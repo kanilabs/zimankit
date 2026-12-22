@@ -4,6 +4,14 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+### Added
+
+- **Kurmanji mistakes with a suggested fix.** `parse` returns `issues` and `correction`: the copula joined to its word or in the wrong form (*Navê min Rojdae.* → *Navê min Rojda ye.*, *dilêr ye* → *dilêr e*, *Ew başe.* → *Ew baş e.*), a missing copula, a copula that does not agree with the subject pronoun (*Ez baş e.* → *Ez baş im.*), and a verb that does not agree (*Min tu dîtim.* → *Min tu dîtî.*, *Ez te dibîne.* → *Ez te dibînim.*). The playground marks the word and offers the corrected sentence; `zimankit parse` prints them as `#` lines. New module `zimankit/skills_kmr/checks.py`; see [chapter 22](docs/22-sentence-structure.md#kurmanji-mistakes-and-their-fix).
+
+### Fixed
+
+- **Kurmanji:** a preposition with a case or ezafe ending is a noun (*navê min* “my name”, not the adposition *nav*), and a final *me* / *ne* after a vowel in a sentence with no verb is the copula (*Ez mamoste me*).
+
 ## [0.7.2] - 2026-12-15
 
 Documentation only: the toolkit and the lexicon are those of 0.7.1, and the lexicon bundle stays on the [0.7.1 release](https://github.com/kanilabs/zimankit/releases/tag/v0.7.1).

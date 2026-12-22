@@ -178,7 +178,7 @@ nakim	tense=present,mood=indicative,person=1sg,polarity=neg,agreement=subject</p
 5	dibistanê	dibistan	NOUN	6	obl
 6	xwend	xwendin	VERB	0	root
 7	.	.	PUNCT	6	punct</pre>
-<p>The analysis is a set of rules over zimankit's morphology, not a trained parser. It is reliable for simple clauses and approximate for complex ones: words the morphology does not know, and sentences with several clauses, can be attached wrongly. <code>notes</code> in the JSON says when the rules were unsure. <a href="https://github.com/kanilabs/zimankit/blob/main/docs/22-sentence-structure.md">Chapter 22</a> explains the rules, the relations and the limits. Words joined by ezafe are labelled <code>amod</code> only when they are known adjectives, and otherwise <code>nmod</code>. <code>--person-order</code> works as for <a href="#person-order">analyze</a>.</p>
+<p>The analysis is a set of rules over zimankit's morphology, not a trained parser. It is reliable for simple clauses and approximate for complex ones: words the morphology does not know, and sentences with several clauses, can be attached wrongly. <code>notes</code> in the JSON says when the rules were unsure. For Kurmanji, <code>issues</code> lists possible mistakes with a suggested fix, and <code>correction</code> is the corrected sentence: <em>Navê min Rojdae.</em> becomes <em>Navê min Rojda ye.</em>, <em>Min tu dîtim.</em> becomes <em>Min tu dîtî.</em> The plain output prints them as <code># possible mistake:</code> and <code># did you mean:</code> lines, and the playground shows them above the diagram. <a href="https://github.com/kanilabs/zimankit/blob/main/docs/22-sentence-structure.md">Chapter 22</a> explains the rules, the relations and the limits. Words joined by ezafe are labelled <code>amod</code> only when they are known adjectives, and otherwise <code>nmod</code>. <code>--person-order</code> works as for <a href="#person-order">analyze</a>.</p>
 
 <h3 id="rules">rules</h3>
 <pre><span class="p">$</span> zimankit rules --lang kmr --out grammar_rules_kmr.json</pre>
@@ -201,7 +201,7 @@ r.lang, r.confidence                      <span class="c"># ('kmr', 1.0)</span><
 <table>
   <tr><th>module</th><th>contents</th></tr>
   <tr><td><code>zimankit.skills_ckb</code></td><td><code>orthography</code>, <code>phonology_ipa</code> (<code>text_to_ipa</code>, <code>to_latin</code>), <code>morphology</code> (<code>CkbAnalyzer</code>), <code>verbs</code> (<code>conjugate</code>), <code>syntax</code> (<code>agreement_warnings</code>)</td></tr>
-  <tr><td><code>zimankit.skills_kmr</code></td><td><code>orthography</code>, <code>phonology_ipa</code>, <code>translit</code> (<code>to_arabic</code>), <code>morphology</code> (<code>KmrAnalyzer</code>), <code>verbs</code>, <code>syntax</code> (<code>detect_alignment</code>)</td></tr>
+  <tr><td><code>zimankit.skills_kmr</code></td><td><code>orthography</code>, <code>phonology_ipa</code>, <code>translit</code> (<code>to_arabic</code>), <code>morphology</code> (<code>KmrAnalyzer</code>), <code>verbs</code>, <code>syntax</code> (<code>detect_alignment</code>), <code>checks</code> (<code>copula_issues</code>, <code>agreement_issue</code>)</td></tr>
   <tr><td><code>zimankit.shared_utils</code></td><td><code>normalizer</code>, <code>tokenizer</code>, <code>lid</code>, <code>phonology_core</code>, <code>text_helpers</code>, <code>unicode_tables</code>, <code>schema</code></td></tr>
   <tr><td><code>zimankit.dependency</code>, <code>zimankit.conllu</code></td><td><code>parse</code> and its result; <code>to_conllu</code></td></tr>
 </table>

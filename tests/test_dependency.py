@@ -101,6 +101,41 @@ def test_no_agreement_warning(sentence):
     assert not [n for n in parse(sentence).notes if "agreement" in n or "Usage" in n]
 
 
+@pytest.mark.parametrize("sentence, correction", [
+    ("navê min rojdae.", "navê min rojda ye."), ("Navê min Rojdae.", "Navê min Rojda ye."),
+    ("navê min rojdaye.", "navê min rojda ye."), ("navê min dilêre.", "navê min dilêr e."),
+    ("navê min rojda e.", "navê min rojda ye."), ("navê min dilêr ye.", "navê min dilêr e."),
+    ("Navê min Rojda.", "Navê min Rojda ye."), ("Ew başe.", "Ew baş e."), ("Ez baş e.", "Ez baş im."),
+    ("Ez xwendekarim.", "Ez xwendekar im."), ("Min tu dîtim.", "Min tu dîtî."), ("Ez hatin.", "Ez hatim."),
+    ("Ez te dibîne.", "Ez te dibînim."), ("Tu diçim.", "Tu diçî."),
+])
+def test_kurmanji_issues_suggest_a_correction(sentence, correction):
+    p = parse(sentence)
+    assert p.issues and p.correction == correction, (p.issues, p.correction)
+
+
+def test_kurmanji_issue_offers_both_readings():
+    issue = parse("navê min dilêre.").issues[0]
+    assert (issue["replacement"], issue["alternative"]) == ("dilêr e", "dilêre ye")
+    assert issue["alternative_sentence"] == "navê min dilêre ye."
+
+
+@pytest.mark.parametrize("sentence", [
+    "navê min rojda ye.", "navê min dilêr e.", "Ez mamoste me.", "Em mamoste ne.", "Tu baş î.", "Ew baş e.",
+    "Ev xaniyê min e.", "Hewa sar e.", "Tu çawa yî?", "Navê te çi ye?", "Ev pirtûka me.", "Pirtûka nû.",
+    "Min pirtûka nû li dibistanê xwend.", "Min ew dît.", "Ez û tu diçin bajêr.", "Em hatin.",
+])
+def test_kurmanji_no_issue(sentence):
+    p = parse(sentence)
+    assert not p.issues and not p.correction, p.issues
+
+
+def test_kurmanji_vowel_copula_and_inflected_preposition():
+    words = parse("Ez mamoste me.").tokens
+    assert (words[2].upos, words[2].deprel) == ("AUX", "cop")
+    assert parse("navê min rojda ye.").tokens[0].upos == "NOUN"
+
+
 def test_every_word_reaches_the_root():
     for s in ("Min pirtûka nû li dibistanê xwend.", "Ez ji bo te nameyek dinivîsim, lê tu nahêyî.", "کوڕەکە کە هات، من چووم."):
         toks = parse(s).tokens

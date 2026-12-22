@@ -50,7 +50,7 @@ zimankit/
 │   ├── tools/                   mdx_extractor.py, zim_cleaner.py
 │   ├── shared_utils/            unicode_tables, normalizer, tokenizer, lid, phonology_core, text_helpers, schema
 │   ├── skills_ckb/              orthography, phonology_ipa, morphology, verbs, syntax, config.toml
-│   ├── skills_kmr/              orthography, phonology_ipa, morphology, verbs, syntax, translit, config.toml
+│   ├── skills_kmr/              orthography, phonology_ipa, morphology, verbs, syntax, checks, translit, config.toml
 │   ├── lexicon/                 wiki_lexicon, corpus, harvest, builder, export, bundle
 │   └── data/                    authored reference tables (core verbs, function words)
 ├── output/{ckb,kmr}/            generated wordlists, lemma tables, rules, reports
