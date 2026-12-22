@@ -67,17 +67,17 @@ Jinê nan çêkir. | The woman made bread. (correct)
 | *Ez nan xwar.* | (wrong) direct agent | ergative | — | Ez (dir) | object (3sg) | ✘ ergative clause without an overt oblique agent (pro-drop); verb ending marks 3sg but object 'Ez' is 1sg |
 | *Min tu dîtim.* | (wrong) agreement with the agent | ergative | Min (obl) | tu (dir) | object (1sg) | ✘ verb ending marks 1sg but object 'tu' is 2sg |
 | *Min hatim.* | (wrong) oblique subject of an intransitive verb | accusative | — | — | subject (1sg) | ✘ subject not overt; verb ending marks 1sg |
-| *Min sêv xwarin.* | I ate the apples. (correct) | ergative | Min (obl) | sêv (dir) | object (pl) | ✘ verb ending marks pl but object 'sêv' is 3sg |
+| *Min sêv xwarin.* | I ate the apples. (correct) | ergative | Min (obl) | sêv (dir) | object (pl) | ✔ |
 | *Jinê nan çêkir.* | The woman made bread. (correct) | ergative | Jinê (obl) | nan (dir) | object (3sg) | ✔ |
 <!-- /gen -->
 
-Read the last rows critically, because they show where the current checker is still weak:
+Read the last rows critically, because they show where the current checker is still weak, and one thing it now gets right:
 
 * **Min hatim** is rightly flagged, but only because no subject is found; the message should say “the subject of an intransitive verb is direct: *ez hatim*”.
-* **Min sêv xwarin** is correct (*apples*, plural), but a bare noun looks singular, so the checker reports a false mismatch. A real grammar checker must treat a bare direct noun as *singular or plural*.
+* **Min sêv xwarin** is correct (*apples*, plural). A bare noun in the direct case does not show its number, so the checker reads it as *singular or plural* and accepts either verb ending: *Min sêv xwar* and *Min sêv xwarin* both pass.
 * **Jinê nan çêkir** gets a ✔ for the wrong reason. Without a lexicon the checker cannot know that *jin* is feminine, so it takes *jinê* as a direct object and assumes the agent was dropped. With the gender lexicon from the wordlist pipeline, *jinê* would be read correctly as the oblique agent.
 
-All three are concrete tasks for the grammar-checker project.
+The other two are concrete tasks for the grammar-checker project.
 
 ## Ezafe agreement
 

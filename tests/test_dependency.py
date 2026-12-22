@@ -124,10 +124,27 @@ def test_kurmanji_issue_offers_both_readings():
     "navê min rojda ye.", "navê min dilêr e.", "Ez mamoste me.", "Em mamoste ne.", "Tu baş î.", "Ew baş e.",
     "Ev xaniyê min e.", "Hewa sar e.", "Tu çawa yî?", "Navê te çi ye?", "Ev pirtûka me.", "Pirtûka nû.",
     "Min pirtûka nû li dibistanê xwend.", "Min ew dît.", "Ez û tu diçin bajêr.", "Em hatin.",
+    "Zarok li baxçe dilîzin.", "Zarok li baxçe dilîze.", "Min sêv xwarin.", "Min sêv xwar.",
 ])
 def test_kurmanji_no_issue(sentence):
     p = parse(sentence)
     assert not p.issues and not p.correction, p.issues
+
+
+def test_sorani_coordinated_subject_is_plural():
+    assert not [n for n in parse("من و تۆ دەچینە بازاڕ.").notes if "agreement" in n]
+    assert [n for n in parse("من دەچێت.").notes if "agreement" in n]
+
+
+def test_terms_in_three_languages():
+    subject, possessor, predicate = parse("Navê min Rojda ye.").tokens[:3]
+    assert subject.relation_terms == {"en": "subject", "kmr": "kirde", "ckb": "نیهاد"}
+    assert subject.pos_terms == {"en": "noun", "kmr": "navdêr", "ckb": "ناو"}
+    assert possessor.relation_terms["ckb"] == "دیارخەر" and possessor.pos_terms["kmr"] == "cînav"
+    assert predicate.relation_terms == {"en": "predicate", "kmr": "", "ckb": "تەواوکەری کاری ناتەواو"}
+    assert subject.kurdish == "kirde" and predicate.kurdish == "navdêr"
+    verb = parse("کوڕەکە کتێبێکی خوێندەوە.").tokens[2]
+    assert verb.pos_terms == {"en": "verb", "kmr": "lêker", "ckb": "کردار"} and verb.kurdish == "کردار"
 
 
 def test_kurmanji_vowel_copula_and_inflected_preposition():
