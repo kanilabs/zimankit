@@ -12,7 +12,7 @@ It is a set of rules over zimankit's morphology, not a trained parser. It is rel
 
 <p align="center"><a href="https://kanilabs.github.io/zimankit/playground.html"><img src="../assets/brand/screenshots/website-sentence-word.png" width="760" alt="a Kurmanji sentence drawn as coloured arrows between its words, with one word selected and explained"></a></p>
 
-The [playground](https://kanilabs.github.io/zimankit/playground.html) draws the result as a diagram. Click a word, an arrow or a colour to see its role, position, form and what depends on it, with links to the lessons that explain it. "Show all", Escape or a click on the empty part of the diagram clears the selection. You can also choose the colours, and export the diagram as PNG, JPG, SVG or PDF in standard social media sizes.
+The [playground](https://kanilabs.github.io/zimankit/playground.html) draws the result as a diagram. Type a sentence or pick one of the examples, which are grouped by topic (everyday sentences, the copula, the past tense, places and possession, and Kurmanji mistakes to fix), each with its translation. The language is detected from the script unless you choose Kurmanji or Sorani, and the Sorani person-marker option appears only for Sorani. The **Labels** buttons above the diagram name each relation and word class in English, Kurmanji, Sorani or any combination of them, each language in its own colour; English alone is the default, and the choice is kept in your browser. Click a word, an arrow or a colour to see its role, position, form and what depends on it, with links to the lessons that explain it. "Show all", Escape or a click on the empty part of the diagram clears the selection. You can also choose the colours, and export the diagram as PNG, JPG, SVG or PDF in standard social media sizes.
 
 ## Command line
 
@@ -40,11 +40,15 @@ p.order                     # 'subject object verb'
 p.alignment["alignment"]    # 'ergative'
 p.alignment["agreement_ok"] # False
 p.notes                     # what the rules were unsure about
+p.issues                    # Kurmanji: possible mistakes, each with a suggested fix
+p.correction                # 'Min tu dîtî.': the sentence with every fix applied
 
 w = p.tokens[0]
 w.text, w.lemma, w.upos     # ('Min', 'min', 'PRON')
 w.head, w.deprel            # (3, 'nsubj')
-w.relation, w.kurdish       # ('subject', 'kirde')
+w.relation, w.kurdish       # ('subject', 'kirde'): the Kurdish term in the sentence's language
+w.relation_terms            # {'en': 'subject', 'kmr': 'kirde', 'ckb': 'بکەر'}
+w.pos_terms                 # {'en': 'pronoun', 'kmr': 'cînav', 'ckb': 'جێناو'}
 w.segmentation, w.gloss     # the word's parts and their tags
 w.features                  # {'person': '1sg', 'case': 'obl'}
 w.position, w.detail        # where it stands, and what its form says
@@ -151,6 +155,33 @@ In the [playground](https://kanilabs.github.io/zimankit/playground.html), open *
 
 For Kurmanji, the agreement check is the same as `zimankit ergativity`. A plural verb with coordinated arguments (*Ez û tu diçin*) is not reported as an error.
 
+### Kurmanji mistakes and their fix
+
+For Kurmanji, `parse` lists possible mistakes in `issues`, each with the text it covers (`found`, token ids `start` and `end`), a `replacement`, a `message`, and sometimes a second reading (`alternative`, `alternative_sentence`). `correction` is the sentence with every replacement applied. The plain CLI output adds them as `# possible mistake:` and `# did you mean:` lines, and the playground shows them above the diagram, with a button that analyses the corrected sentence. The code is in [`zimankit/skills_kmr/checks.py`](../zimankit/skills_kmr/checks.py).
+
+The present copula “is” is a separate word, and its form depends on the person and on how the word before it ends:
+
+| person | after a consonant | after a vowel |
+|---|---|---|
+| 1sg | *Ez dilêr **im*** | *Ez mamoste **me*** |
+| 2sg | *Tu dilêr **î*** | *Tu mamoste **yî*** |
+| 3sg | *Ew dilêr **e*** | *Navê min Rojda **ye*** |
+| plural | *Em dilêr **in*** | *Em mamoste **ne*** |
+
+| sentence | suggestion | why |
+|---|---|---|
+| *Navê min Rojdae.* | *Navê min Rojda ye.* | after a vowel the copula is *ye*, written apart |
+| *Navê min rojda e.* | *Navê min rojda ye.* | the same, written apart |
+| *Navê min dilêr ye.* | *Navê min dilêr e.* | after a consonant the copula is *e* |
+| *Ew başe.* | *Ew baş e.* | the copula joined to a known word |
+| *Navê min dilêre.* | *dilêr e*, or *dilêre ye* | an unknown word: *dilêr* + *e*, or a word *dilêre* without the copula |
+| *Navê min Rojda.* | *Navê min Rojda ye.* | no verb and no copula |
+| *Ez baş e.* | *Ez baş im.* | the copula agrees with the subject pronoun |
+| *Min tu dîtim.* | *Min tu dîtî.* | the ergative verb agrees with the object *tu* |
+| *Ez te dibîne.* | *Ez te dibînim.* | the present verb agrees with the subject *Ez* |
+
+In a sentence with no verb, a final *me* or *ne* after a word ending in a vowel is the copula (*Ez mamoste me*, *Em mamoste ne*), not the pronoun or the negation, unless that word has the ezafe (*Ev pirtûka me*: “our book”).
+
 For Sorani, `parse` adds a warning to `notes` (shown with `--json` and in the playground) when a clause looks wrong. They are warnings, not verdicts, and appear only when the words needed to judge are there:
 
 | sentence | warning |
@@ -161,6 +192,8 @@ For Sorani, `parse` adds a warning to `notes` (shown with `--json` and in the pl
 | پیاوەکە دەچن | a singular subject with a plural verb; common usage, so it is worded as a note on usage |
 
 ## Limits
+
+- **Kurmanji mistakes.** Only the copula and verb agreement are checked, in sentences of one clause. Without the lexicon the check cannot tell whether a word such as *dilêre* is *dilêr* + *e* or a whole word, so it offers both. A sentence with no copula (*Roj baş.*, a greeting or a heading) is reported as missing one. The subject's person is known only from a pronoun; a noun subject allows the third person singular or plural.
 
 - **Unknown words.** The parser runs without the lexicon, so an unknown verb can be read as a noun, and adjectives often have the word class `NOUN`. A short list of common adjectives (Kurmanji *baş, nû, mezin…*; Sorani باش, نوێ, گەورە…) and, for Sorani, the degree endings -تر/-ترین make `amod`; any other word after the ezafe stays `nmod`, so a place name is not taken for an adjective (پیاوێکی **هەولێر**). See [chapter 9](09-ckb-morphology.md#without-a-lexicon).
 - **Several clauses.** Coordinated verbs are handled. Sorani clauses opened by a subordinator are classified, but a relative clause with no کە (پیاوەکەی دوێنێ دیتت) is not recognised. Kurmanji subordinate clauses (*ku*) are attached without being classified, and `notes` says so.

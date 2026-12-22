@@ -20,25 +20,44 @@
   <p class="status" id="status" role="status"><span class="dot"></span><span>Loading Python…</span></p>
 
   <div class="sent" id="sent">
-    <div class="sent-input">
-      <div>
-        <label class="field-label" for="s-input">A sentence in Sorani or Kurmanji</label>
-        <input type="text" id="s-input" dir="auto" spellcheck="false" autocomplete="off" value="Min pirtûka nû li dibistanê xwend.">
+    <div class="s-compose">
+      <div class="s-field">
+        <div class="s-field-head">
+          <label class="field-label" for="s-input">Type or paste a sentence in Kurmanji or Sorani</label>
+          <span class="s-detected" id="s-detected" aria-live="polite"></span>
+        </div>
+        <div class="s-box">
+          <input type="text" id="s-input" dir="auto" spellcheck="false" autocomplete="off" enterkeyhint="go" value="Min pirtûka nû li dibistanê xwend.">
+          <button class="icon-btn" type="button" id="s-clear" aria-label="Clear the sentence" title="Clear">{{icon:x}}</button>
+        </div>
       </div>
-      <div>
-        <label class="field-label" for="s-lang">Language</label>
-        <select id="s-lang"><option value="">Detect from the script</option><option value="ckb">Sorani (ckb)</option><option value="kmr">Kurmanji (kmr)</option></select>
-      </div>
-      <div>
-        <label class="field-label" for="s-order">Person-marker order (Sorani)</label>
-        <select id="s-order" data-person-order><option value="both">Accept both orders</option><option value="agent_last">Agent last: گرتمی “he caught me”</option><option value="agent_first">Agent first: گرتیم “he caught me”</option><option value="agent_last_3sg">Agent last for he/she only: گرتمی, but گرتیانم “they caught me”</option></select>
+      <div class="s-opts">
+        <div class="s-seg" role="radiogroup" aria-label="Language" id="s-lang">
+          <button type="button" role="radio" data-lang="" aria-checked="true">Detect</button>
+          <button type="button" role="radio" data-lang="kmr" aria-checked="false">Kurmanji</button>
+          <button type="button" role="radio" data-lang="ckb" aria-checked="false">Sorani</button>
+        </div>
+        <div class="s-order" id="s-order-box" hidden>
+          <label class="field-label" for="s-order">Person-marker order</label>
+          <select id="s-order" data-person-order><option value="both">Accept both orders</option><option value="agent_last">Agent last: گرتمی “he caught me”</option><option value="agent_first">Agent first: گرتیم “he caught me”</option><option value="agent_last_3sg">Agent last for he/she only: گرتمی, but گرتیانم “they caught me”</option></select>
+          <p class="hint">Sources disagree on which marker comes last when a third person agent and an object share a Sorani past verb. <a href="guide.html#person-order">Why this is a choice</a></p>
+        </div>
       </div>
     </div>
-    <p class="hint">Sources disagree on which marker comes last when a third person agent and an object share a Sorani past verb. Choose the order you use. <a href="guide.html#person-order">Why this is a choice</a></p>
-    <div id="s-examples"></div>
+    <div class="s-try">
+      <div class="s-topics" role="tablist" aria-label="Example topics" id="s-topics"></div>
+      <div id="s-examples"></div>
+    </div>
     <p id="s-trans"></p>
+    <div class="s-check" id="s-check" role="status" hidden></div>
     <div class="diagram-bar">
       <p class="panel-title">Diagram</p>
+      <div class="s-labels" role="group" aria-label="Languages of the labels" id="s-labels">
+        <span>Labels</span>
+        <button type="button" class="l-en" data-lang="en" aria-pressed="true"><i></i>English</button>
+        <button type="button" class="l-kmr" data-lang="kmr" aria-pressed="false"><i></i>Kurmanji</button>
+        <button type="button" class="l-ckb" data-lang="ckb" aria-pressed="false"><i></i>Sorani</button>
+      </div>
       <div class="actions">
         <button class="btn" type="button" id="s-reset" hidden>{{icon:x}} Show all</button>
         <button class="btn" type="button" id="c-toggle" aria-expanded="false" aria-controls="c-panel">{{icon:palette}} Colours</button>
@@ -71,7 +90,7 @@
       <pre class="code" id="s-conllu-out" dir="ltr"></pre>
       <p class="hint">One line per word: position, form, lemma, word class, features, head, relation and gloss. With the split, a range line such as <code>1-2</code> gives the written word and the lines after it its parts. Kurdish grammars disagree on whether the agent clitic of a past verb (م in من نانم خوارد) is a pronoun or agreement, so choose the one you follow: <a href="https://github.com/kanilabs/zimankit/blob/main/docs/22-sentence-structure.md#the-agent-clitic-pronoun-or-agreement">the two views</a>.</p>
     </details>
-    <p class="s-foot">Each arrow points from a word to the word that depends on it. The labels follow <a href="https://universaldependencies.org/u/dep/">Universal Dependencies</a>. The analysis comes from zimankit's own rules, so complex sentences get an approximate structure. <a href="https://github.com/kanilabs/zimankit/issues">Tell us</a> when it is wrong, or read <a href="https://github.com/kanilabs/zimankit/blob/main/docs/22-sentence-structure.md">how it works</a>.</p>
+    <p class="s-foot">Each arrow points from a word to the word that depends on it. The labels follow <a href="https://universaldependencies.org/u/dep/">Universal Dependencies</a>; switch on Kurmanji or Sorani above the diagram to see the Kurdish grammar terms as well. A term is left out where no standard one was found. The analysis comes from zimankit's own rules, so complex sentences get an approximate structure. <a href="https://github.com/kanilabs/zimankit/issues">Tell us</a> when it is wrong, or read <a href="https://github.com/kanilabs/zimankit/blob/main/docs/22-sentence-structure.md">how it works</a>.</p>
   </div>
 
   <dialog class="export" id="x-dialog" aria-labelledby="x-title">

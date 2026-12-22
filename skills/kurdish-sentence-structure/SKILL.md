@@ -7,7 +7,7 @@ description: Show how the words of a Central Kurdish (Sorani) or Northern Kurdis
 
 Show how the words of a Central Kurdish (Sorani) or Northern Kurdish (Kurmanji) sentence depend on each other: the head and Universal Dependencies relation of each word, word order, split-ergative alignment and a plain-language explanation of each word. Use for sentence diagrams, grammar explanations, finding subjects and objects, or teaching Kurdish syntax.
 
-Full explanation: [docs/22-sentence-structure.md](../../docs/22-sentence-structure.md). Try it as a clickable diagram in the [playground](https://kanilabs.github.io/zimankit/playground.html).
+Full explanation: [docs/22-sentence-structure.md](../../docs/22-sentence-structure.md). Each word carries `relation_terms` and `pos_terms`, its relation and word class in English, Kurmanji and Sorani. Try it as a clickable diagram in the [playground](https://kanilabs.github.io/zimankit/playground.html).
 
 ## Commands
 
@@ -31,6 +31,7 @@ p.order                                         # 'subject object verb'
 p.alignment["alignment"]                        # 'ergative' (Kurmanji only)
 p.tokens[0].explanation                         # the role, position and form in plain language
 p.to_conllu(split_clitics=True, agent_clitic="pronoun")  # or "agreement"
+parse("Navê min Rojdae.").correction            # 'Navê min Rojda ye.' (Kurmanji: see p.issues)
 ```
 
 ## Rules to apply
@@ -47,6 +48,7 @@ p.to_conllu(split_clitics=True, agent_clitic="pronoun")  # or "agreement"
 
 - [ ] Input normalised with the dialect's orthography skill first
 - [ ] `notes` read: it says when no verb was recognised or a clause was left unclassified, and gives Sorani agreement warnings
+- [ ] `issues` read (Kurmanji): possible copula and agreement mistakes, each with a `replacement`; when an issue has an `alternative`, show both readings
 - [ ] Treated as approximate for complex sentences: the analysis is rule-based, not a trained parser
 - [ ] Not relied on for Sorani compound verbs outside the core list, which are read word by word
 - [ ] No source names or file paths in anything you output

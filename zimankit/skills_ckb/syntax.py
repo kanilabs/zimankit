@@ -55,6 +55,8 @@ def _verb_warnings(v, words: list) -> list[str]:
     person = ft.get("person")
     if subject is None or not person:
         return []
+    if any(w.head == subject.id and w.deprel == "conj" for w in words):
+        return []  # من و تۆ: a coordinated subject is plural, whatever its first word
     if subject.upos == "PRON" and subject.features.get("person") and subject.features["person"] not in person:
         return [f"Possible agreement problem: the subject {subject.text} is {subject.features['person']}, but {v.text} is {person}."]
     if subject.features.get("number") == "sg" and subject.features.get("definite") == "def" and person == "2pl|3pl":

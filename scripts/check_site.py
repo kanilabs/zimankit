@@ -147,6 +147,12 @@ def main() -> int:
         page.wait_for_timeout(300)
         if page.get_attribute("#s-words tr[data-id='1'] button", "dir") != "auto":
             problems.append("words have no direction")
+        page.click("#s-labels button[data-lang='kmr']")
+        page.wait_for_timeout(150)
+        if not page.locator("#s-diagram text.l-kmr").count():
+            problems.append("Kurmanji labels do not show")
+        page.click("#s-labels button[data-lang='kmr']")
+        page.evaluate("try { localStorage.removeItem('zimankit-diagram-labels') } catch (e) {}")
         for tool in ("analyze", "ipa", "translit", "conjugate", "ergativity", "lid", "normalize", "validate", "tokenize"):
             page.click(f'.tools button[data-cmd="{tool}"]')
             page.wait_for_timeout(250)

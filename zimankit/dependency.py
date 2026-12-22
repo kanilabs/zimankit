@@ -54,11 +54,20 @@ RELATIONS = {
     "compound:lvc": ("compound verb part", "the noun of a compound verb with a light verb, such as کار in کار کردن"),
     "dep": ("other", "a word whose relation the rules could not classify; attached to the verb"),
 }
-KURDISH_TERMS = {  # standard grammar terms: (Kurmanji, Sorani)
+# Kurdish names for the relations and the word classes: (Kurmanji, Sorani).  Only terms found in a grammar,
+# the glossary (docs/20-glossary.md) or the Kurmanji Wiktionary headings; "" where none was found.
+RELATION_TERMS = {
     "nsubj": ("kirde", "بکەر"), "obj": ("bireser", "بەرکار"), "case": ("daçek", "ئامرازی پەیوەندی"),
-    "nsubj:pass": ("", "جێگری بکەر"), "compound:lvc": ("", "کاری لێکدراو"),
-    "NOUN": ("navdêr", "ناو"), "PROPN": ("navdêr", "ناو"), "ADJ": ("rengdêr", "ئاوەڵناو"), "PRON": ("cînav", "جێناو"),
+    "nsubj:pass": ("", "جێگری بکەر"), "compound:lvc": ("", "کاری لێکدراو"), "cop": ("", "کاری ناتەواو"),
+    "amod": ("", "دیارخەر"), "nmod": ("", "دیارخەر"), "nmod:poss": ("", "دیارخەر"),
+    "cc": ("girêdek", "ئامرازی لێکدەر"), "mark": ("", "ئامرازی گەیەنەر"), "compound:prt": ("pêşlêker", "پێشگر"),
+    "advcl": ("", "ڕستەی شوێنکەوتوو"), "ccomp": ("", "ڕستەی شوێنکەوتوو"), "acl:relcl": ("", "ڕستەی شوێنکەوتوو"),
+}
+POS_TERMS = {
+    "NOUN": ("navdêr", "ناو"), "PROPN": ("serenav", "ناو"), "ADJ": ("rengdêr", "ئاوەڵناو"), "PRON": ("cînav", "جێناو"),
     "ADV": ("hoker", "ئاوەڵکار"), "VERB": ("lêker", "کردار"), "NUM": ("hejmar", "ژمارە"),
+    "ADP": ("daçek", "ئامرازی پەیوەندی"), "CCONJ": ("girêdek", "ئامرازی لێکدەر"), "SCONJ": ("", "ئامرازی گەیەنەر"),
+    "INTJ": ("baneşan", ""),
 }
 POS_NAMES = {
     "NOUN": "noun", "PROPN": "proper noun", "PRON": "pronoun", "ADJ": "adjective", "VERB": "verb", "AUX": "auxiliary",
@@ -89,7 +98,9 @@ class Word:
     position: str = ""  # where the word stands, relative to its head
     detail: str = ""  # what the word's form says
     explanation: str = ""  # relation, meaning, position and detail as one text
-    kurdish: str = ""  # standard Kurdish grammar term for the role or word class, when there is one
+    kurdish: str = ""  # standard Kurdish grammar term for the role or word class, in the sentence's language
+    relation_terms: dict[str, str] = field(default_factory=dict)  # the relation named in en, kmr and ckb
+    pos_terms: dict[str, str] = field(default_factory=dict)  # the word class named in en, kmr and ckb
 
 
 @dataclass
@@ -100,6 +111,8 @@ class Parse:
     order: str = ""  # e.g. "subject object verb"
     alignment: dict | None = None  # Kurmanji: the split-ergativity record
     notes: list[str] = field(default_factory=list)
+    issues: list[dict] = field(default_factory=list)  # Kurmanji: possible mistakes, each with a suggested fix
+    correction: str = ""  # the sentence with every issue's suggested fix applied, when there are issues
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -343,6 +356,30 @@ def _sorani_clitics(words: list[Word], an) -> None:
                 last.features = {"copula": _PERSON[end]}
 
 
+def _kmr_vowel_copula(words: list[Word]) -> None:
+    """me and ne at the end of a sentence with no verb, after a word ending in a vowel, are the copula
+    (Ez mamoste me, Em mamoste ne), not the pronoun "we" or the negation."""
+    content = [w for w in words if w.upos != "PUNCT"]
+    if len(content) < 2 or any(w.upos == "VERB" or w.features.get("copula") for w in content):
+        return
+    last, before = content[-1], content[-2]
+    person = {"me": "1sg", "ne": "pl"}.get(last.text.lower())
+    if person and before.upos in NOMINAL and before.text[-1:].lower() in "aeêiîouû" and not before.features.get("ezafe"):
+        last.upos, last.lemma, last.segmentation, last.features = "AUX", last.text.lower(), last.text, {"copula": "yes", "person": person}
+
+
+def _apply(sentence: str, toks, issues: list[dict]) -> str:
+    """*sentence* with each issue's replacement in place of the tokens it covers."""
+    out = sentence
+    for i in sorted(issues, key=lambda i: i["start"], reverse=True):
+        a, b = toks[i["start"] - 1].start, toks[i["end"] - 1].end
+        new = i["replacement"]
+        if out[a:b][:1].isupper():
+            new = new[:1].upper() + new[1:]
+        out = out[:a] + new + out[b:]
+    return out if issues else ""
+
+
 def _explain_position(w: Word, words: list[Word], lang: str) -> str:
     if w.head == 0:
         return f"Word {w.id} of {len(words)}, the root."
@@ -379,6 +416,8 @@ def parse(sentence: str, lang: str | None = None, person_order: str = "both") ->
     if lang == "ckb":
         _join_split_verbs(words, an)
         _sorani_clitics(words, an)
+    else:
+        _kmr_vowel_copula(words)
     p = Parse(sentence, lang, words)
     if not words:
         return p
@@ -387,17 +426,26 @@ def parse(sentence: str, lang: str | None = None, person_order: str = "both") ->
         from .skills_ckb.syntax import agreement_warnings
 
         p.notes += agreement_warnings(words, an.verbs)
+    else:
+        from .skills_kmr.checks import agreement_issue, copula_issues
+
+        p.issues = copula_issues(words) + agreement_issue(words, p.alignment, an.verbs)
+        p.correction = _apply(sentence, toks, p.issues)
+        for i in p.issues:  # the other reading, when the check offers two
+            i["alternative_sentence"] = _apply(sentence, toks, [{**i, "replacement": i["alternative"]}]) if i["alternative"] else ""
     for w in words:
         w.relation, w.meaning = RELATIONS[w.deprel]
         if w.deprel == "root" and w.upos != "VERB":
             w.relation, w.meaning = "predicate", "the main statement of the sentence: the other words depend on it"
-        terms = KURDISH_TERMS.get(w.deprel) or (KURDISH_TERMS.get(w.upos) if w.deprel in ("root", "dep") else None)
-        w.kurdish = terms[0 if lang == "kmr" else 1] if terms else ""
-        if lang == "ckb" and w.deprel == "nsubj" and words[w.head - 1].upos != "VERB":
-            w.kurdish = "نیهاد"  # the subject of a predicate
-        if lang == "ckb" and w.deprel == "root" and w.upos != "VERB":
-            w.kurdish = "تەواوکەری کاری ناتەواو"
         w.pos_name = POS_NAMES.get(w.upos, w.upos.lower())
+        kmr, ckb = RELATION_TERMS.get(w.deprel, ("", ""))
+        if w.deprel == "nsubj" and words[w.head - 1].upos != "VERB":
+            ckb = "نیهاد"  # the subject of a predicate
+        if w.deprel == "root" and w.upos != "VERB":
+            ckb = "تەواوکەری کاری ناتەواو"
+        w.relation_terms = {"en": w.relation, "kmr": kmr, "ckb": ckb}
+        w.pos_terms = dict(zip(("en", "kmr", "ckb"), (w.pos_name, *POS_TERMS.get(w.upos, ("", "")))))
+        w.kurdish = w.relation_terms[lang] or (w.pos_terms[lang] if w.deprel in ("root", "dep") else "")
         w.position = _explain_position(w, words, lang)
         w.detail = _detail(w, p)
         w.explanation = f"{w.relation.capitalize()}: {w.meaning}. {w.position} {w.detail}"
@@ -532,7 +580,7 @@ def _attach(p: Parse) -> None:
         link(cop, root, "cop")
     elif root.upos != "VERB" and not root.features.get("copula"):
         p.notes.append("No verb was recognised; the last word is taken as the predicate (often a noun or adjective"
-                       " with a copula such as -e / -ە).")
+                       + (" followed by the copula e / ye, written apart)." if lang == "kmr" else " with the copula -ە)."))
     for v in main:
         if v is root:
             continue

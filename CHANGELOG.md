@@ -4,6 +4,24 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-21
+
+The lexicon is that of 0.7.1, and the lexicon bundle stays on the [0.7.1 release](https://github.com/kanilabs/zimankit/releases/tag/v0.7.1).
+
+### Added
+
+- **Kurmanji mistakes with a suggested fix.** `parse` returns `issues` and `correction`: the copula joined to its word or in the wrong form (*Navê min Rojdae.* → *Navê min Rojda ye.*, *dilêr ye* → *dilêr e*, *Ew başe.* → *Ew baş e.*), a missing copula, a copula that does not agree with the subject pronoun (*Ez baş e.* → *Ez baş im.*), and a verb that does not agree (*Min tu dîtim.* → *Min tu dîtî.*, *Ez te dibîne.* → *Ez te dibînim.*). The playground marks the word and offers the corrected sentence; `zimankit parse` prints them as `#` lines. New module `zimankit/skills_kmr/checks.py`; see [chapter 22](docs/22-sentence-structure.md#kurmanji-mistakes-and-their-fix).
+
+- **A redesigned playground.** The sentence tool has a clearer input with a clear button and a Detect / Kurmanji / Sorani choice, 39 example sentences grouped by topic, each with its translation, and a badge that says which language was detected.
+- **Diagram labels in three languages.** Buttons above the diagram show the relation and word class of each word in English, Kurmanji, Sorani or any combination, each in its own colour; English alone is the default. The exported image draws the same labels.
+- **`relation_terms` and `pos_terms`** on each word of `parse`: the relation and word class in `en`, `kmr` and `ckb`, from the Kurdish grammars used by the project. A term with no source is left empty.
+
+### Fixed
+
+- **Kurmanji agreement:** a bare noun in the direct case is singular or plural (*Zarok li baxçe dilîzin.*, *Min sêv xwarin.* are no longer flagged).
+- **Sorani agreement:** a coordinated subject is plural, so *من و تۆ دەچینە بازاڕ.* no longer gets an agreement note.
+- **Kurmanji:** a preposition with a case or ezafe ending is a noun (*navê min* “my name”, not the adposition *nav*), and a final *me* / *ne* after a vowel in a sentence with no verb is the copula (*Ez mamoste me*).
+
 ## [0.7.2] - 2026-12-15
 
 Documentation only: the toolkit and the lexicon are those of 0.7.1, and the lexicon bundle stays on the [0.7.1 release](https://github.com/kanilabs/zimankit/releases/tag/v0.7.1).
@@ -243,7 +261,8 @@ The first release.
 - **Releases**: wheel, sdist, a Debian package and source archives, built by `scripts/build_release.sh` and published by GitHub Actions when a version tag is pushed. Continuous integration runs the tests on Python 3.11 to 3.13.
 - **Website**: <https://kanilabs.github.io/zimankit/> has the guide, the story of the logo, the brand kit and a live playground that runs zimankit in the browser.
 
-[Unreleased]: https://github.com/kanilabs/zimankit/compare/v0.7.2...develop
+[Unreleased]: https://github.com/kanilabs/zimankit/compare/v0.8.0...develop
+[0.8.0]: https://github.com/kanilabs/zimankit/compare/v0.7.2...v0.8.0
 [0.7.2]: https://github.com/kanilabs/zimankit/compare/v0.7.1...v0.7.2
 [0.7.1]: https://github.com/kanilabs/zimankit/compare/v0.7.0...v0.7.1
 [0.7.0]: https://github.com/kanilabs/zimankit/compare/v0.6.0...v0.7.0

@@ -28,7 +28,7 @@ def contrast(a: str, b: str) -> float:
 
 @pytest.mark.parametrize("theme", [LIGHT, DARK], ids=["light", "dark"])
 def test_text_contrast(theme):
-    text = ["foreground", "muted-foreground", "destructive", "ok"] + [k for k in theme if k.startswith("rel-")]
+    text = ["foreground", "muted-foreground", "destructive", "ok"] + [k for k in theme if k.startswith(("rel-", "lang-"))]
     for fg in text:
         for bg in ("background", "card", "surface", "muted"):
             assert contrast(theme[fg], theme[bg]) >= 4.5, f"{fg} on {bg}: {contrast(theme[fg], theme[bg]):.2f}"
@@ -122,3 +122,32 @@ def test_learn_links_point_at_real_pages():
     paths = re.findall(r'"([\w/.-]+\.md)"', learn)
     assert len(paths) > 40
     assert [p for p in paths if not (root / "docs" / p).exists()] == []
+
+
+SENTENCE = (Path(__file__).resolve().parents[1] / "site" / "js" / "sentence.js").read_text(encoding="utf-8")
+
+
+def _examples():
+    topics = re.findall(r'^    \["([^"]+)", \[\n(.*?)^    \]\],', SENTENCE, re.M | re.S)
+    return [(name, lang, s) for name, body in topics for lang, s in re.findall(r'\["(kmr|ckb)", "([^"]+)", "', body)]
+
+
+def test_playground_examples_parse_as_they_say():
+    from zimankit import parse
+
+    examples = _examples()
+    assert len(examples) >= 35 and {t for t, _, _ in examples} >= {"Everyday", "To be", "Past tense", "Mistakes to fix"}
+    for topic, lang, sentence in examples:
+        p = parse(sentence)
+        assert p.lang == lang, sentence
+        problems = [n for n in p.notes if n.startswith(("Possible agreement problem", "No verb was recognised"))]
+        if topic == "Mistakes to fix":
+            assert p.issues and p.correction != sentence, sentence
+        else:
+            assert not p.issues and not problems, (sentence, p.issues, problems)
+
+
+def test_diagram_label_languages():
+    assert "zimankit-diagram-labels" in SENTENCE and 'let langs' in SENTENCE
+    for lang in ("en", "kmr", "ckb"):
+        assert f'data-lang="{lang}"' in (Path(__file__).resolve().parents[1] / "site" / "pages" / "playground.html").read_text(encoding="utf-8")
