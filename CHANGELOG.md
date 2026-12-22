@@ -4,6 +4,10 @@ All notable changes to zimankit are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-21
+
+The lexicon is that of 0.7.1, and the lexicon bundle stays on the [0.7.1 release](https://github.com/kanilabs/zimankit/releases/tag/v0.7.1).
+
 ### Added
 
 - **Kurmanji mistakes with a suggested fix.** `parse` returns `issues` and `correction`: the copula joined to its word or in the wrong form (*Navê min Rojdae.* → *Navê min Rojda ye.*, *dilêr ye* → *dilêr e*, *Ew başe.* → *Ew baş e.*), a missing copula, a copula that does not agree with the subject pronoun (*Ez baş e.* → *Ez baş im.*), and a verb that does not agree (*Min tu dîtim.* → *Min tu dîtî.*, *Ez te dibîne.* → *Ez te dibînim.*). The playground marks the word and offers the corrected sentence; `zimankit parse` prints them as `#` lines. New module `zimankit/skills_kmr/checks.py`; see [chapter 22](docs/22-sentence-structure.md#kurmanji-mistakes-and-their-fix).
@@ -257,7 +261,8 @@ The first release.
 - **Releases**: wheel, sdist, a Debian package and source archives, built by `scripts/build_release.sh` and published by GitHub Actions when a version tag is pushed. Continuous integration runs the tests on Python 3.11 to 3.13.
 - **Website**: <https://kanilabs.github.io/zimankit/> has the guide, the story of the logo, the brand kit and a live playground that runs zimankit in the browser.
 
-[Unreleased]: https://github.com/kanilabs/zimankit/compare/v0.7.2...develop
+[Unreleased]: https://github.com/kanilabs/zimankit/compare/v0.8.0...develop
+[0.8.0]: https://github.com/kanilabs/zimankit/compare/v0.7.2...v0.8.0
 [0.7.2]: https://github.com/kanilabs/zimankit/compare/v0.7.1...v0.7.2
 [0.7.1]: https://github.com/kanilabs/zimankit/compare/v0.7.0...v0.7.1
 [0.7.0]: https://github.com/kanilabs/zimankit/compare/v0.6.0...v0.7.0
