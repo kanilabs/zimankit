@@ -176,13 +176,15 @@
     const font = window.zkSentence.fontStack();
     const colour = (w) => palette[window.zkSentence.groupOf(w)];
     c.lineCap = "round";
+    // English in the relation's colour, Kurmanji and Sorani in their own (one colour for the single-colour preset)
+    const ink = (l, w) => (l === "en" ? colour(w) : preset === "Single colour" ? palette.root : t["lang-" + l]);
     const label = (w, x, y) => {
-      const s = window.zkSentence.label(w);
-      c.font = `700 13px ${font}`;
-      const lw = c.measureText(s).width + 10;
+      const ls = g.lines(w);
+      const h = 18 + 15 * (ls.length - 1);
+      const lw = g.labelW(w) + 10;
       c.fillStyle = t.background;
-      c.fillRect(x - lw / 2, y - 9, lw, 18);
-      text(c, s, x, y + 4.5, c.font, colour(w), "center");
+      c.fillRect(x - lw / 2, y - h / 2, lw, h);
+      ls.forEach((l, k) => text(c, l.text, x, y - h / 2 + 13.5 + 15 * k, `${l.lang === "en" ? 700 : 600} 13px ${font}`, ink(l.lang, w), "center"));
     };
     g.arcs.forEach((a) => {
       const xd = g.px(a.id) + g.port[a.id + "d"];
@@ -213,7 +215,7 @@
       c.strokeStyle = colour(g.root);
       c.lineWidth = 2;
       c.beginPath();
-      c.moveTo(x, 26);
+      c.moveTo(x, g.top - 6);
       c.lineTo(x, g.y0 - 9);
       c.stroke();
       c.fillStyle = colour(g.root);
@@ -222,13 +224,14 @@
       c.lineTo(x + 5, g.y0 - 10);
       c.lineTo(x, g.y0 - 2);
       c.fill();
-      label(g.root, Math.min(Math.max(x, 60), g.total - 60), 15);
+      const lw = g.labelW(g.root) + 10;
+      label(g.root, Math.min(Math.max(x, lw / 2 + 2), g.total - lw / 2 - 2), 6 + (18 + 15 * (g.lines(g.root).length - 1)) / 2);
     }
     g.toks.forEach((w) => {
       const x = g.px(w.id);
       text(c, w.text, x, g.y0 + 28, `700 20px ${font}`, colour(w), "center");
-      text(c, w.pos_name, x, g.y0 + 47, `500 12px ${font}`, t["muted-foreground"], "center");
-      if (w.segmentation !== w.text) text(c, w.segmentation, x, g.y0 + 66, `12px ${font}`, t["muted-foreground"], "center");
+      g.posLines(w).forEach((l, k) => { if (l.text) text(c, l.text, x, g.posY(k), `500 12px ${font}`, l.lang === "en" ? t["muted-foreground"] : ink(l.lang, w), "center"); });
+      if (w.segmentation !== w.text) text(c, w.segmentation, x, g.segY, `12px ${font}`, t["muted-foreground"], "center");
     });
   }
 

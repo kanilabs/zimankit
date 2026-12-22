@@ -23,18 +23,69 @@ window.zkPersonOrder = (function () {
 })();
 
 (function () {
-  const EXAMPLES = [
-    ["Min pirtûka nû li dibistanê xwend.", "I read the new book at school."],
-    ["Jina min nan dixwe.", "My wife eats bread."],
-    ["Ez û tu diçin bajêr.", "You and I go to the city."],
-    ["Min tu dîtî.", "I saw you. The verb agrees with the object."],
-    ["Min tu dîtim.", "A mistake on purpose: the verb should agree with the object “tu”."],
-    ["کوڕەکە کتێبێکی نوێی لە قوتابخانە خوێندەوە.", "The boy read a new book at school."],
-    ["من دەچمە ماڵەوە.", "I go home."],
-    ["ئەو پیاوە باشە.", "That man is good."],
-    ["من و تۆ دەچینە بازاڕ.", "You and I go to the market."],
-    ["گرتمیان.", "They caught me with the agent last; گرتیانم puts it first. Set the person-marker order."],
+  // Example sentences by topic: [language, sentence, translation]. Every one is parsed in tests/test_site.py.
+  const TOPICS = [
+    ["Everyday", [
+      ["kmr", "Jina min nan dixwe.", "My wife eats bread."],
+      ["kmr", "Ez diçim dibistanê.", "I go to school."],
+      ["kmr", "Ez û tu diçin bajêr.", "You and I go to the city."],
+      ["kmr", "Zarok li baxçe dilîzin.", "The children play in the garden. A bare noun can be singular or plural."],
+      ["ckb", "باوکم نان دەخوات.", "My father eats bread."],
+      ["ckb", "من دەچمە ماڵەوە.", "I go home."],
+      ["ckb", "من و تۆ دەچینە بازاڕ.", "You and I go to the market."],
+      ["ckb", "ئێوە بە کوردی قسە دەکەن.", "You speak Kurdish. قسە کردن is a compound verb."],
+    ]],
+    ["To be", [
+      ["kmr", "Navê min Rojda ye.", "My name is Rojda. After a vowel the copula is ye."],
+      ["kmr", "Navê min Dilêr e.", "My name is Dilêr. After a consonant the copula is e."],
+      ["kmr", "Ez mamoste me.", "I am a teacher."],
+      ["kmr", "Tu çawa yî?", "How are you?"],
+      ["kmr", "Bajar mezin e.", "The city is big."],
+      ["ckb", "ئەو پیاوە باشە.", "That man is good. The copula -ە is joined to باش."],
+      ["ckb", "ئەم ماڵە گەورەیە.", "This house is big."],
+      ["ckb", "ئێمە مامۆستاین.", "We are teachers."],
+      ["ckb", "هاوڕێکەم پزیشکە.", "My friend is a doctor."],
+    ]],
+    ["Past tense", [
+      ["kmr", "Min pirtûka nû li dibistanê xwend.", "I read the new book at school."],
+      ["kmr", "Min tu dîtî.", "I saw you. The past of a transitive verb agrees with the object."],
+      ["kmr", "Wê nameyek nivîsî.", "She wrote a letter. The agent wê is in the oblique case."],
+      ["kmr", "Ew hat malê.", "He came home. An intransitive verb agrees with its subject."],
+      ["ckb", "کوڕەکە کتێبێکی نوێی لە قوتابخانە خوێندەوە.", "The boy read a new book at school."],
+      ["ckb", "ئەو نامەیەکی نووسی.", "She wrote a letter."],
+      ["ckb", "نانم خوارد.", "I ate bread. The agent is the clitic -م on the object."],
+      ["ckb", "گرتمیان.", "They caught me with the agent last; گرتیانم puts it first. Set the person-marker order."],
+    ]],
+    ["Places and possession", [
+      ["kmr", "Mala me li gund e.", "Our house is in the village."],
+      ["kmr", "Keçik li malê ye.", "The girl is at home."],
+      ["kmr", "Ez ji Amedê me.", "I am from Amed."],
+      ["kmr", "Hevalê min doktor e.", "My friend is a doctor. Ezafe -ê joins heval and min."],
+      ["kmr", "Pirtûka sor li ser maseyê ye.", "The red book is on the table."],
+      ["ckb", "کتێبی من لەسەر مێزەکەیە.", "My book is on the table. Ezafe -ی joins کتێب and من."],
+      ["ckb", "کچەکە لە ماڵەوەیە.", "The girl is at home."],
+      ["ckb", "ئەوان چوون بۆ بازاڕ.", "They went to the market."],
+    ]],
+    ["Mistakes to fix", [
+      ["kmr", "Navê min rojdae.", "A mistake on purpose: the copula is written apart, and after a vowel it is ye."],
+      ["kmr", "Navê min Rojda e.", "A mistake on purpose: after a vowel the copula is ye."],
+      ["kmr", "Ez mamoste ne.", "A mistake on purpose: ne is the plural copula; ez takes me."],
+      ["kmr", "Min tu dîtim.", "A mistake on purpose: the verb should agree with the object “tu”."],
+      ["kmr", "Ez te dibîne.", "A mistake on purpose: the present verb agrees with the subject “ez”."],
+      ["kmr", "Ez hatin.", "A mistake on purpose: an intransitive verb agrees with its subject."],
+    ]],
   ];
+  const EXAMPLES = TOPICS.flatMap(([, list]) => list);
+  const LANGS = [["en", "English"], ["kmr", "Kurmanji"], ["ckb", "Sorani"]];
+  const LABELS_KEY = "zimankit-diagram-labels";
+  let langs = (function () { // the languages of the labels, in this order, at least one
+    let v = ["en"];
+    try { v = JSON.parse(localStorage.getItem(LABELS_KEY)) || v; } catch (e) { /* storage blocked */ }
+    v = LANGS.map(([k]) => k).filter((k) => Array.isArray(v) && v.includes(k));
+    return v.length ? v : ["en"];
+  })();
+  let topic = 0;
+  let langChoice = ""; // "" detects from the script
   const GROUP = {
     root: "root", nsubj: "nsubj", "nsubj:pass": "nsubj", obj: "obj", obl: "obl", case: "case", amod: "mod", nmod: "mod", "nmod:poss": "mod",
     det: "det", nummod: "det", conj: "conj", cc: "conj", advmod: "adv", aux: "fn", cop: "fn", mark: "fn", punct: "fn", dep: "fn", "compound:prt": "fn", "compound:lvc": "fn", advcl: "conj", ccomp: "conj", "acl:relcl": "conj",
@@ -65,13 +116,27 @@ window.zkPersonOrder = (function () {
   const ctx = document.createElement("canvas").getContext("2d");
   function width(text, font) { ctx.font = font; return ctx.measureText(text).width; }
   const groupOf = (w) => "g-" + (GROUP[w.deprel] || "fn");
-  const label = (w) => w.relation + (w.kurdish ? " · " + w.kurdish : "");
+  // The relation's name in each chosen language that has one (English when none has), and the word class
+  // in every chosen language, "" where there is no term, so the rows line up under the words.
+  const terms = (w, key, fallback) => (w[key] || {}).en !== undefined ? w[key] : { en: fallback };
+  const lines = (w) => {
+    const t = terms(w, "relation_terms", w.relation);
+    const out = langs.filter((l) => t[l]).map((l) => ({ lang: l, text: t[l] }));
+    return out.length ? out : [{ lang: "en", text: w.relation }];
+  };
+  const posLines = (w) => { const t = terms(w, "pos_terms", w.pos_name); return langs.map((l) => ({ lang: l, text: t[l] || "" })); };
+  const label = (w) => lines(w).map((x) => x.text).join(" · ");
+  const LH = 15; // the step between the lines of a label
+  const labelFont = (l) => (l === "en" ? "700 13px " : "600 13px ") + fontStack();
   const byId = (id) => parsed.tokens[id - 1];
   const dependents = (w) => parsed.tokens.filter((d) => d.head === w.id);
 
   // Word and arrow positions, in diagram units. The page and the image export both draw from this.
   function geometry(opts) {
-    const { gap = 26, step = 36 } = opts || {}; // the export tightens the columns and raises the arrows to fit its format
+    const { gap = 26 } = opts || {}; // the export tightens the columns and raises the arrows to fit its format
+    const labelH = 18 + LH * (langs.length - 1); // the tallest label
+    const step = Math.max((opts && opts.step) || 36, labelH + 18);
+    const labelW = (w) => Math.max(...lines(w).map((x) => width(x.text, labelFont(x.lang))));
     const toks = parsed.tokens;
     const rtl = parsed.lang === "ckb";
     const arcs = toks.filter((w) => w.head > 0 && w.upos !== "PUNCT");
@@ -79,14 +144,14 @@ window.zkPersonOrder = (function () {
 
     // columns: wide enough for the word, its class and form, and for the label of a one-step arrow
     const cols = toks.map((w) => Math.max(
-      width(w.text, `700 20px ${font}`), width(w.pos_name, `500 12px ${font}`),
+      width(w.text, `700 20px ${font}`), ...posLines(w).map((x) => width(x.text, `500 12px ${font}`)),
       w.segmentation !== w.text ? width(w.segmentation, `12px ${font}`) : 0, 34) + gap);
     const centre = [];
     let x = 10;
     cols.forEach((c) => { centre.push(x + c / 2); x += c; });
     arcs.filter((a) => Math.abs(a.id - a.head) === 1).forEach((a) => {
       const i = Math.min(a.id, a.head) - 1;
-      const need = width(label(a), `700 13px ${font}`) + gap - 4 - (centre[i + 1] - centre[i]);
+      const need = labelW(a) + gap - 4 - (centre[i + 1] - centre[i]);
       if (need > 0) for (let k = i + 1; k < centre.length; k++) centre[k] += need;
       if (need > 0) x += need;
     });
@@ -108,7 +173,8 @@ window.zkPersonOrder = (function () {
     });
     const maxLevel = Math.max(0, ...Object.values(level));
     const rise = (l) => 24 + l * step;
-    const y0 = rise(maxLevel) + 44;
+    const top = 6 + labelH + 8; // below the root's label
+    const y0 = rise(maxLevel) + labelH * 1.5 + 17;
 
     // ports: arrows meeting at a word fan out, the longest nearest the middle
     const port = {};
@@ -121,7 +187,11 @@ window.zkPersonOrder = (function () {
           .forEach((a, i) => { port[a.id + (a.id === w.id ? "d" : "h")] = side * Math.min(4 + i * 7, 22); });
       });
     });
-    return { toks, rtl, arcs, cols, total, px, level, rise, y0, port, maxLevel, height: y0 + 92, root: toks.find((w) => w.head === 0) };
+    const rows = langs.length - 1;
+    const posY = (k) => y0 + 47 + LH * k;
+    return { toks, rtl, arcs, cols, total, px, level, rise, y0, port, maxLevel, labelH, top, posY, segY: posY(rows) + 19,
+      boxH: (seg) => 60 + LH * rows + (seg ? 18 : 0), height: y0 + 92 + LH * rows, lines, posLines, labelW,
+      root: toks.find((w) => w.head === 0) };
   }
 
   function draw() {
@@ -129,9 +199,19 @@ window.zkPersonOrder = (function () {
     box.replaceChildren();
     const toks = parsed.tokens;
     if (!toks.length) return;
-    const { rtl, arcs, cols, total, px, level, rise, y0, port } = geometry();
+    const g0 = geometry();
+    const { rtl, arcs, cols, total, px, level, rise, y0, port, labelH, top, height } = g0;
 
-    const svg = el("svg", { width: total, height: y0 + 92, viewBox: `0 0 ${total} ${y0 + 92}`, role: "group" }, box);
+    // a label: one line per chosen language, centred on (x, cy); English in the relation's colour
+    const tag = (parent, w, x, cy) => {
+      const ls = lines(w);
+      const h = 18 + LH * (ls.length - 1);
+      const lw = g0.labelW(w) + 10;
+      el("rect", { x: x - lw / 2, y: cy - h / 2, width: lw, height: h, rx: 4 }, parent);
+      ls.forEach((l, k) => el("text", { class: "l-" + l.lang, x, y: cy - h / 2 + 13 + LH * k, dir: l.lang === "ckb" ? "rtl" : "ltr" }, parent, l.text));
+      return lw;
+    };
+    const svg = el("svg", { width: total, height, viewBox: `0 0 ${total} ${height}`, role: "group" }, box);
     arcs.forEach((a) => {
       const xd = px(a.id) + port[a.id + "d"];
       const xh = px(a.head) + port[a.id + "h"];
@@ -142,26 +222,20 @@ window.zkPersonOrder = (function () {
       el("path", { class: "arc", d }, g);
       el("path", { class: "tip", d: `M${xd - 5} ${y - 8} L${xd + 5} ${y - 8} L${xd} ${y} Z` }, g);
       el("path", { class: "hit", d }, g);
-      const lab = el("g", { class: "lab" }, g);
-      const t = label(a);
-      const lw = width(t, `700 13px ${fontStack()}`) + 10;
-      const mid = (xd + xh) / 2;
-      el("rect", { x: mid - lw / 2, y: y - h - 9, width: lw, height: 18, rx: 4 }, lab);
-      el("text", { x: mid, y: y - h + 4 }, lab, t);
+      tag(el("g", { class: "lab" }, g), a, (xd + xh) / 2, y - h);
       g.addEventListener("click", (e) => { e.stopPropagation(); choose(a.id); });
     });
 
     const root = toks.find((w) => w.head === 0);
     if (root) {
       const g = el("g", { class: `edge ${groupOf(root)}`, "data-dep": root.id, "data-head": root.id, "data-rel": root.relation }, svg);
-      el("path", { class: "arc", d: `M${px(root.id)} 26 V${y0 - 9}` }, g);
+      const from = top - 6; // just below the root's label
+      el("path", { class: "arc", d: `M${px(root.id)} ${from} V${y0 - 9}` }, g);
       el("path", { class: "tip", d: `M${px(root.id) - 5} ${y0 - 10} L${px(root.id) + 5} ${y0 - 10} L${px(root.id)} ${y0 - 2} Z` }, g);
-      el("path", { class: "hit", d: `M${px(root.id)} 26 V${y0 - 9}` }, g);
-      const lab = el("g", { class: "lab" }, g);
-      const lw = width(label(root), `700 13px ${fontStack()}`) + 10;
+      el("path", { class: "hit", d: `M${px(root.id)} ${from} V${y0 - 9}` }, g);
+      const lw = g0.labelW(root) + 10;
       const lx = Math.min(Math.max(px(root.id), lw / 2 + 2), total - lw / 2 - 2);
-      el("rect", { x: lx - lw / 2, y: 6, width: lw, height: 18, rx: 4 }, lab);
-      el("text", { x: lx, y: 19 }, lab, label(root));
+      tag(el("g", { class: "lab" }, g), root, lx, 6 + (18 + LH * (lines(root).length - 1)) / 2);
       g.addEventListener("click", (e) => { e.stopPropagation(); choose(root.id); });
     }
 
@@ -170,11 +244,11 @@ window.zkPersonOrder = (function () {
       const seg = w.segmentation !== w.text;
       const wrong = (parsed.issues || []).some((x) => w.id >= x.start && w.id <= x.end);
       const g = el("g", { class: `w ${groupOf(w)}${wrong ? " err" : ""}`, tabindex: 0, role: "button", "data-id": w.id,
-        "aria-label": `${w.text}: ${w.relation}, ${w.pos_name}${wrong ? ", possible mistake" : ""}` }, svg);
-      el("rect", { x: cx - cols[i] / 2 + 3, y: y0 + 2, width: cols[i] - 6, height: seg ? 78 : 60, rx: 8 }, g);
+        "aria-label": `${w.text}: ${label(w)}, ${posLines(w).map((x) => x.text).filter(Boolean).join(" · ")}${wrong ? ", possible mistake" : ""}` }, svg);
+      el("rect", { x: cx - cols[i] / 2 + 3, y: y0 + 2, width: cols[i] - 6, height: g0.boxH(seg), rx: 8 }, g);
       el("text", { class: "t", x: cx, y: y0 + 28 }, g, w.text);
-      el("text", { class: "p", x: cx, y: y0 + 47 }, g, w.pos_name);
-      if (seg) el("text", { class: "s", x: cx, y: y0 + 66 }, g, w.segmentation);
+      posLines(w).forEach((x, k) => { if (x.text) el("text", { class: "p l-" + x.lang, x: cx, y: g0.posY(k), dir: x.lang === "ckb" ? "rtl" : "ltr" }, g, x.text); });
+      if (seg) el("text", { class: "s", x: cx, y: g0.segY }, g, w.segmentation);
       g.addEventListener("click", (e) => { e.stopPropagation(); choose(w.id); revealPanel(); });
       g.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") { e.preventDefault(); choose(w.id); }
@@ -274,6 +348,14 @@ window.zkPersonOrder = (function () {
     if (w.kurdish) { role.append(" · "); html("span", "ku", role, w.kurdish); }
     html("p", "", panel, w.meaning.charAt(0).toUpperCase() + w.meaning.slice(1) + ".");
     const dl = html("dl", "", panel);
+    row(dl, "Names", (d) => LANGS.forEach(([l, name]) => {
+      const rel = terms(w, "relation_terms", w.relation)[l];
+      const cls = terms(w, "pos_terms", w.pos_name)[l];
+      if (!rel && !cls) return;
+      const c = html("span", "chip l-" + l, d);
+      html("small", "", c, name);
+      html("span", "", c, [rel, cls].filter(Boolean).join(" · "));
+    }));
     row(dl, "Position", (d) => { d.textContent = w.position; });
     row(dl, "Depends on", (d) => {
       if (w.head) d.append(chipFor(byId(w.head), byId(w.head).relation));
@@ -413,25 +495,61 @@ window.zkPersonOrder = (function () {
     issues.forEach((x) => { if (x.alternative_sentence) { html("span", "", fix, "or"); offer(x.alternative_sentence); } });
   }
 
+  // The language the parse used, and the Sorani-only person-marker option.
+  function detected() {
+    const l = parsed && parsed.lang;
+    const badge = $("s-detected");
+    badge.textContent = l ? (langChoice ? "" : "Detected: ") + (l === "ckb" ? "Sorani, right to left" : "Kurmanji, left to right") : "";
+    badge.className = "s-detected" + (l ? " l-" + l : "");
+    $("s-order-box").hidden = l !== "ckb" && langChoice !== "ckb";
+  }
+
+  function examples() {
+    const box = $("s-examples");
+    box.replaceChildren();
+    document.querySelectorAll("#s-topics button").forEach((b, i) => {
+      b.setAttribute("aria-selected", i === topic ? "true" : "false");
+      b.tabIndex = i === topic ? 0 : -1;
+    });
+    const list = TOPICS[topic][1];
+    [["kmr", "Kurmanji"], ["ckb", "Sorani"]].forEach(([l, name]) => {
+      const group = html("div", "ex-group l-" + l, box);
+      html("span", "", group, name);
+      const mine = list.filter(([x]) => x === l);
+      if (!mine.length) html("em", "ex-none", group, "No Sorani examples in this topic yet: the mistake check covers Kurmanji.");
+      mine.forEach(([, sentence, gloss]) => {
+        const b = html("button", "", group);
+        b.type = "button";
+        html("span", "ex-s", b, sentence);
+        html("small", "ex-t", b, gloss.split(/(?<=\.) /)[0]);
+        b.title = gloss;
+        b.addEventListener("click", () => { $("s-input").value = sentence; render(); });
+      });
+    });
+    box.setAttribute("aria-labelledby", "s-topic-" + topic);
+  }
+
   function render() {
     if (!py) return;
     const text = $("s-input").value.trim();
     selected = null;
     filter = null;
-    const known = EXAMPLES.find(([x]) => x === text);
-    $("s-trans").textContent = known ? known[1] : "";
+    const known = EXAMPLES.find(([, x]) => x === text);
+    $("s-trans").textContent = known ? known[2] : "";
+    $("s-clear").hidden = !text;
     if (!text) {
       parsed = null;
       check();
       conllu();
       clearDetails();
+      detected();
       state("", "Type a sentence above, or pick an example.");
       document.dispatchEvent(new Event("zk-parsed"));
       return;
     }
     try {
       py.globals.set("S_TEXT", text);
-      py.globals.set("S_LANG", $("s-lang").value);
+      py.globals.set("S_LANG", langChoice);
       py.globals.set("S_ORDER", $("s-order").value);
       parsed = JSON.parse(py.runPython(`
 import json, zimankit
@@ -442,10 +560,12 @@ json.dumps(zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_dict(), ensure_asc
       check();
       conllu();
       clearDetails();
+      detected();
       state("", "This sentence could not be analysed. Please try another one, or tell us about it.");
       document.dispatchEvent(new Event("zk-parsed"));
       return;
     }
+    detected();
     check();
     conllu();
     $("s-panel").hidden = false;
@@ -490,19 +610,48 @@ zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_conllu(S_SPLIT, S_AGENT)
     fontStack,
     label,
     groupOf: (w) => GROUP[w.deprel] || "fn",
-    translation: () => { const k = parsed && EXAMPLES.find(([x]) => x === $("s-input").value.trim()); return k ? k[1] : ""; },
+    lines,
+    posLines,
+    langs: () => langs.slice(),
+    translation: () => { const k = parsed && EXAMPLES.find(([, x]) => x === $("s-input").value.trim()); return k ? k[2] : ""; },
     init() {
       document.addEventListener("zk-font", () => { if (parsed) { draw(); legend(); wordTable(); paint(); } });
-      [["Kurmanji", EXAMPLES.slice(0, 5)], ["Sorani", EXAMPLES.slice(5)]].forEach(([name, list]) => {
-        const group = html("div", "ex-group", $("s-examples"));
-        html("span", "", group, name);
-        list.forEach(([s, gloss]) => {
-          const b = html("button", "", group, s);
-          b.type = "button";
-          b.title = gloss;
-          b.addEventListener("click", () => { $("s-input").value = s; render(); });
+      TOPICS.forEach(([name], i) => {
+        const b = html("button", "", $("s-topics"), name);
+        b.type = "button";
+        b.id = "s-topic-" + i;
+        b.setAttribute("role", "tab");
+        b.setAttribute("aria-controls", "s-examples");
+        b.addEventListener("click", () => { topic = i; examples(); });
+        b.addEventListener("keydown", (e) => {
+          const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+          if (!step) return;
+          e.preventDefault();
+          topic = (topic + step + TOPICS.length) % TOPICS.length;
+          examples();
+          $("s-topic-" + topic).focus();
         });
       });
+      $("s-examples").setAttribute("role", "tabpanel");
+      examples();
+      document.querySelectorAll("#s-lang button").forEach((b) => b.addEventListener("click", () => {
+        langChoice = b.dataset.lang;
+        document.querySelectorAll("#s-lang button").forEach((x) => x.setAttribute("aria-checked", x === b ? "true" : "false"));
+        render();
+      }));
+      const showLabels = () => document.querySelectorAll("#s-labels button").forEach((b) => b.setAttribute("aria-pressed", langs.includes(b.dataset.lang) ? "true" : "false"));
+      document.querySelectorAll("#s-labels button").forEach((b) => b.addEventListener("click", () => {
+        const l = b.dataset.lang;
+        const next = langs.includes(l) ? langs.filter((x) => x !== l) : LANGS.map(([k]) => k).filter((k) => k === l || langs.includes(k));
+        if (!next.length) return; // keep at least one language
+        langs = next;
+        try { localStorage.setItem(LABELS_KEY, JSON.stringify(langs)); } catch (e) { /* storage blocked */ }
+        showLabels();
+        if (parsed) { draw(); if (selected !== null) explainWord(byId(selected)); }
+        document.dispatchEvent(new Event("zk-parsed"));
+      }));
+      showLabels();
+      $("s-clear").addEventListener("click", () => { $("s-input").value = ""; render(); $("s-input").focus(); });
       $("s-reset").addEventListener("click", () => { selected = null; choose(null); });
       // a click on the empty part of the diagram, or Escape, also clears the selection
       $("s-diagram").addEventListener("click", (e) => { if (parsed && !e.target.closest(".w, .edge")) choose(null); });
@@ -510,7 +659,6 @@ zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_conllu(S_SPLIT, S_AGENT)
         if (e.key === "Escape" && parsed && !$("sent").hidden && !document.querySelector("dialog[open]") && (selected !== null || filter !== null)) choose(null);
       });
       $("s-input").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 250); });
-      $("s-lang").addEventListener("change", render);
       $("s-split").addEventListener("change", conllu);
       $("s-agent").addEventListener("change", conllu);
       $("s-conllu-dl").addEventListener("click", downloadConllu);

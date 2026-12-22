@@ -74,6 +74,8 @@ def _case_of(token: str, a: Analysis | None) -> tuple[str, str | None]:
         return "obl", person
     if a.features.get("ezafe"):
         return "ezafe", person
+    if "number" not in a.features:  # a bare noun in the direct case: zarok is "child" or "children"
+        return "dir", "3sg|pl"
     return "dir", person
 
 

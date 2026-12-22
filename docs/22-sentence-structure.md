@@ -12,7 +12,7 @@ It is a set of rules over zimankit's morphology, not a trained parser. It is rel
 
 <p align="center"><a href="https://kanilabs.github.io/zimankit/playground.html"><img src="../assets/brand/screenshots/website-sentence-word.png" width="760" alt="a Kurmanji sentence drawn as coloured arrows between its words, with one word selected and explained"></a></p>
 
-The [playground](https://kanilabs.github.io/zimankit/playground.html) draws the result as a diagram. Click a word, an arrow or a colour to see its role, position, form and what depends on it, with links to the lessons that explain it. "Show all", Escape or a click on the empty part of the diagram clears the selection. You can also choose the colours, and export the diagram as PNG, JPG, SVG or PDF in standard social media sizes.
+The [playground](https://kanilabs.github.io/zimankit/playground.html) draws the result as a diagram. Type a sentence or pick one of the examples, which are grouped by topic (everyday sentences, the copula, the past tense, places and possession, and Kurmanji mistakes to fix), each with its translation. The language is detected from the script unless you choose Kurmanji or Sorani, and the Sorani person-marker option appears only for Sorani. The **Labels** buttons above the diagram name each relation and word class in English, Kurmanji, Sorani or any combination of them, each language in its own colour; English alone is the default, and the choice is kept in your browser. Click a word, an arrow or a colour to see its role, position, form and what depends on it, with links to the lessons that explain it. "Show all", Escape or a click on the empty part of the diagram clears the selection. You can also choose the colours, and export the diagram as PNG, JPG, SVG or PDF in standard social media sizes.
 
 ## Command line
 
@@ -46,7 +46,9 @@ p.correction                # 'Min tu dîtî.': the sentence with every fix appl
 w = p.tokens[0]
 w.text, w.lemma, w.upos     # ('Min', 'min', 'PRON')
 w.head, w.deprel            # (3, 'nsubj')
-w.relation, w.kurdish       # ('subject', 'kirde')
+w.relation, w.kurdish       # ('subject', 'kirde'): the Kurdish term in the sentence's language
+w.relation_terms            # {'en': 'subject', 'kmr': 'kirde', 'ckb': 'بکەر'}
+w.pos_terms                 # {'en': 'pronoun', 'kmr': 'cînav', 'ckb': 'جێناو'}
 w.segmentation, w.gloss     # the word's parts and their tags
 w.features                  # {'person': '1sg', 'case': 'obl'}
 w.position, w.detail        # where it stands, and what its form says
