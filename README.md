@@ -26,7 +26,7 @@
 
 | | |
 |---|---|
-| Skills | orthography · IPA / G2P · syllabification · transliteration · morphology · verb paradigms · split-ergativity checking · sentence structure · language identification |
+| Skills | orthography · IPA / G2P · syllabification · transliteration · morphology · verb paradigms · split-ergativity checking · sentence structure with suggested fixes for Kurmanji mistakes · language identification |
 | Data readers | `.mdx` dictionaries (in-process via `mdict-utils`) · `.zim` wiki dumps (`libzim`) · plain-text corpora |
 | Kaggle dataset | `output/kaggle/` — one row per word, 59 flat columns (features, IPA, syllables, both scripts, definitions, frequency) as CSV · Parquet · SQLite + data card |
 | Outputs | `clean_wordlist_ckb.csv` (374 494 forms) · `clean_wordlist_kmr.csv` (507 034 forms) · lemma tables · variant maps · grammar-rule JSON |
@@ -134,7 +134,7 @@ zimankit/
 │   ├── tools/               mdx_extractor.py · zim_cleaner.py
 │   ├── shared_utils/        normalizer · tokenizer · lid · phonology_core · text_helpers · unicode_tables · schema
 │   ├── skills_ckb/          orthography · phonology_ipa · morphology · verbs · syntax · config.toml
-│   ├── skills_kmr/          orthography · phonology_ipa · morphology · verbs · syntax · translit · config.toml
+│   ├── skills_kmr/          orthography · phonology_ipa · morphology · verbs · syntax · checks · translit · config.toml
 │   ├── lexicon/             wiki_lexicon · corpus · harvest · builder · export · bundle
 │   ├── data/                authored reference tables (core verbs, function words)
 │   ├── dependency.py        sentence structure: head and relation of each word

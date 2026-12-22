@@ -100,6 +100,8 @@ class Parse:
     order: str = ""  # e.g. "subject object verb"
     alignment: dict | None = None  # Kurmanji: the split-ergativity record
     notes: list[str] = field(default_factory=list)
+    issues: list[dict] = field(default_factory=list)  # Kurmanji: possible mistakes, each with a suggested fix
+    correction: str = ""  # the sentence with every issue's suggested fix applied, when there are issues
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -343,6 +345,30 @@ def _sorani_clitics(words: list[Word], an) -> None:
                 last.features = {"copula": _PERSON[end]}
 
 
+def _kmr_vowel_copula(words: list[Word]) -> None:
+    """me and ne at the end of a sentence with no verb, after a word ending in a vowel, are the copula
+    (Ez mamoste me, Em mamoste ne), not the pronoun "we" or the negation."""
+    content = [w for w in words if w.upos != "PUNCT"]
+    if len(content) < 2 or any(w.upos == "VERB" or w.features.get("copula") for w in content):
+        return
+    last, before = content[-1], content[-2]
+    person = {"me": "1sg", "ne": "pl"}.get(last.text.lower())
+    if person and before.upos in NOMINAL and before.text[-1:].lower() in "aeêiîouû" and not before.features.get("ezafe"):
+        last.upos, last.lemma, last.segmentation, last.features = "AUX", last.text.lower(), last.text, {"copula": "yes", "person": person}
+
+
+def _apply(sentence: str, toks, issues: list[dict]) -> str:
+    """*sentence* with each issue's replacement in place of the tokens it covers."""
+    out = sentence
+    for i in sorted(issues, key=lambda i: i["start"], reverse=True):
+        a, b = toks[i["start"] - 1].start, toks[i["end"] - 1].end
+        new = i["replacement"]
+        if out[a:b][:1].isupper():
+            new = new[:1].upper() + new[1:]
+        out = out[:a] + new + out[b:]
+    return out if issues else ""
+
+
 def _explain_position(w: Word, words: list[Word], lang: str) -> str:
     if w.head == 0:
         return f"Word {w.id} of {len(words)}, the root."
@@ -379,6 +405,8 @@ def parse(sentence: str, lang: str | None = None, person_order: str = "both") ->
     if lang == "ckb":
         _join_split_verbs(words, an)
         _sorani_clitics(words, an)
+    else:
+        _kmr_vowel_copula(words)
     p = Parse(sentence, lang, words)
     if not words:
         return p
@@ -387,6 +415,13 @@ def parse(sentence: str, lang: str | None = None, person_order: str = "both") ->
         from .skills_ckb.syntax import agreement_warnings
 
         p.notes += agreement_warnings(words, an.verbs)
+    else:
+        from .skills_kmr.checks import agreement_issue, copula_issues
+
+        p.issues = copula_issues(words) + agreement_issue(words, p.alignment, an.verbs)
+        p.correction = _apply(sentence, toks, p.issues)
+        for i in p.issues:  # the other reading, when the check offers two
+            i["alternative_sentence"] = _apply(sentence, toks, [{**i, "replacement": i["alternative"]}]) if i["alternative"] else ""
     for w in words:
         w.relation, w.meaning = RELATIONS[w.deprel]
         if w.deprel == "root" and w.upos != "VERB":
@@ -532,7 +567,7 @@ def _attach(p: Parse) -> None:
         link(cop, root, "cop")
     elif root.upos != "VERB" and not root.features.get("copula"):
         p.notes.append("No verb was recognised; the last word is taken as the predicate (often a noun or adjective"
-                       " with a copula such as -e / -ە).")
+                       + (" followed by the copula e / ye, written apart)." if lang == "kmr" else " with the copula -ە)."))
     for v in main:
         if v is root:
             continue

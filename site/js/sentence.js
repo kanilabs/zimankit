@@ -168,8 +168,9 @@ window.zkPersonOrder = (function () {
     toks.forEach((w, i) => {
       const cx = px(w.id);
       const seg = w.segmentation !== w.text;
-      const g = el("g", { class: `w ${groupOf(w)}`, tabindex: 0, role: "button", "data-id": w.id,
-        "aria-label": `${w.text}: ${w.relation}, ${w.pos_name}` }, svg);
+      const wrong = (parsed.issues || []).some((x) => w.id >= x.start && w.id <= x.end);
+      const g = el("g", { class: `w ${groupOf(w)}${wrong ? " err" : ""}`, tabindex: 0, role: "button", "data-id": w.id,
+        "aria-label": `${w.text}: ${w.relation}, ${w.pos_name}${wrong ? ", possible mistake" : ""}` }, svg);
       el("rect", { x: cx - cols[i] / 2 + 3, y: y0 + 2, width: cols[i] - 6, height: seg ? 78 : 60, rx: 8 }, g);
       el("text", { class: "t", x: cx, y: y0 + 28 }, g, w.text);
       el("text", { class: "p", x: cx, y: y0 + 47 }, g, w.pos_name);
@@ -392,6 +393,26 @@ window.zkPersonOrder = (function () {
     });
   }
 
+  // Possible mistakes (Parse.issues) with the corrected sentence; a click on a suggestion analyses it.
+  function check() {
+    const box = $("s-check");
+    box.replaceChildren();
+    const issues = (parsed && parsed.issues) || [];
+    box.hidden = !issues.length;
+    if (!issues.length) return;
+    html("p", "s-check-title", box, issues.length > 1 ? "These may be mistakes" : "This may be a mistake");
+    const ul = html("ul", "", box);
+    issues.forEach((x) => html("li", "", ul, x.message));
+    const fix = html("p", "s-check-fix", box, "Did you mean");
+    const offer = (text) => {
+      const b = html("button", "btn small", fix, text);
+      b.type = "button";
+      b.addEventListener("click", () => { $("s-input").value = text; render(); });
+    };
+    offer(parsed.correction);
+    issues.forEach((x) => { if (x.alternative_sentence) { html("span", "", fix, "or"); offer(x.alternative_sentence); } });
+  }
+
   function render() {
     if (!py) return;
     const text = $("s-input").value.trim();
@@ -401,6 +422,7 @@ window.zkPersonOrder = (function () {
     $("s-trans").textContent = known ? known[1] : "";
     if (!text) {
       parsed = null;
+      check();
       conllu();
       clearDetails();
       state("", "Type a sentence above, or pick an example.");
@@ -417,12 +439,14 @@ json.dumps(zimankit.parse(S_TEXT, S_LANG or None, S_ORDER).to_dict(), ensure_asc
 `));
     } catch (e) {
       parsed = null;
+      check();
       conllu();
       clearDetails();
       state("", "This sentence could not be analysed. Please try another one, or tell us about it.");
       document.dispatchEvent(new Event("zk-parsed"));
       return;
     }
+    check();
     conllu();
     $("s-panel").hidden = false;
     draw();

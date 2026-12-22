@@ -230,6 +230,8 @@ class KmrAnalyzer:
                 pos = pos_hint  # a class-changing suffix sets the word class (mêr+ane -> ADV)
             else:
                 pos = pos_hint if pos_hint and (not known or pos_hint in known) else next((p for p in POS_PRIORITY if p in known), pos_hint or "NOUN")
+            if segs and pos == "ADP":
+                pos = "NOUN"  # a preposition takes no case ending: navê min is "my name", nava malê "the middle of the house"
             if not segs and stem in self.fw:
                 pos, extra = self.fw[stem]
                 feats = {**feats, **extra}

@@ -147,6 +147,10 @@ def cmd_parse(a) -> None:
             continue
         for w in p.tokens:
             print(f"{w.id}\t{w.text}\t{w.lemma}\t{w.upos}\t{w.head}\t{w.deprel}")
+        for i in p.issues:
+            print(f"# possible mistake: {i['message']}")
+        if p.correction:
+            print(f"# did you mean: {p.correction}")
         print()
 
 
