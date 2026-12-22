@@ -26,7 +26,7 @@
 
 | | |
 |---|---|
-| Skills | orthography · IPA / G2P · syllabification · transliteration · morphology · verb paradigms · split-ergativity checking · sentence structure with suggested fixes for Kurmanji mistakes · language identification |
+| Skills | orthography · IPA / G2P · syllabification · transliteration · morphology · verb paradigms · split-ergativity checking · sentence structure, labelled in English, Kurmanji and Sorani, with suggested fixes for Kurmanji mistakes · language identification |
 | Data readers | `.mdx` dictionaries (in-process via `mdict-utils`) · `.zim` wiki dumps (`libzim`) · plain-text corpora |
 | Kaggle dataset | `output/kaggle/` — one row per word, 59 flat columns (features, IPA, syllables, both scripts, definitions, frequency) as CSV · Parquet · SQLite + data card |
 | Outputs | `clean_wordlist_ckb.csv` (374 494 forms) · `clean_wordlist_kmr.csv` (507 034 forms) · lemma tables · variant maps · grammar-rule JSON |
